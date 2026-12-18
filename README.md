@@ -18,6 +18,35 @@ Self-initiated project, built with public Steam data. Not affiliated with Valve.
 
 A studio or agency that makes short videos for games needs to choose **which** games to promote and **what** to show. A plain chatbot answers fast, but it invents features. Here, the model writes and the code decides what is allowed to stay.
 
+### What is delivered
+
+**1. A ranked list of games to promote.** Upcoming Steam games ordered by a score from 0 to 100, with the reason for each part of the score.
+
+**2. One report per game**, with:
+
+| In the report | What you get |
+|---|---|
+| Video ideas | Up to 3, each with a hook, the shots to record and the platform (TikTok, Reels or Shorts) |
+| Audience | 1 to 3 groups of players who may enjoy the game |
+| Strengths | Up to 4, taken from the studio's own texts |
+| Complaints to watch for | Up to 3, from reviews of similar games |
+| Sources | A real quote and a link behind every idea, strength and complaint |
+| Work log | What the agent searched and what was removed, with the reason |
+
+**3. A dashboard** to read the reports, with 8 real examples included.
+
+**4. The complete system**: source code, commands to collect new games and create new reports, an MCP server, automated tests and the quality measurements.
+
+Example of one idea, exactly as the system delivered it:
+
+> **Game:** Untangle The Internet, 95.5/100<br>
+> **Hook:** Watch a cable slowly untangle into a clean row of light.<br>
+> **Platform:** YouTube Shorts<br>
+> **Shots:** A single cable being pulled free from a heap → The cable settling into a neat row of light<br>
+> **Source:** "Pull a cable free, find where it belongs and watch it settle into a clean, tidy run" ([open on Steam](https://store.steampowered.com/app/5577160/))
+
+**Not included:** it does not edit or publish videos, and it does not predict views or sales. It delivers the research and the draft; a person reviews and records.
+
 ### What it does
 
 - **Finds and ranks games.** Collects upcoming Steam releases and gives each one a score from 0 to 100, with the reason for every part.
@@ -162,6 +191,35 @@ Projeto próprio, feito com dados públicos da Steam. Sem ligação com a Valve.
 ### Para que serve
 
 Um estúdio ou agência que faz vídeos curtos de jogos precisa escolher **quais** jogos divulgar e **o que** mostrar. Um chatbot comum responde rápido, mas inventa recursos. Aqui, o modelo escreve e o código decide o que pode ficar.
+
+### O que é entregue
+
+**1. Uma lista de jogos para divulgar, em ordem de prioridade.** Os próximos lançamentos da Steam com uma nota de 0 a 100 e o motivo de cada parte da nota.
+
+**2. Um relatório por jogo**, com:
+
+| No relatório | O que você recebe |
+|---|---|
+| Ideias de vídeo | Até 3, cada uma com o gancho, as cenas para gravar e a plataforma (TikTok, Reels ou Shorts) |
+| Público | De 1 a 3 grupos de jogadores que podem gostar do jogo |
+| Pontos fortes | Até 4, tirados dos textos do próprio estúdio |
+| Reclamações para ficar de olho | Até 3, de análises de jogos parecidos |
+| Fontes | Uma frase real e um link por trás de cada ideia, ponto forte e reclamação |
+| Registro do trabalho | O que o agente pesquisou e o que foi removido, com o motivo |
+
+**3. Um painel** para ler os relatórios, com 8 exemplos reais incluídos.
+
+**4. O sistema completo**: código-fonte, comandos para coletar novos jogos e criar novos relatórios, servidor MCP, testes automáticos e as medições de qualidade.
+
+Exemplo de uma ideia, como o sistema entregou (os relatórios saem em inglês):
+
+> **Jogo:** Untangle The Internet, 95.5/100<br>
+> **Gancho:** Watch a cable slowly untangle into a clean row of light.<br>
+> **Plataforma:** YouTube Shorts<br>
+> **Cenas:** A single cable being pulled free from a heap → The cable settling into a neat row of light<br>
+> **Fonte:** "Pull a cable free, find where it belongs and watch it settle into a clean, tidy run" ([abrir na Steam](https://store.steampowered.com/app/5577160/))
+
+**O que não está incluído:** ele não edita nem publica vídeos, e não prevê visualizações ou vendas. Ele entrega a pesquisa e o rascunho; uma pessoa revisa e grava.
 
 ### O que faz
 
