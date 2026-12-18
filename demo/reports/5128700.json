@@ -1,0 +1,210 @@
+{
+  "app_id": 5128700,
+  "name": "JUST SHOVEL IT!",
+  "store_url": "https://store.steampowered.com/app/5128700/",
+  "facts": {
+    "release": "Dec 21, 2026",
+    "has_demo": true,
+    "genres": [
+      "Casual",
+      "Indie",
+      "Simulation"
+    ],
+    "followers": 257,
+    "score": 77.5,
+    "score_parts": [
+      {
+        "name": "timing",
+        "points": 12.0,
+        "maximum": 30,
+        "reason": "releases in 3 days, little time for a campaign"
+      },
+      {
+        "name": "playable",
+        "points": 20.0,
+        "maximum": 20,
+        "reason": "has a demo to record and for players to try"
+      },
+      {
+        "name": "genre",
+        "points": 20.0,
+        "maximum": 20,
+        "reason": "visual genre (Casual, Simulation)"
+      },
+      {
+        "name": "traction",
+        "points": 15.0,
+        "maximum": 15,
+        "reason": "257 followers, proven interest and room to grow"
+      },
+      {
+        "name": "footage",
+        "points": 10.5,
+        "maximum": 15,
+        "reason": "1 trailer(s) and 9 screenshots"
+      }
+    ]
+  },
+  "report": {
+    "draft": {
+      "audience": [
+        "Casual players",
+        "Simulation fans",
+        "Cozy game fans"
+      ],
+      "strengths": [
+        {
+          "claim": "JUST SHOVEL IT! lets you clear snow from the garage front and porch in its demo.",
+          "quote": "Two areas to clear: the garage front and the porch",
+          "source_id": "news-1846018067934814#0"
+        },
+        {
+          "claim": "JUST SHOVEL IT! lets you find frozen items under the snow and photograph them.",
+          "quote": "Finds under the ice Something is frozen into the drifts. Crack the ice, photograph the find on a polaroid, pin the card to the board in the garage.",
+          "source_id": "store-5128700#1"
+        },
+        {
+          "claim": "JUST SHOVEL IT! lets you hang string lights to decorate the yard.",
+          "quote": "You can hang the light strings yourself, wherever you want them.",
+          "source_id": "store-5128700#1"
+        }
+      ],
+      "audience_complaints": [
+        {
+          "claim": "Players found the gameplay repetitive and lacking meaningful progression.",
+          "quote": "The progression is painfully slow and repetitive. You start off peeling potatoes by hand, then move on to carrying sacks to machines yourself, and eventually unlock machines that do everything for you. The problem is that there's barely any meaningful progression along the way.",
+          "source_id": "similar-5128700-240538371#0"
+        },
+        {
+          "claim": "Players felt the game was too serious for an incremental gameplay style.",
+          "quote": "I was not convince with the gameplay, I feel that the game was to serious for the incremental gameplay, at least is not long but I will lying if if I say I get bored at 2 h.",
+          "source_id": "similar-5128700-243676145#0"
+        },
+        {
+          "claim": "Players were disappointed with the lack of depth and variety in gameplay.",
+          "quote": "as an incremental game its not good as a papers please sort of game its not good",
+          "source_id": "similar-5128700-240725102#0"
+        }
+      ],
+      "video_ideas": [
+        {
+          "hook": "Watch snow get cleared from the garage front, revealing a buried car.",
+          "shots": [
+            "Garage front covered in snow",
+            "Shovel used to clear snow",
+            "Car revealed after clearing"
+          ],
+          "platform": "TikTok",
+          "quote": "The garage door won't open, the car is somewhere under a drift",
+          "source_id": "news-1846018067934814#0"
+        },
+        {
+          "hook": "See frozen finds pop out of the snow and get photographed with a polaroid.",
+          "shots": [
+            "Snowdrift with visible frozen items",
+            "Shovel used to crack ice",
+            "Polaroid photo taken of find"
+          ],
+          "platform": "YouTube Shorts",
+          "quote": "Finds under the ice Something is frozen into the drifts. Crack the ice, photograph the find on a polaroid",
+          "source_id": "store-5128700#1"
+        },
+        {
+          "hook": "Watch the yard transform as you clear snow and reveal the warm glow of lights.",
+          "shots": [
+            "Snow-covered yard",
+            "Snow cleared to reveal lights",
+            "Yard glowing with warm light"
+          ],
+          "platform": "TikTok",
+          "quote": "The cleaner the yard, the warmer it looks: lights come on, the veranda windows glow",
+          "source_id": "store-5128700#1"
+        }
+      ]
+    },
+    "rejected": [
+      {
+        "section": "video_ideas",
+        "text": "Watch string lights get hung on the yard to create a warm, glowing atmosphere.",
+        "reason": "quote does not support the statement: The quote talks about hanging light strings yourself, but the statement is about creating a warm, glowing atmosphere by hanging string lights. The quote does not mention the atmosphere or the purpose of the lights, so it does not fully support the statement."
+      }
+    ]
+  },
+  "sources": {
+    "store-5128700#1": {
+      "kind": "store",
+      "title": "JUST SHOVEL IT! store page",
+      "url": "https://store.steampowered.com/app/5128700/"
+    },
+    "news-1846018067934814#0": {
+      "kind": "news",
+      "title": "The free demo is out!",
+      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1846018067934814"
+    },
+    "similar-5128700-240538371#0": {
+      "kind": "similar_review",
+      "title": "Negative review of the similar game Potato Please",
+      "url": "https://steamcommunity.com/app/5266240/reviews/"
+    },
+    "similar-5128700-243676145#0": {
+      "kind": "similar_review",
+      "title": "Negative review of the similar game Potato Please",
+      "url": "https://steamcommunity.com/app/5266240/reviews/"
+    },
+    "similar-5128700-240725102#0": {
+      "kind": "similar_review",
+      "title": "Negative review of the similar game Potato Please",
+      "url": "https://steamcommunity.com/app/5266240/reviews/"
+    }
+  },
+  "trace": {
+    "model": "qwen3:8b",
+    "steps": [
+      {
+        "tool": "search_sources",
+        "query": "shoveling, survival, crafting, base building",
+        "about": "this_game",
+        "origin": "agent",
+        "results": [
+          "store-5128700#0",
+          "store-5128700#1",
+          "news-1847286114046924#1",
+          "news-1846018067934814#1"
+        ]
+      },
+      {
+        "tool": "search_sources",
+        "query": "base building, resource management, survival, crafting",
+        "about": "this_game",
+        "origin": "agent",
+        "results": [
+          "store-5128700#1",
+          "news-1847286114046924#1",
+          "news-1846018067934814#1",
+          "news-1846018067934814#0"
+        ]
+      },
+      {
+        "tool": "search_sources",
+        "query": "player complaints, repetitive gameplay, lack of variety, difficulty curve",
+        "about": "similar_games",
+        "origin": "agent",
+        "results": [
+          "similar-5128700-240538371#0",
+          "similar-5128700-243676145#0",
+          "similar-5128700-240725102#0",
+          "similar-5128700-243139547#2"
+        ]
+      }
+    ],
+    "searches": 3,
+    "fallback_searches": 0,
+    "rewrites": 1,
+    "input_tokens": 9528,
+    "output_tokens": 2417,
+    "seconds": 56.1
+  },
+  "status": "draft",
+  "created_at": "2026-12-18T22:04:29.068361+00:00",
+  "reviewed_by": null
+}

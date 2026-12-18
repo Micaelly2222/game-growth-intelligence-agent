@@ -1,0 +1,220 @@
+{
+  "app_id": 4219000,
+  "name": "World without Time",
+  "store_url": "https://store.steampowered.com/app/4219000/",
+  "facts": {
+    "release": "Dec 25, 2026",
+    "has_demo": true,
+    "genres": [
+      "Action",
+      "Adventure",
+      "RPG",
+      "Simulation"
+    ],
+    "followers": 746,
+    "score": 80.5,
+    "score_parts": [
+      {
+        "name": "timing",
+        "points": 12.0,
+        "maximum": 30,
+        "reason": "releases in 7 days, little time for a campaign"
+      },
+      {
+        "name": "playable",
+        "points": 20.0,
+        "maximum": 20,
+        "reason": "has a demo to record and for players to try"
+      },
+      {
+        "name": "genre",
+        "points": 20.0,
+        "maximum": 20,
+        "reason": "visual genre (Action, Simulation)"
+      },
+      {
+        "name": "traction",
+        "points": 15.0,
+        "maximum": 15,
+        "reason": "746 followers, proven interest and room to grow"
+      },
+      {
+        "name": "footage",
+        "points": 13.5,
+        "maximum": 15,
+        "reason": "2 trailer(s) and 6 screenshots"
+      }
+    ]
+  },
+  "report": {
+    "draft": {
+      "audience": [
+        "Exploration fans",
+        "Story lovers",
+        "RPG fans"
+      ],
+      "strengths": [
+        {
+          "claim": "World without Time features a relationship system with Little Lieris that directly affects the game's ending.",
+          "quote": "The way you treat her determines who she becomes and whether she will be able to help you during crucial moments of the story.",
+          "source_id": "store-4219000#2"
+        },
+        {
+          "claim": "The game includes flight mechanics and vertical gameplay for traversing large distances.",
+          "quote": "Use your wings and magic to traverse large distances, soar above snowstorms, and descend into hard-to-reach places.",
+          "source_id": "store-4219000#1"
+        },
+        {
+          "claim": "Players can explore a post-apocalyptic world with a strong focus on atmosphere and narrative.",
+          "quote": "Wind, snow, fire, music, and light work together to create a meditative, immersive atmosphere of a destroyed world.",
+          "source_id": "store-4219000#4"
+        }
+      ],
+      "audience_complaints": [
+        {
+          "claim": "Players found the gameplay to be boring and unengaging.",
+          "quote": "Gameplay boring. Story predictable. World and art style are cool.",
+          "source_id": "similar-4219000-242057682#0"
+        },
+        {
+          "claim": "Players struggled with immersion due to overwhelming visual clutter.",
+          "quote": "The environments are also a bit jarring to take in, and while I like the way the graphics look, there are so many different neon colours, textures and graphical clutter in the opening area",
+          "source_id": "similar-4219000-242324568#2"
+        },
+        {
+          "claim": "Players disliked the inconsistent and poorly written main story.",
+          "quote": "The main villain is very much a Mary Sue type character, didn't find them enticing or interesting in the slightest, it almost feels like a self insert from the main writer, their apparent relationship issues between their father and their spouse bled over all of their writing as well, was an extremely common theme throughout all the major stories which took me out of the immersion immediately.",
+          "source_id": "similar-4219000-243572515#1"
+        }
+      ],
+      "video_ideas": [
+        {
+          "hook": "Watch Little Lieris grow from a timid child into a loyal companion as you shape her fate.",
+          "shots": [
+            "A close-up of Little Lieris' eyes glowing with trust as you calm her during a tense moment.",
+            "A wide shot of the post-apocalyptic world with snow-covered ruins and distant mountains.",
+            "A slow-motion moment of Little Lieris flying beside you, her wings catching the light."
+          ],
+          "platform": "TikTok",
+          "quote": "The way you treat her determines who she becomes and whether she will be able to help you during crucial moments of the story.",
+          "source_id": "store-4219000#2"
+        },
+        {
+          "hook": "See the world collapse around you as you explore a ruined wasteland filled with mystery.",
+          "shots": [
+            "A wide shot of a frozen forest with broken structures and ash-covered ground.",
+            "A close-up of a glowing rune on a ruined wall, hinting at hidden lore.",
+            "A slow-motion shot of you flying over a snowstorm, the world below fading into darkness."
+          ],
+          "platform": "YouTube Shorts",
+          "quote": "These lands were once full of life, joy, and magic. But the world collapsed, leaving behind only a grey wasteland, ash, and lost memories.",
+          "source_id": "store-4219000#4"
+        }
+      ]
+    },
+    "rejected": [
+      {
+        "section": "video_ideas",
+        "text": "Experience the magic and combat system as you fight shadows with fire spells and charged attacks.",
+        "reason": "quote does not appear in the source"
+      },
+      {
+        "section": "strengths",
+        "text": "Players can explore a post-apocalyptic world filled with ruined landscapes and hidden lore.",
+        "reason": "quote does not support the statement: The quote introduces a character (Lieris, a fire alicorn) and their role as a lone wanderer, but it does not mention anything about exploring a post-apocalyptic world, ruined landscapes, or hidden lore. The statement is about the world and its features, while the quote is about the character's background. Therefore, the quote does not support the statement."
+      },
+      {
+        "section": "video_ideas",
+        "text": "Experience the magic and combat system as you fight shadows with fire spells and charged attacks.",
+        "reason": "quote does not appear in the source"
+      },
+      {
+        "section": "audience_complaints",
+        "text": "Players disliked the inconsistent and poorly written main story.",
+        "reason": "quote does not support the statement: The quote discusses the main villain being a Mary Sue character, which is related to the main story's writing quality. However, it does not directly address the players' dislike of the inconsistent and poorly written main story as a whole. The quote focuses on a specific character trait rather than the overall story quality or inconsistency."
+      }
+    ]
+  },
+  "sources": {
+    "store-4219000#2": {
+      "kind": "store",
+      "title": "World without Time store page",
+      "url": "https://store.steampowered.com/app/4219000/"
+    },
+    "store-4219000#4": {
+      "kind": "store",
+      "title": "World without Time store page",
+      "url": "https://store.steampowered.com/app/4219000/"
+    },
+    "store-4219000#1": {
+      "kind": "store",
+      "title": "World without Time store page",
+      "url": "https://store.steampowered.com/app/4219000/"
+    },
+    "similar-4219000-243572515#1": {
+      "kind": "similar_review",
+      "title": "Negative review of the similar game Dread Delusion",
+      "url": "https://steamcommunity.com/app/1574240/reviews/"
+    },
+    "similar-4219000-242057682#0": {
+      "kind": "similar_review",
+      "title": "Negative review of the similar game Dread Delusion",
+      "url": "https://steamcommunity.com/app/1574240/reviews/"
+    },
+    "similar-4219000-242324568#2": {
+      "kind": "similar_review",
+      "title": "Negative review of the similar game Dread Delusion",
+      "url": "https://steamcommunity.com/app/1574240/reviews/"
+    }
+  },
+  "trace": {
+    "model": "qwen3:8b",
+    "steps": [
+      {
+        "tool": "search_sources",
+        "query": "player abilities",
+        "about": "this_game",
+        "origin": "agent",
+        "results": [
+          "news-1839676055883108#0",
+          "news-1836506165571743#0",
+          "store-4219000#2",
+          "store-4219000#4"
+        ]
+      },
+      {
+        "tool": "search_sources",
+        "query": "gameplay mechanics",
+        "about": "this_game",
+        "origin": "agent",
+        "results": [
+          "store-4219000#4",
+          "store-4219000#1",
+          "news-1849458702691472#1",
+          "news-1851095567583015#0"
+        ]
+      },
+      {
+        "tool": "search_sources",
+        "query": "common complaints",
+        "about": "similar_games",
+        "origin": "agent",
+        "results": [
+          "similar-4219000-243572515#1",
+          "similar-4219000-242057682#0",
+          "similar-4219000-242324568#2",
+          "similar-4219000-240841417#0"
+        ]
+      }
+    ],
+    "searches": 3,
+    "fallback_searches": 0,
+    "rewrites": 2,
+    "input_tokens": 11395,
+    "output_tokens": 2929,
+    "seconds": 68.1
+  },
+  "status": "draft",
+  "created_at": "2026-12-18T22:01:39.659100+00:00",
+  "reviewed_by": null
+}

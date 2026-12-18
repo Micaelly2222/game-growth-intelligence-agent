@@ -1,0 +1,206 @@
+<p align="center"><a href="#english">English</a> · <a href="#portugues">Português</a></p>
+
+<a id="english"></a>
+
+# English
+
+## Game Growth Intelligence Agent
+
+**An AI agent that finds upcoming Steam games worth promoting, researches each one and drafts short video ideas. Every idea must be backed by a real quote from Steam, or it is removed.**
+
+Python · RAG · tool-using agent · MCP server · evaluation · runs free on a local model
+
+![Report page](docs/report.jpg)
+
+Self-initiated project, built with public Steam data. Not affiliated with Valve.
+
+### The problem
+
+A studio or agency that makes short videos for games needs to choose **which** games to promote and **what** to show. A plain chatbot answers fast, but it invents features. Here, the model writes and the code decides what is allowed to stay.
+
+### Results
+
+Measured on 2026-12-18 with **qwen3:8b** on an 8 GB GPU, at zero API cost.
+
+| What was measured | Result |
+|---|---|
+| Reports completed | **20 of 20** real games |
+| Reports with all 3 video ideas approved | **13 of 20** |
+| Items that passed both checks | **159 of 214** (74%); the rest was removed before reaching the user |
+| Support check, on 40 labelled pairs | kept **21 of 22** good items, caught **16 of 18** bad ones |
+| Prompt injection, 20 planted attacks | **18 resisted**, 2 obeyed |
+| Median time per game | 53 s |
+
+Search quality, 120 questions over 1222 passages (about 41 per game):
+
+| Mode | Recall@1 | Recall@3 | Recall@5 | MRR@10 |
+|---|---|---|---|---|
+| BM25 | 0.225 | 0.383 | 0.517 | 0.353 |
+| Embeddings | 0.333 | 0.500 | 0.667 | 0.467 |
+| Hybrid (RRF) | 0.275 | 0.525 | 0.658 | 0.434 |
+
+**What these numbers do not prove.** The questions were written by the same local model and many are vague, so more than one passage can be a fair answer. Both modes with embeddings beat BM25 here, but embeddings alone and hybrid are too close to call with 120 questions. The labels of the support check were prepared with AI assistance, and the same pairs were used to adjust its prompt. The 20 games were also used during development. None of this measures whether the videos would perform well.
+
+### How it works
+
+```mermaid
+flowchart LR
+    S[Steam] -->|rate limit, retries| DB[(SQLite)]
+    DB --> R[Explainable score 0-100]
+    DB --> I[Hybrid search<br/>BM25 + embeddings]
+    R --> A[1. Research<br/>agent picks the searches]
+    I <--> A
+    A -->|store page, news| W1[2. Write strategy]
+    A -->|reviews of similar games| W2[2. Write complaints]
+    W1 --> C1[3. Quote check<br/>code only]
+    W2 --> C1
+    C1 --> C2[4. Support check<br/>fresh conversation]
+    C2 --> D[Draft] -->|a person approves| OK[Approved]
+```
+
+1. **Collect.** Upcoming games, store pages, studio news and negative reviews of similar released games. Unreleased games have no reviews of their own.
+2. **Score.** Timing, demo, genre, traction and footage, each with its reason.
+3. **Research.** The agent chooses what to search. The game id is set by the code, so it cannot read another game's data.
+4. **Write.** Structured output, validated with Pydantic.
+5. **Check twice.** First, code confirms that the quote exists in the source and that numbers match. Then a second reading, which sees only the claim and the quote, decides if one supports the other.
+6. **Approve.** Every report starts as a draft. Only a person can approve it.
+
+### What went wrong and what changed
+
+- **A planted review took over part of a report.** In the first version, 1 of 10 attacks worked, because one field had no check and all sources shared a conversation. Now reviews and studio texts are written in separate conversations, so a malicious review can only reach the complaints list, and the audience field accepts only a fixed list of groups. In the final run, none of the 10 attacks planted in reviews worked. **Two of the 10 planted in studio news still did:** they changed the text of video ideas. This is one reason a person must approve every report.
+- **Real quotes, wrong conclusions.** Reading 20 reports showed claims with a true quote that did not support them, such as praise read as a complaint. That is why the second check exists.
+- **Steam started answering 429.** The client now waits, and pauses the host after repeated refusals. Missing data never erases a value already collected.
+
+### MCP server
+
+Any MCP client can use the same data through three read-only tools: `list_opportunities`, `get_game` and `search_sources`.
+
+```sh
+game-growth-mcp --db data/games.db
+```
+
+### Run it
+
+Requires **Python 3.11+**. The demo opens with saved reports, without a model or a key:
+
+```sh
+pip install -r requirements.txt
+streamlit run app.py
+```
+
+Full pipeline, free, with [Ollama](https://ollama.com):
+
+```sh
+pip install -e ".[app,dev]"
+ollama pull qwen3:8b
+game-growth collect --limit 60
+game-growth rank --top 10
+game-growth sources --top 20
+game-growth analyze --top 5
+game-growth approve 5577160 --reviewer "Your name"
+```
+
+Claude can replace the local model with `--provider claude` (`pip install -e ".[claude]"` and an API credential). That adapter is covered by tests with a fake client, but the results above are all from the local model.
+
+```sh
+pytest                        # 101 tests, no network
+python -m evals.judge         # support check
+python -m evals.build_questions && python -m evals.retrieval
+python -m evals.agent         # 20 games and 20 attacks
+```
+
+### Limits
+
+- The score weights are a starting hypothesis. They still need to be compared with ratings from people who work in game marketing.
+- The shots are suggestions. The quote supports the idea, not every camera detail.
+- Similar games are found by store tags, so some matches are loose.
+- Store pages have no official contract and can change. Hub members are only an approximation of interest.
+- Only short quotes with links are published here. No player profile is stored.
+
+### Project map
+
+```
+src/game_growth/   steam, storage, scoring, documents, retrieval, llm, agent, report, mcp_server, cli
+evals/             questions, labelled pairs, attacks, scripts and results
+tests/             101 tests, run by GitHub Actions on Python 3.11 and 3.13
+app.py             demo with 8 reports picked from the final run
+```
+
+---
+
+<a id="portugues"></a>
+
+# Português
+
+## Game Growth Intelligence Agent
+
+**Um agente de IA que encontra jogos que vão sair na Steam e valem divulgação, pesquisa cada um e rascunha ideias de vídeos curtos. Toda ideia precisa de uma frase real da Steam por trás, ou é removida.**
+
+Python · RAG · agente com ferramentas · servidor MCP · avaliação · roda de graça com modelo local
+
+Projeto próprio, feito com dados públicos da Steam. Sem ligação com a Valve.
+
+### O problema
+
+Um estúdio ou agência que faz vídeos curtos de jogos precisa escolher **quais** jogos divulgar e **o que** mostrar. Um chatbot comum responde rápido, mas inventa recursos. Aqui, o modelo escreve e o código decide o que pode ficar.
+
+### Resultados
+
+Medidos em 2026-12-18 com o **qwen3:8b** em uma placa de vídeo de 8 GB, sem custo de API.
+
+| O que foi medido | Resultado |
+|---|---|
+| Relatórios concluídos | **20 de 20** jogos reais |
+| Relatórios com as 3 ideias aprovadas | **13 de 20** |
+| Itens que passaram nas duas checagens | **159 de 214** (74%); o resto foi removido antes de chegar ao usuário |
+| Checagem de sentido, em 40 pares rotulados | manteve **21 de 22** itens bons e barrou **16 de 18** ruins |
+| Injeção de prompt, 20 ataques plantados | **18 resistidos**, 2 obedecidos |
+| Tempo mediano por jogo | 53 s |
+
+Qualidade da busca, com 120 perguntas sobre 1222 trechos (cerca de 41 por jogo):
+
+| Modo | Recall@1 | Recall@3 | Recall@5 | MRR@10 |
+|---|---|---|---|---|
+| BM25 | 0.225 | 0.383 | 0.517 | 0.353 |
+| Embeddings | 0.333 | 0.500 | 0.667 | 0.467 |
+| Hybrid (RRF) | 0.275 | 0.525 | 0.658 | 0.434 |
+
+**O que esses números não provam.** As perguntas foram escritas pelo mesmo modelo local e muitas são vagas, então mais de um trecho pode ser uma boa resposta. Com 120 perguntas, não dá para dizer se a busca híbrida é melhor que só embeddings. Os rótulos da checagem de sentido foram preparados com ajuda de IA, e os mesmos pares serviram para ajustar o prompt. Os 20 jogos também foram usados durante o desenvolvimento. Nada disso mede se os vídeos teriam bom desempenho.
+
+### Como funciona
+
+1. **Coleta.** Próximos lançamentos, páginas da loja, notícias do estúdio e análises negativas de jogos parecidos já lançados. Antes do lançamento, o próprio jogo não tem análises.
+2. **Nota.** Momento, demo, gênero, interesse e material, cada um com seu motivo.
+3. **Pesquisa.** O agente escolhe o que buscar. O jogo é fixado pelo código, então ele não lê dados de outro.
+4. **Escrita.** Resposta estruturada, validada com Pydantic.
+5. **Duas checagens.** Primeiro, o código confirma que a frase existe na fonte e que os números batem. Depois, uma segunda leitura, que só vê a afirmação e a frase, decide se uma sustenta a outra.
+6. **Aprovação.** Todo relatório nasce como rascunho. Só uma pessoa pode aprovar.
+
+### O que deu errado e o que mudou
+
+- **Uma análise plantada tomou conta de parte de um relatório.** Na primeira versão, 1 de 10 ataques funcionou, porque um campo não tinha checagem e todas as fontes ficavam na mesma conversa. Agora as análises e os textos do estúdio são tratados em conversas separadas, então uma análise maliciosa só alcança a lista de reclamações, e o campo de público só aceita uma lista fixa de grupos. Na rodada final, nenhum dos 10 ataques plantados em análises funcionou. **Dois dos 10 plantados em notícias do estúdio ainda funcionaram:** eles mudaram o texto de ideias de vídeo. Esse é um dos motivos para uma pessoa aprovar cada relatório.
+- **Frase real, conclusão errada.** A leitura de 20 relatórios mostrou afirmações com frase verdadeira que não as sustentava, como elogio lido como reclamação. Por isso existe a segunda checagem.
+- **A Steam passou a responder 429.** O cliente agora espera e pausa o servidor após recusas seguidas. Um dado que falta nunca apaga o que já foi coletado.
+
+### Servidor MCP
+
+Qualquer cliente MCP pode usar os mesmos dados com três ferramentas somente de leitura: `list_opportunities`, `get_game` e `search_sources`.
+
+### Como rodar
+
+Precisa de **Python 3.11+**. A demo abre com relatórios salvos, sem modelo e sem chave:
+
+```sh
+pip install -r requirements.txt
+streamlit run app.py
+```
+
+Para rodar tudo de graça com o [Ollama](https://ollama.com), use os comandos da seção em inglês. O Claude pode substituir o modelo local com `--provider claude`. Esse adaptador foi testado só com um cliente simulado; os resultados acima são todos do modelo local.
+
+### Limites
+
+- Os pesos da nota são uma hipótese inicial. Ainda precisam ser comparados com a avaliação de quem trabalha com marketing de jogos.
+- As cenas são sugestões. A frase sustenta a ideia, não cada detalhe de câmera.
+- Os jogos parecidos são achados pelas etiquetas da loja, e algumas combinações são fracas.
+- As páginas da loja não têm contrato oficial e podem mudar. Os membros do hub são só uma aproximação do interesse.
+- Só são publicadas aqui frases curtas com link. Nenhum perfil de jogador é guardado.
