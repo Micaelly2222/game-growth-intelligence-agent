@@ -8,9 +8,9 @@
 
 **An AI agent that finds upcoming Steam games worth promoting, researches each one and drafts short video ideas. Every idea must be backed by a real quote from Steam, or it is removed.**
 
-**Demo video (1 min):** [docs/demo.mp4](docs/demo.mp4)
+![Demo of the agent reports, sources, score and measured quality](docs/demo.gif)
 
-[![Watch the demo video](docs/demo-cover.jpg)](docs/demo.mp4)
+**Full HD video (1 min):** [download the MP4](https://github.com/Micaelly2222/game-growth-intelligence-agent/raw/main/docs/demo.mp4)
 
 Self-initiated project, built with public Steam data. Not affiliated with Valve.
 
@@ -153,9 +153,9 @@ Python, AI agents, tool use / function calling, RAG (Retrieval-Augmented Generat
 
 **Um agente de IA que encontra jogos que vão sair na Steam e valem divulgação, pesquisa cada um e rascunha ideias de vídeos curtos. Toda ideia precisa de uma frase real da Steam por trás, ou é removida.**
 
-**Vídeo de demonstração (1 min, legendas em inglês):** [docs/demo.mp4](docs/demo.mp4)
+![Demonstração dos relatórios, fontes, nota e qualidade medida](docs/demo.gif)
 
-[![Assistir ao vídeo de demonstração](docs/demo-cover.jpg)](docs/demo.mp4)
+**Vídeo em Full HD (1 min, legendas em inglês):** [baixar o MP4](https://github.com/Micaelly2222/game-growth-intelligence-agent/raw/main/docs/demo.mp4)
 
 Projeto próprio, feito com dados públicos da Steam. Sem ligação com a Valve.
 
