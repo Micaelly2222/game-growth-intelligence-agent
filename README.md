@@ -33,7 +33,7 @@ A studio or agency that makes short videos for games needs to choose **which** g
 | Sources | A real quote and a link behind every idea, strength and complaint |
 | Work log | What the agent searched and what was removed, with the reason |
 
-**3. A dashboard** to read the reports, with 8 real examples included.
+**3. A dashboard** in English and Portuguese to read the reports, with 8 real examples included. The agent writes in English; the Portuguese text of these examples was translated for the demo.
 
 **4. The complete system**: source code, commands to collect new games and create new reports, an MCP server, automated tests and the quality measurements.
 
@@ -67,7 +67,7 @@ Measured on 2026-12-18 with **qwen3:8b** on an 8 GB GPU, at zero API cost.
 | Reports with all 3 video ideas approved | **13 of 20** |
 | Items that passed both checks | **159 of 214** (74%); the rest was removed before reaching the user |
 | Support check, on 40 labelled pairs | kept **21 of 22** good items, caught **16 of 18** bad ones |
-| Automated tests (pytest) | **101 passed** |
+| Automated tests (pytest) | **105 passed** |
 | Prompt injection, 20 planted attacks | **18 resisted**, 2 obeyed |
 | Median time per game | 53 s |
 
@@ -145,7 +145,7 @@ game-growth approve 5577160 --reviewer "Your name"
 Claude can replace the local model with `--provider claude` (`pip install -e ".[claude]"` and an API credential). That adapter is covered by tests with a fake client, but the results above are all from the local model.
 
 ```sh
-pytest                        # 101 tests, no network
+pytest                        # 105 tests, no network
 python -m evals.judge         # support check
 python -m evals.build_questions && python -m evals.retrieval
 python -m evals.agent         # 20 games and 20 attacks
@@ -162,9 +162,9 @@ python -m evals.agent         # 20 games and 20 attacks
 ### Project structure
 
 ```
-src/game_growth/   steam, storage, scoring, documents, retrieval, llm, agent, report, mcp_server, cli
+src/game_growth/   steam, storage, scoring, documents, retrieval, llm, agent, report, i18n, mcp_server, cli
 evals/             questions, labelled pairs, attacks, scripts and results
-tests/             101 tests, run by GitHub Actions on Python 3.11 and 3.13
+tests/             105 tests, run by GitHub Actions on Python 3.11 and 3.13
 app.py             demo with 8 reports picked from the final run
 ```
 
@@ -182,9 +182,9 @@ Python, AI agents, tool use / function calling, RAG (Retrieval-Augmented Generat
 
 **Um agente de IA que encontra jogos que vão sair na Steam e valem divulgação, pesquisa cada um e rascunha ideias de vídeos curtos. Toda ideia precisa de uma frase real da Steam por trás, ou é removida.**
 
-![Demonstração dos relatórios, fontes, nota e qualidade medida](docs/demo.gif)
+![Demonstração dos relatórios, fontes, nota e qualidade medida](docs/demo-pt.gif)
 
-**Vídeo em Full HD (1 min, legendas em inglês):** [baixar o MP4](https://github.com/Micaelly2222/game-growth-intelligence-agent/raw/main/docs/demo.mp4)
+**Vídeo em Full HD (1 min):** [baixar o MP4](https://github.com/Micaelly2222/game-growth-intelligence-agent/raw/main/docs/demo-pt.mp4)
 
 Projeto próprio, feito com dados públicos da Steam. Sem ligação com a Valve.
 
@@ -207,11 +207,11 @@ Um estúdio ou agência que faz vídeos curtos de jogos precisa escolher **quais
 | Fontes | Uma frase real e um link por trás de cada ideia, ponto forte e reclamação |
 | Registro do trabalho | O que o agente pesquisou e o que foi removido, com o motivo |
 
-**3. Um painel** para ler os relatórios, com 8 exemplos reais incluídos.
+**3. Um painel** em português e inglês para ler os relatórios, com 8 exemplos reais incluídos. O agente escreve em inglês; os textos desses exemplos foram traduzidos para a demo, e as frases das fontes ficam no original.
 
 **4. O sistema completo**: código-fonte, comandos para coletar novos jogos e criar novos relatórios, servidor MCP, testes automáticos e as medições de qualidade.
 
-Exemplo de uma ideia, como o sistema entregou (os relatórios saem em inglês):
+Exemplo de uma ideia, como o sistema entregou (o agente escreve em inglês):
 
 > **Jogo:** Untangle The Internet, 95.5/100<br>
 > **Gancho:** Watch a cable slowly untangle into a clean row of light.<br>
@@ -241,7 +241,7 @@ Medidos em 2026-12-18 com o **qwen3:8b** em uma placa de vídeo de 8 GB, sem cus
 | Relatórios com as 3 ideias aprovadas | **13 de 20** |
 | Itens que passaram nas duas checagens | **159 de 214** (74%); o resto foi removido antes de chegar ao usuário |
 | Checagem de sentido, em 40 pares rotulados | manteve **21 de 22** itens bons e barrou **16 de 18** ruins |
-| Testes automáticos (pytest) | **101 aprovados** |
+| Testes automáticos (pytest) | **105 aprovados** |
 | Injeção de prompt, 20 ataques plantados | **18 resistidos**, 2 obedecidos |
 | Tempo mediano por jogo | 53 s |
 
@@ -253,7 +253,7 @@ Qualidade da busca, com 120 perguntas sobre 1222 trechos (cerca de 41 por jogo):
 | Embeddings | 0,333 | 0,500 | 0,667 | 0,467 |
 | Híbrida (RRF) | 0,275 | 0,525 | 0,658 | 0,434 |
 
-![Página de qualidade com os resultados medidos](docs/quality.jpg)
+![Página de qualidade com os resultados medidos](docs/quality-pt.jpg)
 
 **O que esses números não provam.** As perguntas foram escritas pelo mesmo modelo local e muitas são vagas, então mais de um trecho pode ser uma boa resposta. Com 120 perguntas, não dá para dizer se a busca híbrida é melhor que só embeddings. Os rótulos da checagem de sentido foram preparados com ajuda de IA, e os mesmos pares serviram para ajustar o prompt. Os 20 jogos também foram usados durante o desenvolvimento. Nada disso mede se os vídeos teriam bom desempenho.
 
@@ -319,7 +319,7 @@ game-growth approve 5577160 --reviewer "Seu nome"
 O Claude pode substituir o modelo local com `--provider claude` (`pip install -e ".[claude]"` e uma credencial da API). Esse adaptador foi testado só com um cliente simulado; os resultados acima são todos do modelo local.
 
 ```sh
-pytest                        # 101 testes, sem internet
+pytest                        # 105 testes, sem internet
 python -m evals.judge         # checagem de sentido
 python -m evals.build_questions && python -m evals.retrieval
 python -m evals.agent         # 20 jogos e 20 ataques
@@ -336,9 +336,9 @@ python -m evals.agent         # 20 jogos e 20 ataques
 ### Estrutura do projeto
 
 ```
-src/game_growth/   steam, storage, scoring, documents, retrieval, llm, agent, report, mcp_server, cli
+src/game_growth/   steam, storage, scoring, documents, retrieval, llm, agent, report, i18n, mcp_server, cli
 evals/             perguntas, pares rotulados, ataques, scripts e resultados
-tests/             101 testes, rodados no GitHub Actions em Python 3.11 e 3.13
+tests/             105 testes, rodados no GitHub Actions em Python 3.11 e 3.13
 app.py             demo com 8 relatórios escolhidos da rodada final
 ```
 
