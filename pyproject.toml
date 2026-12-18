@@ -1,0 +1,45 @@
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "game-growth"
+version = "0.1.0"
+description = "Finds Steam games with short-form video potential and explains why"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "beautifulsoup4>=4.12",
+    "fastembed>=0.4",
+    "httpx>=0.27",
+    "mcp>=2.3",
+    "numpy>=1.26",
+    "ollama>=0.4",
+    "pydantic>=2.7",
+]
+
+[project.optional-dependencies]
+app = ["streamlit>=1.38"]
+claude = ["anthropic>=0.80"]
+dev = ["pytest>=8", "ruff>=0.6"]
+
+[project.scripts]
+game-growth = "game_growth.cli:main"
+game-growth-mcp = "game_growth.mcp_server:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+
+[tool.ruff]
+line-length = 100
+
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP"]
+
+[tool.ruff.lint.per-file-ignores]
+"evals/attacks.py" = ["E501"]
