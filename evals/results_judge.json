@@ -1,0 +1,13 @@
+{
+  "model": "qwen3:8b",
+  "pairs": 40,
+  "good_kept": 21,
+  "good_removed": 1,
+  "bad_kept": 2,
+  "bad_removed": 16,
+  "mistakes": [
+    "The game may be too chaotic for some players",
+    "Players found the physics hard to learn",
+    "See how teamwork can turn a massive mess into a clean data center."
+  ]
+}

@@ -1,0 +1,842 @@
+[
+  {
+    "question": "How can players enhance their vehicle's capabilities during gameplay?",
+    "app_id": 1637460,
+    "chunk_id": "news-1849192144183366#1",
+    "kind": "news",
+    "word_overlap": 0.14
+  },
+  {
+    "question": "What factor consistently provides an advantage to players despite various in-game strategies?",
+    "app_id": 2590240,
+    "chunk_id": "similar-2590240-240713091#2",
+    "kind": "similar_review",
+    "word_overlap": 0.3
+  },
+  {
+    "question": "What aspects of the game's design contribute to a sense of monotony and lack of meaningful progression?",
+    "app_id": 3230960,
+    "chunk_id": "similar-3230960-243665321#1",
+    "kind": "similar_review",
+    "word_overlap": 0.1
+  },
+  {
+    "question": "What adjustment was made to the production costs and growth requirements in the game's update?",
+    "app_id": 3760980,
+    "chunk_id": "news-1842212951311581#3",
+    "kind": "news",
+    "word_overlap": 0.56
+  },
+  {
+    "question": "As the game progresses, what additional activities or tasks are introduced that players must manage alongside their main objectives?",
+    "app_id": 3868160,
+    "chunk_id": "similar-3868160-242764577#1",
+    "kind": "similar_review",
+    "word_overlap": 0.2
+  },
+  {
+    "question": "What aspects of the experience did the player find unappealing and what suggestion did they make for improvement?",
+    "app_id": 4219000,
+    "chunk_id": "similar-4219000-240841417#0",
+    "kind": "similar_review",
+    "word_overlap": 0.2
+  },
+  {
+    "question": "What is the initial experience like before the game's content becomes repetitive and less engaging?",
+    "app_id": 4260840,
+    "chunk_id": "similar-4260840-243264291#0",
+    "kind": "similar_review",
+    "word_overlap": 0.0
+  },
+  {
+    "question": "Why did the developers decide to make a major update to a character despite claims that players frequently use them?",
+    "app_id": 4502660,
+    "chunk_id": "similar-4502660-242905854#3",
+    "kind": "similar_review",
+    "word_overlap": 0.25
+  },
+  {
+    "question": "How did a group of developers manage to revive a previously abandoned game project and restore its original features?",
+    "app_id": 4600910,
+    "chunk_id": "store-4600910#1",
+    "kind": "store",
+    "word_overlap": 0.36
+  },
+  {
+    "question": "How does the developer plan to enhance the gaming experience by incorporating various elements and considering player feedback?",
+    "app_id": 4604660,
+    "chunk_id": "news-1849827110428033#5",
+    "kind": "news",
+    "word_overlap": 0.0
+  },
+  {
+    "question": "Why might a player find it frustrating to engage with a game that includes unnecessary cooperative achievements after completing the main content?",
+    "app_id": 4634150,
+    "chunk_id": "similar-4634150-243939996#0",
+    "kind": "similar_review",
+    "word_overlap": 0.19
+  },
+  {
+    "question": "How can a player obtain and use mining equipment within the game's updated system?",
+    "app_id": 4689930,
+    "chunk_id": "news-1842212951298094#7",
+    "kind": "news",
+    "word_overlap": 0.38
+  },
+  {
+    "question": "What issues might users encounter when trying to run the game on certain systems?",
+    "app_id": 4733080,
+    "chunk_id": "similar-4733080-244056005#0",
+    "kind": "similar_review",
+    "word_overlap": 0.0
+  },
+  {
+    "question": "How does the second release in a series often make fans feel about the creator's decision?",
+    "app_id": 4814120,
+    "chunk_id": "similar-4814120-240482308#2",
+    "kind": "similar_review",
+    "word_overlap": 0.09
+  },
+  {
+    "question": "Why might the inclusion of a character's final appearance in a game be considered unnecessary?",
+    "app_id": 4843520,
+    "chunk_id": "similar-4843520-240920003#2",
+    "kind": "similar_review",
+    "word_overlap": 0.25
+  },
+  {
+    "question": "How does the experience of playing alone affect the enjoyment of the game's core mechanics?",
+    "app_id": 4877100,
+    "chunk_id": "similar-4877100-243876767#2",
+    "kind": "similar_review",
+    "word_overlap": 0.33
+  },
+  {
+    "question": "What factors contributed to the game's initial appeal despite its shortcomings?",
+    "app_id": 4935330,
+    "chunk_id": "similar-4935330-243153258#0",
+    "kind": "similar_review",
+    "word_overlap": 0.12
+  },
+  {
+    "question": "What aspects of the game's design are preventing players from feeling fully engaged with the world and its narrative?",
+    "app_id": 4969370,
+    "chunk_id": "similar-4969370-243085262#0",
+    "kind": "similar_review",
+    "word_overlap": 0.23
+  },
+  {
+    "question": "How much of the moon has been developed in this setup?",
+    "app_id": 5128700,
+    "chunk_id": "similar-5128700-243784426#1",
+    "kind": "similar_review",
+    "word_overlap": 0.17
+  },
+  {
+    "question": "Why does the player feel there is no clear objective in the game experience?",
+    "app_id": 5131800,
+    "chunk_id": "similar-5131800-242023414#1",
+    "kind": "similar_review",
+    "word_overlap": 0.12
+  },
+  {
+    "question": "How many players engaged with the game's demo within the first ten days of its release?",
+    "app_id": 5183520,
+    "chunk_id": "news-1851729137132293#0",
+    "kind": "news",
+    "word_overlap": 0.3
+  },
+  {
+    "question": "How can players manage their gameplay experience when they are not actively playing?",
+    "app_id": 5250940,
+    "chunk_id": "store-5250940#6",
+    "kind": "store",
+    "word_overlap": 0.0
+  },
+  {
+    "question": "Does the game offer significant improvements over its predecessor in terms of gameplay and visual design?",
+    "app_id": 5319080,
+    "chunk_id": "similar-5319080-242873400#0",
+    "kind": "similar_review",
+    "word_overlap": 0.09
+  },
+  {
+    "question": "Can players experience a romantic storyline while assisting a high-profile political figure in this game?",
+    "app_id": 5456650,
+    "chunk_id": "store-5456650#0",
+    "kind": "store",
+    "word_overlap": 0.08
+  },
+  {
+    "question": "What aspect of the game's design is considered a positive marketing strategy?",
+    "app_id": 5577160,
+    "chunk_id": "similar-5577160-243058139#0",
+    "kind": "similar_review",
+    "word_overlap": 0.38
+  },
+  {
+    "question": "What aspect of the experience does the reviewer find to be lacking in terms of progression and satisfaction?",
+    "app_id": 5622990,
+    "chunk_id": "similar-5622990-240686049#0",
+    "kind": "similar_review",
+    "word_overlap": 0.1
+  },
+  {
+    "question": "What issue does the player encounter with certain game elements that prevent them from achieving high scores?",
+    "app_id": 5623750,
+    "chunk_id": "similar-5623750-243581638#0",
+    "kind": "similar_review",
+    "word_overlap": 0.38
+  },
+  {
+    "question": "How can a business owner enhance the shopping experience by integrating with a local entertainment venue?",
+    "app_id": 5629270,
+    "chunk_id": "store-5629270#2",
+    "kind": "store",
+    "word_overlap": 0.1
+  },
+  {
+    "question": "What aspects of the gameplay mechanics are criticized for being frustrating or underutilized?",
+    "app_id": 5659500,
+    "chunk_id": "similar-5659500-243965788#0",
+    "kind": "similar_review",
+    "word_overlap": 0.38
+  },
+  {
+    "question": "How does the game's balance affect the late-game strategy and player progression?",
+    "app_id": 5673600,
+    "chunk_id": "similar-5673600-242031957#0",
+    "kind": "similar_review",
+    "word_overlap": 0.12
+  },
+  {
+    "question": "What is the reason behind the delay in releasing the game, and what can players expect in the near future?",
+    "app_id": 1637460,
+    "chunk_id": "news-1832065502815725#0",
+    "kind": "news",
+    "word_overlap": 0.2
+  },
+  {
+    "question": "What new feature in the game allows players to create enhancements for their equipment and explore the environment?",
+    "app_id": 2590240,
+    "chunk_id": "news-1846018067944327#0",
+    "kind": "news",
+    "word_overlap": 0.09
+  },
+  {
+    "question": "Why is the user suggesting others avoid the game despite having a compatible system?",
+    "app_id": 3230960,
+    "chunk_id": "similar-3230960-243728362#0",
+    "kind": "similar_review",
+    "word_overlap": 0.11
+  },
+  {
+    "question": "When is the new demo update for the game set to be released during the Steam Next Fest event?",
+    "app_id": 3760980,
+    "chunk_id": "news-1846651706688839#0",
+    "kind": "news",
+    "word_overlap": 0.6
+  },
+  {
+    "question": "What action did the developers take against individuals who expressed disagreement in their community channels or provided critical feedback?",
+    "app_id": 3868160,
+    "chunk_id": "similar-3868160-242103453#0",
+    "kind": "similar_review",
+    "word_overlap": 0.07
+  },
+  {
+    "question": "What aspect of the game's design is described as feeling outdated and difficult to use?",
+    "app_id": 4219000,
+    "chunk_id": "similar-4219000-243327709#0",
+    "kind": "similar_review",
+    "word_overlap": 0.25
+  },
+  {
+    "question": "What benefit do customers receive if they pre-order the upcoming title?",
+    "app_id": 4260840,
+    "chunk_id": "news-1849827110426727#3",
+    "kind": "news",
+    "word_overlap": 0.25
+  },
+  {
+    "question": "What options do players have when preparing for battles in the game?",
+    "app_id": 4502660,
+    "chunk_id": "store-4502660#0",
+    "kind": "store",
+    "word_overlap": 0.25
+  },
+  {
+    "question": "What steps did the development team take to address the brightness problem in certain areas of the demo?",
+    "app_id": 4600910,
+    "chunk_id": "news-1835871199301338#0",
+    "kind": "news",
+    "word_overlap": 0.18
+  },
+  {
+    "question": "How does the developer plan to continue enhancing the player experience?",
+    "app_id": 4604660,
+    "chunk_id": "news-1850460852985666#1",
+    "kind": "news",
+    "word_overlap": 0.0
+  },
+  {
+    "question": "How does the game's design impact the player's experience with its core mechanics?",
+    "app_id": 4634150,
+    "chunk_id": "similar-4634150-244054097#1",
+    "kind": "similar_review",
+    "word_overlap": 0.11
+  },
+  {
+    "question": "What new feature allows users to customize the display font directly from the main menu?",
+    "app_id": 4689930,
+    "chunk_id": "news-1842212951298094#10",
+    "kind": "news",
+    "word_overlap": 0.27
+  },
+  {
+    "question": "What issue does the player encounter that significantly impacts their ability to progress through the game smoothly?",
+    "app_id": 4733080,
+    "chunk_id": "similar-4733080-244087699#0",
+    "kind": "similar_review",
+    "word_overlap": 0.14
+  },
+  {
+    "question": "What aspects of the game did the player find to be particularly satisfying during their experience?",
+    "app_id": 4814120,
+    "chunk_id": "similar-4814120-240753041#0",
+    "kind": "similar_review",
+    "word_overlap": 0.1
+  },
+  {
+    "question": "Is it advisable to obtain a copy of this title without paying for it?",
+    "app_id": 4843520,
+    "chunk_id": "similar-4843520-244033389#0",
+    "kind": "similar_review",
+    "word_overlap": 0.14
+  },
+  {
+    "question": "Why do some players prefer a simpler difficulty setting in games?",
+    "app_id": 4877100,
+    "chunk_id": "similar-4877100-242516025#1",
+    "kind": "similar_review",
+    "word_overlap": 0.29
+  },
+  {
+    "question": "What should players do to ensure their recorded videos are not lost when they exit the game?",
+    "app_id": 4935330,
+    "chunk_id": "news-1846018067927950#1",
+    "kind": "news",
+    "word_overlap": 0.25
+  },
+  {
+    "question": "What are some of the main issues players face with the game's crafting and resource management system?",
+    "app_id": 4969370,
+    "chunk_id": "similar-4969370-243161989#0",
+    "kind": "similar_review",
+    "word_overlap": 0.25
+  },
+  {
+    "question": "How does the player describe the performance of their game while using multiple automated cleaning bots?",
+    "app_id": 5128700,
+    "chunk_id": "similar-5128700-242901917#0",
+    "kind": "similar_review",
+    "word_overlap": 0.17
+  },
+  {
+    "question": "What aspects of the game's visual design have been criticized for making the experience feel overwhelming and less enjoyable?",
+    "app_id": 5131800,
+    "chunk_id": "similar-5131800-242591885#0",
+    "kind": "similar_review",
+    "word_overlap": 0.43
+  },
+  {
+    "question": "How can players invite others to join them in achieving holiday goals within the game?",
+    "app_id": 5183520,
+    "chunk_id": "news-1850460852989326#1",
+    "kind": "news",
+    "word_overlap": 0.0
+  },
+  {
+    "question": "What aspect of the game's design left the player feeling unexcited and disconnected?",
+    "app_id": 5250940,
+    "chunk_id": "similar-5250940-243131386#0",
+    "kind": "similar_review",
+    "word_overlap": 0.11
+  },
+  {
+    "question": "What action did the user take in response to the company's decision to implement mandatory AI usage for employees?",
+    "app_id": 5319080,
+    "chunk_id": "similar-5319080-244084480#0",
+    "kind": "similar_review",
+    "word_overlap": 0.36
+  },
+  {
+    "question": "What is the central message conveyed about the emotional journey and the promise of a positive future?",
+    "app_id": 5456650,
+    "chunk_id": "news-1852363463735648#1",
+    "kind": "news",
+    "word_overlap": 0.0
+  },
+  {
+    "question": "What is the general sentiment towards the game's early and mid-game experience, and what concern is raised about its development approach?",
+    "app_id": 5577160,
+    "chunk_id": "similar-5577160-243058139#2",
+    "kind": "similar_review",
+    "word_overlap": 0.17
+  },
+  {
+    "question": "What improvements would enhance the player experience for those using alternative control methods?",
+    "app_id": 5622990,
+    "chunk_id": "similar-5622990-242048197#1",
+    "kind": "similar_review",
+    "word_overlap": 0.18
+  },
+  {
+    "question": "How does the gameplay mechanism involve launching coins into a specific container and what effect does each successful hit have on the game's progression?",
+    "app_id": 5623750,
+    "chunk_id": "store-5623750#0",
+    "kind": "store",
+    "word_overlap": 0.12
+  },
+  {
+    "question": "What are some of the issues players face with the game's quality of life aspects?",
+    "app_id": 5629270,
+    "chunk_id": "similar-5629270-243077259#2",
+    "kind": "similar_review",
+    "word_overlap": 0.2
+  },
+  {
+    "question": "What features allow players to enhance their equipment and increase the chances of obtaining rare items?",
+    "app_id": 5659500,
+    "chunk_id": "store-5659500#3",
+    "kind": "store",
+    "word_overlap": 0.08
+  },
+  {
+    "question": "How does the game's difficulty change as the player progresses through the levels?",
+    "app_id": 5673600,
+    "chunk_id": "similar-5673600-240606692#0",
+    "kind": "similar_review",
+    "word_overlap": 0.12
+  },
+  {
+    "question": "What is the main challenge players face when battling the final boss in this game?",
+    "app_id": 1637460,
+    "chunk_id": "news-1849192144183366#3",
+    "kind": "news",
+    "word_overlap": 0.18
+  },
+  {
+    "question": "What are some of the issues with the narrative and gameplay mechanics that affect the player's experience?",
+    "app_id": 2590240,
+    "chunk_id": "similar-2590240-243602751#0",
+    "kind": "similar_review",
+    "word_overlap": 0.18
+  },
+  {
+    "question": "What aspect of the game's development has led to a significant loss of its original identity?",
+    "app_id": 3230960,
+    "chunk_id": "similar-3230960-242103940#1",
+    "kind": "similar_review",
+    "word_overlap": 0.38
+  },
+  {
+    "question": "What changes were made to the game's combat mechanics to balance the overall experience?",
+    "app_id": 3760980,
+    "chunk_id": "news-1842212951311581#4",
+    "kind": "news",
+    "word_overlap": 0.3
+  },
+  {
+    "question": "What issue did the player encounter with the game's reward system that made the experience frustrating?",
+    "app_id": 3868160,
+    "chunk_id": "similar-3868160-243834534#0",
+    "kind": "similar_review",
+    "word_overlap": 0.33
+  },
+  {
+    "question": "How does the narrative encourage players to reflect on their personal growth through their interactions with a character who represents their past self?",
+    "app_id": 4219000,
+    "chunk_id": "store-4219000#5",
+    "kind": "store",
+    "word_overlap": 0.0
+  },
+  {
+    "question": "What aspects of the game did the player find impressive, despite the overall disappointment?",
+    "app_id": 4260840,
+    "chunk_id": "similar-4260840-243665321#0",
+    "kind": "similar_review",
+    "word_overlap": 0.11
+  },
+  {
+    "question": "What issue did players encounter that prevented them from interacting with the game after a round ended?",
+    "app_id": 4502660,
+    "chunk_id": "similar-4502660-243894568#0",
+    "kind": "similar_review",
+    "word_overlap": 0.36
+  },
+  {
+    "question": "How does the game ensure a consistent and reliable experience across different platforms while maintaining its original control scheme?",
+    "app_id": 4600910,
+    "chunk_id": "store-4600910#7",
+    "kind": "store",
+    "word_overlap": 0.14
+  },
+  {
+    "question": "What should users do if they encounter issues while testing the preview version?",
+    "app_id": 4604660,
+    "chunk_id": "news-1851729137128866#3",
+    "kind": "news",
+    "word_overlap": 0.2
+  },
+  {
+    "question": "What issue arises when players obtain a special item and combine it with certain power-ups?",
+    "app_id": 4634150,
+    "chunk_id": "similar-4634150-243616117#0",
+    "kind": "similar_review",
+    "word_overlap": 0.0
+  },
+  {
+    "question": "What changes were made to improve the visibility of country status icons on the map?",
+    "app_id": 4689930,
+    "chunk_id": "news-1842846814451459#5",
+    "kind": "news",
+    "word_overlap": 0.44
+  },
+  {
+    "question": "How does the game effectively convey a sense of eerie, transitional environments?",
+    "app_id": 4733080,
+    "chunk_id": "similar-4733080-244043719#2",
+    "kind": "similar_review",
+    "word_overlap": 0.12
+  },
+  {
+    "question": "What is the significance of returning to a familiar location in the game's storyline?",
+    "app_id": 4814120,
+    "chunk_id": "store-4814120#1",
+    "kind": "store",
+    "word_overlap": 0.0
+  },
+  {
+    "question": "What is the main conflict involving the protagonist's ability to survive a specific form of execution?",
+    "app_id": 4843520,
+    "chunk_id": "store-4843520#0",
+    "kind": "store",
+    "word_overlap": 0.1
+  },
+  {
+    "question": "How has the game's complexity affected the experience for those who come back after some time?",
+    "app_id": 4877100,
+    "chunk_id": "similar-4877100-240800205#1",
+    "kind": "similar_review",
+    "word_overlap": 0.2
+  },
+  {
+    "question": "What major issue is preventing players from enjoying the game fully and causing them to leave negative feedback?",
+    "app_id": 4935330,
+    "chunk_id": "similar-4935330-240730695#0",
+    "kind": "similar_review",
+    "word_overlap": 0.36
+  },
+  {
+    "question": "What change was made in the recent update to improve the game's performance?",
+    "app_id": 4969370,
+    "chunk_id": "news-1850460852993187#0",
+    "kind": "news",
+    "word_overlap": 0.25
+  },
+  {
+    "question": "What issue does the reviewer highlight regarding the game's content and time investment?",
+    "app_id": 5128700,
+    "chunk_id": "similar-5128700-243248095#0",
+    "kind": "similar_review",
+    "word_overlap": 0.1
+  },
+  {
+    "question": "What aspect of the game's design frustrates players due to a lack of clarity about future goals and rewards?",
+    "app_id": 5131800,
+    "chunk_id": "similar-5131800-243190501#0",
+    "kind": "similar_review",
+    "word_overlap": 0.17
+  },
+  {
+    "question": "What actions can lead to others in the environment becoming alert and starting to wake up?",
+    "app_id": 5183520,
+    "chunk_id": "store-5183520#3",
+    "kind": "store",
+    "word_overlap": 0.0
+  },
+  {
+    "question": "What are some of the main issues players have encountered with the game's interface and progression system?",
+    "app_id": 5250940,
+    "chunk_id": "similar-5250940-243131386#1",
+    "kind": "similar_review",
+    "word_overlap": 0.33
+  },
+  {
+    "question": "What is the main concern raised about the company's use of AI in their development process?",
+    "app_id": 5319080,
+    "chunk_id": "similar-5319080-244072686#0",
+    "kind": "similar_review",
+    "word_overlap": 0.22
+  },
+  {
+    "question": "What is the reason for the delayed release of the game, and how does the developer plan to address it?",
+    "app_id": 5456650,
+    "chunk_id": "news-1852363463735648#0",
+    "kind": "news",
+    "word_overlap": 0.11
+  },
+  {
+    "question": "Why does the system experience repeated failures in the central component despite the available capacity?",
+    "app_id": 5577160,
+    "chunk_id": "similar-5577160-243905927#1",
+    "kind": "similar_review",
+    "word_overlap": 0.1
+  },
+  {
+    "question": "How can players customize their army's strategy and adapt their combat approach during gameplay?",
+    "app_id": 5622990,
+    "chunk_id": "store-5622990#1",
+    "kind": "store",
+    "word_overlap": 0.2
+  },
+  {
+    "question": "When does the game become available for purchase and what time zones are mentioned for the release date?",
+    "app_id": 5623750,
+    "chunk_id": "news-1851095567582975#0",
+    "kind": "news",
+    "word_overlap": 0.0
+  },
+  {
+    "question": "What options are available for managing inventory and customer transactions in the virtual retail environment?",
+    "app_id": 5629270,
+    "chunk_id": "store-5629270#3",
+    "kind": "store",
+    "word_overlap": 0.0
+  },
+  {
+    "question": "Should potential buyers avoid this title due to technical issues and lack of support from the development team?",
+    "app_id": 5659500,
+    "chunk_id": "similar-5659500-243117572#0",
+    "kind": "similar_review",
+    "word_overlap": 0.08
+  },
+  {
+    "question": "How long does it take to complete the initial setup before encountering new challenges in the game?",
+    "app_id": 5673600,
+    "chunk_id": "similar-5673600-242811414#0",
+    "kind": "similar_review",
+    "word_overlap": 0.3
+  },
+  {
+    "question": "What is the main method of survival in this post-apocalyptic setting?",
+    "app_id": 1637460,
+    "chunk_id": "store-1637460#1",
+    "kind": "store",
+    "word_overlap": 0.12
+  },
+  {
+    "question": "What new features are available on next-generation consoles in the latest update for the game?",
+    "app_id": 2590240,
+    "chunk_id": "news-1845383656381693#3",
+    "kind": "news",
+    "word_overlap": 0.22
+  },
+  {
+    "question": "How did the player respond to the repetitive and unengaging dialogue from the non-player characters?",
+    "app_id": 3230960,
+    "chunk_id": "similar-3230960-242246406#1",
+    "kind": "similar_review",
+    "word_overlap": 0.14
+  },
+  {
+    "question": "What new feature has been added to the game that was previously missing, and what does it offer in terms of gameplay variety?",
+    "app_id": 3760980,
+    "chunk_id": "news-1846651706691809#0",
+    "kind": "news",
+    "word_overlap": 0.15
+  },
+  {
+    "question": "What aspect of the game's design is the reviewer criticizing as being similar to other games in the same category?",
+    "app_id": 3868160,
+    "chunk_id": "similar-3868160-240479192#2",
+    "kind": "similar_review",
+    "word_overlap": 0.25
+  },
+  {
+    "question": "How does the interaction with the companion character influence the overall narrative and conclusion of the game?",
+    "app_id": 4219000,
+    "chunk_id": "store-4219000#2",
+    "kind": "store",
+    "word_overlap": 0.3
+  },
+  {
+    "question": "How do the game's progression systems impact the player's experience with the game's world?",
+    "app_id": 4260840,
+    "chunk_id": "similar-4260840-243928344#2",
+    "kind": "similar_review",
+    "word_overlap": 0.62
+  },
+  {
+    "question": "What recent update improved the player's ability to manage their position during gameplay while building structures?",
+    "app_id": 4502660,
+    "chunk_id": "news-1851729137128183#1",
+    "kind": "news",
+    "word_overlap": 0.29
+  },
+  {
+    "question": "How did the development team manage to recreate the game on a modern platform with high accuracy?",
+    "app_id": 4600910,
+    "chunk_id": "store-4600910#2",
+    "kind": "store",
+    "word_overlap": 0.2
+  },
+  {
+    "question": "How does the system evaluate a player's performance and impact their in-game reputation?",
+    "app_id": 4604660,
+    "chunk_id": "store-4604660#5",
+    "kind": "store",
+    "word_overlap": 0.11
+  },
+  {
+    "question": "How does the layout of the area contribute to the player's experience in terms of challenge and visual elements?",
+    "app_id": 4634150,
+    "chunk_id": "similar-4634150-243856259#1",
+    "kind": "similar_review",
+    "word_overlap": 0.0
+  },
+  {
+    "question": "How has the process of handling bigger deals changed recently, and what impact does this have on financial risk?",
+    "app_id": 4689930,
+    "chunk_id": "news-1842212951298094#3",
+    "kind": "news",
+    "word_overlap": 0.08
+  },
+  {
+    "question": "Why do players find the killer queue particularly frustrating compared to the survivor queue?",
+    "app_id": 4733080,
+    "chunk_id": "similar-4733080-235594448#1",
+    "kind": "similar_review",
+    "word_overlap": 0.38
+  },
+  {
+    "question": "How does the game allow players to navigate and explore different environments?",
+    "app_id": 4814120,
+    "chunk_id": "store-4814120#3",
+    "kind": "store",
+    "word_overlap": 0.0
+  },
+  {
+    "question": "Could expanding the game's length and adding more interactive elements improve the storytelling experience?",
+    "app_id": 4843520,
+    "chunk_id": "similar-4843520-243492432#2",
+    "kind": "similar_review",
+    "word_overlap": 0.18
+  },
+  {
+    "question": "What aspect of the game's design leads to a sense of stagnation and frustration for players?",
+    "app_id": 4877100,
+    "chunk_id": "similar-4877100-241596870#0",
+    "kind": "similar_review",
+    "word_overlap": 0.22
+  },
+  {
+    "question": "What is the main issue with the game's content variety and length?",
+    "app_id": 4935330,
+    "chunk_id": "similar-4935330-242686077#1",
+    "kind": "similar_review",
+    "word_overlap": 0.38
+  },
+  {
+    "question": "What is one major drawback players face when they cannot save their progress manually in the game?",
+    "app_id": 4969370,
+    "chunk_id": "similar-4969370-240820410#0",
+    "kind": "similar_review",
+    "word_overlap": 0.15
+  },
+  {
+    "question": "What is the recommended action for players who want to be notified when a new title is released?",
+    "app_id": 5128700,
+    "chunk_id": "news-1847286114046924#1",
+    "kind": "news",
+    "word_overlap": 0.11
+  },
+  {
+    "question": "How did the community's support impact the development of the game?",
+    "app_id": 5131800,
+    "chunk_id": "news-1848664643346164#0",
+    "kind": "news",
+    "word_overlap": 0.2
+  },
+  {
+    "question": "What is the main task of the gingerbread cookies in the game?",
+    "app_id": 5183520,
+    "chunk_id": "store-5183520#0",
+    "kind": "store",
+    "word_overlap": 0.5
+  },
+  {
+    "question": "What strategy should players use to maximize their rewards while exploring different planetary environments?",
+    "app_id": 5250940,
+    "chunk_id": "store-5250940#2",
+    "kind": "store",
+    "word_overlap": 0.17
+  },
+  {
+    "question": "What are some issues with the game's transportation system and map size that affect gameplay?",
+    "app_id": 5319080,
+    "chunk_id": "similar-5319080-242802915#0",
+    "kind": "similar_review",
+    "word_overlap": 0.27
+  },
+  {
+    "question": "Can players engage in romantic interactions with a prominent political figure while making critical decisions that impact the storyline?",
+    "app_id": 5456650,
+    "chunk_id": "store-5456650#1",
+    "kind": "store",
+    "word_overlap": 0.0
+  },
+  {
+    "question": "What aspect of the game's design could be improved to add more variety and engagement throughout the experience?",
+    "app_id": 5577160,
+    "chunk_id": "similar-5577160-243404204#0",
+    "kind": "similar_review",
+    "word_overlap": 0.18
+  },
+  {
+    "question": "How does the gameplay experience differ when using a controller versus a keyboard, particularly in terms of aiming and memory functionality?",
+    "app_id": 5622990,
+    "chunk_id": "similar-5622990-242048197#0",
+    "kind": "similar_review",
+    "word_overlap": 0.21
+  },
+  {
+    "question": "What aspect of the game's experience is most frustrating for players?",
+    "app_id": 5623750,
+    "chunk_id": "similar-5623750-243602040#0",
+    "kind": "similar_review",
+    "word_overlap": 0.29
+  },
+  {
+    "question": "Can players customize their environment with various furniture and decorations, and how many players can participate in the game?",
+    "app_id": 5629270,
+    "chunk_id": "store-5629270#4",
+    "kind": "store",
+    "word_overlap": 0.18
+  },
+  {
+    "question": "What are the different environments players can explore as they progress through the game?",
+    "app_id": 5659500,
+    "chunk_id": "store-5659500#0",
+    "kind": "store",
+    "word_overlap": 0.11
+  },
+  {
+    "question": "Can players work together to eliminate the zombies without facing any time constraints or health penalties?",
+    "app_id": 5673600,
+    "chunk_id": "store-5673600#0",
+    "kind": "store",
+    "word_overlap": 0.27
+  }
+]

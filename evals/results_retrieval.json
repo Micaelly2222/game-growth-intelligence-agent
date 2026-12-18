@@ -1,0 +1,26 @@
+{
+  "questions": 120,
+  "missing_passages": 0,
+  "chunks": 1222,
+  "average_chunks_per_game": 40.7,
+  "modes": {
+    "bm25": {
+      "recall@1": 0.225,
+      "recall@3": 0.383,
+      "recall@5": 0.517,
+      "mrr@10": 0.353
+    },
+    "embeddings": {
+      "recall@1": 0.333,
+      "recall@3": 0.5,
+      "recall@5": 0.667,
+      "mrr@10": 0.467
+    },
+    "hybrid": {
+      "recall@1": 0.275,
+      "recall@3": 0.525,
+      "recall@5": 0.658,
+      "mrr@10": 0.434
+    }
+  }
+}
