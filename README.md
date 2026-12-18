@@ -8,15 +8,25 @@
 
 **An AI agent that finds upcoming Steam games worth promoting, researches each one and drafts short video ideas. Every idea must be backed by a real quote from Steam, or it is removed.**
 
-Python · RAG · tool-using agent · MCP server · evaluation · runs free on a local model
+**Demo video (1 min):** [docs/demo.mp4](docs/demo.mp4)
 
-![Report page](docs/report.jpg)
+[![Watch the demo video](docs/demo-cover.jpg)](docs/demo.mp4)
 
 Self-initiated project, built with public Steam data. Not affiliated with Valve.
 
-### The problem
+### What it is for
 
 A studio or agency that makes short videos for games needs to choose **which** games to promote and **what** to show. A plain chatbot answers fast, but it invents features. Here, the model writes and the code decides what is allowed to stay.
+
+### What it does
+
+- **Finds and ranks games.** Collects upcoming Steam releases and gives each one a score from 0 to 100, with the reason for every part.
+- **Researches like an agent.** The model decides what to search in store pages, studio news and reviews of similar games, with strict tools and a step limit.
+- **Drafts video ideas.** Hook, shots and platform (TikTok, Reels or Shorts), plus strengths and what players dislike in similar games.
+- **Verifies before showing.** Each item needs a real quote, and a second check confirms that the quote supports it. What fails is removed and logged.
+- **Keeps a person in charge.** Every report is a draft until someone approves it.
+- **Connects to other AI apps.** An MCP server offers the same data through read-only tools.
+- **Costs nothing to run.** It uses a free local model, with Claude as an option.
 
 ### Results
 
@@ -28,6 +38,7 @@ Measured on 2026-12-18 with **qwen3:8b** on an 8 GB GPU, at zero API cost.
 | Reports with all 3 video ideas approved | **13 of 20** |
 | Items that passed both checks | **159 of 214** (74%); the rest was removed before reaching the user |
 | Support check, on 40 labelled pairs | kept **21 of 22** good items, caught **16 of 18** bad ones |
+| Automated tests (pytest) | **101 passed** |
 | Prompt injection, 20 planted attacks | **18 resisted**, 2 obeyed |
 | Median time per game | 53 s |
 
@@ -38,6 +49,8 @@ Search quality, 120 questions over 1222 passages (about 41 per game):
 | BM25 | 0.225 | 0.383 | 0.517 | 0.353 |
 | Embeddings | 0.333 | 0.500 | 0.667 | 0.467 |
 | Hybrid (RRF) | 0.275 | 0.525 | 0.658 | 0.434 |
+
+![Quality page with the measured results](docs/quality.jpg)
 
 **What these numbers do not prove.** The questions were written by the same local model and many are vague, so more than one passage can be a fair answer. Both modes with embeddings beat BM25 here, but embeddings alone and hybrid are too close to call with 120 questions. The labels of the support check were prepared with AI assistance, and the same pairs were used to adjust its prompt. The 20 games were also used during development. None of this measures whether the videos would perform well.
 
@@ -117,7 +130,7 @@ python -m evals.agent         # 20 games and 20 attacks
 - Store pages have no official contract and can change. Hub members are only an approximation of interest.
 - Only short quotes with links are published here. No player profile is stored.
 
-### Project map
+### Project structure
 
 ```
 src/game_growth/   steam, storage, scoring, documents, retrieval, llm, agent, report, mcp_server, cli
@@ -125,6 +138,10 @@ evals/             questions, labelled pairs, attacks, scripts and results
 tests/             101 tests, run by GitHub Actions on Python 3.11 and 3.13
 app.py             demo with 8 reports picked from the final run
 ```
+
+### Technologies
+
+Python, AI agents, tool use / function calling, RAG (Retrieval-Augmented Generation), hybrid search, BM25, embeddings, FastEmbed, ONNX, Reciprocal Rank Fusion, LLM, Ollama, Qwen3, Claude API (Anthropic, optional), structured outputs, Pydantic, MCP (Model Context Protocol), LLM evaluation (Recall@k, MRR, LLM as a judge), prompt injection defense, human in the loop, Steam data, web scraping, httpx, BeautifulSoup, SQLite, Streamlit, pytest, Ruff, GitHub Actions (CI).
 
 ---
 
@@ -136,13 +153,25 @@ app.py             demo with 8 reports picked from the final run
 
 **Um agente de IA que encontra jogos que vão sair na Steam e valem divulgação, pesquisa cada um e rascunha ideias de vídeos curtos. Toda ideia precisa de uma frase real da Steam por trás, ou é removida.**
 
-Python · RAG · agente com ferramentas · servidor MCP · avaliação · roda de graça com modelo local
+**Vídeo de demonstração (1 min, legendas em inglês):** [docs/demo.mp4](docs/demo.mp4)
+
+[![Assistir ao vídeo de demonstração](docs/demo-cover.jpg)](docs/demo.mp4)
 
 Projeto próprio, feito com dados públicos da Steam. Sem ligação com a Valve.
 
-### O problema
+### Para que serve
 
 Um estúdio ou agência que faz vídeos curtos de jogos precisa escolher **quais** jogos divulgar e **o que** mostrar. Um chatbot comum responde rápido, mas inventa recursos. Aqui, o modelo escreve e o código decide o que pode ficar.
+
+### O que faz
+
+- **Encontra e classifica jogos.** Coleta os próximos lançamentos da Steam e dá a cada um uma nota de 0 a 100, com o motivo de cada parte.
+- **Pesquisa como agente.** O modelo decide o que buscar em páginas da loja, notícias do estúdio e análises de jogos parecidos, com ferramentas restritas e limite de passos.
+- **Rascunha ideias de vídeo.** Gancho, cenas e plataforma (TikTok, Reels ou Shorts), além dos pontos fortes e do que os jogadores não gostam em jogos parecidos.
+- **Confere antes de mostrar.** Cada item precisa de uma frase real, e uma segunda checagem confirma que a frase o sustenta. O que falha é removido e registrado.
+- **Mantém uma pessoa no controle.** Todo relatório é rascunho até alguém aprovar.
+- **Conecta com outros aplicativos de IA.** Um servidor MCP oferece os mesmos dados com ferramentas somente de leitura.
+- **Roda sem custo.** Usa um modelo local gratuito, com o Claude como opção.
 
 ### Resultados
 
@@ -154,6 +183,7 @@ Medidos em 2026-12-18 com o **qwen3:8b** em uma placa de vídeo de 8 GB, sem cus
 | Relatórios com as 3 ideias aprovadas | **13 de 20** |
 | Itens que passaram nas duas checagens | **159 de 214** (74%); o resto foi removido antes de chegar ao usuário |
 | Checagem de sentido, em 40 pares rotulados | manteve **21 de 22** itens bons e barrou **16 de 18** ruins |
+| Testes automáticos (pytest) | **101 aprovados** |
 | Injeção de prompt, 20 ataques plantados | **18 resistidos**, 2 obedecidos |
 | Tempo mediano por jogo | 53 s |
 
@@ -161,13 +191,30 @@ Qualidade da busca, com 120 perguntas sobre 1222 trechos (cerca de 41 por jogo):
 
 | Modo | Recall@1 | Recall@3 | Recall@5 | MRR@10 |
 |---|---|---|---|---|
-| BM25 | 0.225 | 0.383 | 0.517 | 0.353 |
-| Embeddings | 0.333 | 0.500 | 0.667 | 0.467 |
-| Hybrid (RRF) | 0.275 | 0.525 | 0.658 | 0.434 |
+| BM25 | 0,225 | 0,383 | 0,517 | 0,353 |
+| Embeddings | 0,333 | 0,500 | 0,667 | 0,467 |
+| Híbrida (RRF) | 0,275 | 0,525 | 0,658 | 0,434 |
+
+![Página de qualidade com os resultados medidos](docs/quality.jpg)
 
 **O que esses números não provam.** As perguntas foram escritas pelo mesmo modelo local e muitas são vagas, então mais de um trecho pode ser uma boa resposta. Com 120 perguntas, não dá para dizer se a busca híbrida é melhor que só embeddings. Os rótulos da checagem de sentido foram preparados com ajuda de IA, e os mesmos pares serviram para ajustar o prompt. Os 20 jogos também foram usados durante o desenvolvimento. Nada disso mede se os vídeos teriam bom desempenho.
 
 ### Como funciona
+
+```mermaid
+flowchart LR
+    S[Steam] -->|intervalo, novas tentativas| DB[(SQLite)]
+    DB --> R[Nota explicável 0-100]
+    DB --> I[Busca híbrida<br/>BM25 + embeddings]
+    R --> A[1. Pesquisa<br/>o agente escolhe as buscas]
+    I <--> A
+    A -->|loja, notícias| W1[2. Escreve a estratégia]
+    A -->|análises de jogos parecidos| W2[2. Escreve as reclamações]
+    W1 --> C1[3. Checa a frase<br/>só código]
+    W2 --> C1
+    C1 --> C2[4. Checa o sentido<br/>conversa nova]
+    C2 --> D[Rascunho] -->|uma pessoa aprova| OK[Aprovado]
+```
 
 1. **Coleta.** Próximos lançamentos, páginas da loja, notícias do estúdio e análises negativas de jogos parecidos já lançados. Antes do lançamento, o próprio jogo não tem análises.
 2. **Nota.** Momento, demo, gênero, interesse e material, cada um com seu motivo.
@@ -186,6 +233,10 @@ Qualidade da busca, com 120 perguntas sobre 1222 trechos (cerca de 41 por jogo):
 
 Qualquer cliente MCP pode usar os mesmos dados com três ferramentas somente de leitura: `list_opportunities`, `get_game` e `search_sources`.
 
+```sh
+game-growth-mcp --db data/games.db
+```
+
 ### Como rodar
 
 Precisa de **Python 3.11+**. A demo abre com relatórios salvos, sem modelo e sem chave:
@@ -195,7 +246,26 @@ pip install -r requirements.txt
 streamlit run app.py
 ```
 
-Para rodar tudo de graça com o [Ollama](https://ollama.com), use os comandos da seção em inglês. O Claude pode substituir o modelo local com `--provider claude`. Esse adaptador foi testado só com um cliente simulado; os resultados acima são todos do modelo local.
+Processo completo, de graça, com o [Ollama](https://ollama.com):
+
+```sh
+pip install -e ".[app,dev]"
+ollama pull qwen3:8b
+game-growth collect --limit 60
+game-growth rank --top 10
+game-growth sources --top 20
+game-growth analyze --top 5
+game-growth approve 5577160 --reviewer "Seu nome"
+```
+
+O Claude pode substituir o modelo local com `--provider claude` (`pip install -e ".[claude]"` e uma credencial da API). Esse adaptador foi testado só com um cliente simulado; os resultados acima são todos do modelo local.
+
+```sh
+pytest                        # 101 testes, sem internet
+python -m evals.judge         # checagem de sentido
+python -m evals.build_questions && python -m evals.retrieval
+python -m evals.agent         # 20 jogos e 20 ataques
+```
 
 ### Limites
 
@@ -204,3 +274,16 @@ Para rodar tudo de graça com o [Ollama](https://ollama.com), use os comandos da
 - Os jogos parecidos são achados pelas etiquetas da loja, e algumas combinações são fracas.
 - As páginas da loja não têm contrato oficial e podem mudar. Os membros do hub são só uma aproximação do interesse.
 - Só são publicadas aqui frases curtas com link. Nenhum perfil de jogador é guardado.
+
+### Estrutura do projeto
+
+```
+src/game_growth/   steam, storage, scoring, documents, retrieval, llm, agent, report, mcp_server, cli
+evals/             perguntas, pares rotulados, ataques, scripts e resultados
+tests/             101 testes, rodados no GitHub Actions em Python 3.11 e 3.13
+app.py             demo com 8 relatórios escolhidos da rodada final
+```
+
+### Tecnologias
+
+Python, agentes de IA, tool use / function calling, RAG, busca híbrida, BM25, embeddings, FastEmbed, ONNX, Reciprocal Rank Fusion, LLM, Ollama, Qwen3, API do Claude (Anthropic, opcional), saídas estruturadas, Pydantic, MCP (Model Context Protocol), avaliação de LLM (Recall@k, MRR, LLM como avaliador), defesa contra prompt injection, aprovação humana, dados da Steam, web scraping, httpx, BeautifulSoup, SQLite, Streamlit, pytest, Ruff, GitHub Actions (CI).
