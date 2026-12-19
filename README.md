@@ -12,7 +12,7 @@
 
 ![Demo of the agent reports, sources, score and measured quality](docs/demo.gif)
 
-**Full HD video (33 s):** [download the MP4](https://github.com/Micaelly2222/game-growth-intelligence-agent/raw/main/docs/demo.mp4)
+**Full HD video (1 min):** [download the MP4](https://github.com/Micaelly2222/game-growth-intelligence-agent/raw/main/docs/demo.mp4)
 
 Self-initiated project, built with public Steam data. Not affiliated with Valve.
 
@@ -194,7 +194,7 @@ Python, AI agents, tool use / function calling, RAG (Retrieval-Augmented Generat
 
 ![Demonstração dos relatórios, fontes, nota e qualidade medida](docs/demo-pt.gif)
 
-**Vídeo em Full HD (33 s):** [baixar o MP4](https://github.com/Micaelly2222/game-growth-intelligence-agent/raw/main/docs/demo-pt.mp4)
+**Vídeo em Full HD (1 min):** [baixar o MP4](https://github.com/Micaelly2222/game-growth-intelligence-agent/raw/main/docs/demo-pt.mp4)
 
 Projeto próprio, feito com dados públicos da Steam. Sem ligação com a Valve.
 
