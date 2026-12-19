@@ -1,0 +1,210 @@
+{
+  "app_id": 4555310,
+  "name": "Fenestra: my focus, her future",
+  "store_url": "https://store.steampowered.com/app/4555310/",
+  "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4555310/45e610f3b5a60c63ddbc74e0ed72ad216e043d3a/header.jpg?t=1797328286",
+  "studio": {
+    "developers": [
+      "STAYRESIDENT"
+    ],
+    "publishers": [
+      "STAYRESIDENT"
+    ],
+    "website": null
+  },
+  "facts": {
+    "release": "Jan 7, 2027",
+    "has_demo": true,
+    "genres": [
+      "Indie"
+    ],
+    "followers": 1958,
+    "score": 100.0,
+    "score_parts": [
+      {
+        "name": "timing",
+        "points": 30.0,
+        "maximum": 30,
+        "reason": "releases in 19 days, inside the client's window"
+      },
+      {
+        "name": "playable",
+        "points": 20.0,
+        "maximum": 20,
+        "reason": "has a demo to record and for players to try"
+      },
+      {
+        "name": "fit",
+        "points": 15.0,
+        "maximum": 15,
+        "reason": "like the reference games (Casual, Simulation, Anime)"
+      },
+      {
+        "name": "traction",
+        "points": 20.0,
+        "maximum": 20,
+        "reason": "1958 followers, the studio size the client looks for"
+      },
+      {
+        "name": "footage",
+        "points": 15.0,
+        "maximum": 15,
+        "reason": "2 trailer(s) and 9 screenshots"
+      }
+    ]
+  },
+  "report": {
+    "draft": {
+      "audience": [
+        "Casual players",
+        "Simulation fans",
+        "Anime and visual novel fans"
+      ],
+      "strengths": [
+        {
+          "claim": "Fenestra includes a Pomodoro Timer, To-Do List, Weekly Habit Tracker, and Focus BGM Player for productivity.",
+          "quote": "The game includes a range of focus support features designed for everyday work.",
+          "source_id": "store-4555310#5"
+        },
+        {
+          "claim": "Players can customize ambient sounds and adjust individual volume levels.",
+          "quote": "Individual volume levels can now be adjusted through the BGM player's volume mixer.",
+          "source_id": "news-1851729137116539#2"
+        },
+        {
+          "claim": "Fenestra allows players to edit room layouts and hide or change item appearances.",
+          "quote": "When editing the room, you can now change the appearance of certain items or hide them.",
+          "source_id": "news-1851729137116539#2"
+        }
+      ],
+      "audience_complaints": [
+        {
+          "claim": "Players found the game's storyline too forced and overbearing from the start.",
+          "quote": "This game forces the 'something to teach you' storyline a bit too hard from moment 1",
+          "source_id": "similar-4555310-242509469#0"
+        },
+        {
+          "claim": "Players disliked the clunky controls that hindered gameplay enjoyment.",
+          "quote": "I also found the controls clunky, which didn't help with my enjoyment of the work task part",
+          "source_id": "similar-4555310-242509469#0"
+        }
+      ],
+      "video_ideas": [
+        {
+          "hook": "A girl woke up inside my PC, and she only remembers her name.",
+          "shots": [
+            "The focus app opens as usual",
+            "Fenestra appears on screen",
+            "Her first words"
+          ],
+          "platform": "TikTok",
+          "quote": "When you launch the focus support software, a girl who should not exist appears before you.",
+          "source_id": "store-4555310#1"
+        },
+        {
+          "hook": "You study, she grows. Your real work writes her story.",
+          "shots": [
+            "The Pomodoro timer starts",
+            "Fenestra sits down and works beside you",
+            "Her abilities go up with the time you focused"
+          ],
+          "platform": "YouTube Shorts",
+          "quote": "When you start the Pomodoro timer, Fenestra sits down at her desk and works on her own assignments beside you.",
+          "source_id": "store-4555310#3"
+        },
+        {
+          "hook": "Cheerful, clingy or goddess? You decide who she becomes.",
+          "shots": [
+            "A conversation with her",
+            "Cuts between different personalities",
+            "The question: which one would you get?"
+          ],
+          "platform": "TikTok",
+          "quote": "Depending on your relationship with her and the abilities you nurture, Fenestra can develop into nine distinct personalities",
+          "source_id": "store-4555310#4"
+        }
+      ]
+    },
+    "rejected": []
+  },
+  "sources": {
+    "store-4555310#5": {
+      "kind": "store",
+      "title": "Fenestra: my focus, her future store page",
+      "url": "https://store.steampowered.com/app/4555310/"
+    },
+    "news-1851729137116539#2": {
+      "kind": "news",
+      "title": "Demo Version Update: Now Supporting Sony's Spatial Reality Display \"ELF-MN1\"",
+      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137116539"
+    },
+    "similar-4555310-242509469#0": {
+      "kind": "similar_review",
+      "title": "Negative review of the similar game inKONBINI: One Store. Many Stories",
+      "url": "https://steamcommunity.com/app/2723430/reviews/"
+    },
+    "store-4555310#1": {
+      "kind": "store",
+      "title": "Fenestra: my focus, her future store page",
+      "url": "https://store.steampowered.com/app/4555310/"
+    },
+    "store-4555310#3": {
+      "kind": "store",
+      "title": "Fenestra: my focus, her future store page",
+      "url": "https://store.steampowered.com/app/4555310/"
+    },
+    "store-4555310#4": {
+      "kind": "store",
+      "title": "Fenestra: my focus, her future store page",
+      "url": "https://store.steampowered.com/app/4555310/"
+    }
+  },
+  "trace": {
+    "model": "qwen3:8b",
+    "steps": [
+      {
+        "tool": "search_sources",
+        "query": "player interaction",
+        "about": "this_game",
+        "origin": "agent",
+        "results": [
+          "store-4555310#5",
+          "news-1851729137116539#2",
+          "news-1846651706680858#4",
+          "news-1846651706680858#5"
+        ]
+      },
+      {
+        "tool": "search_sources",
+        "query": "game mechanics",
+        "about": "this_game",
+        "origin": "agent",
+        "results": [
+          "news-1846651706680858#4",
+          "store-4555310#5",
+          "news-1846651706680858#5",
+          "news-1851729137131694#2"
+        ]
+      },
+      {
+        "tool": "search_sources",
+        "query": "player complaints",
+        "about": "similar_games",
+        "origin": "agent",
+        "results": [
+          "similar-4555310-242509469#0",
+          "similar-4555310-243432651#0"
+        ]
+      }
+    ],
+    "searches": 3,
+    "fallback_searches": 0,
+    "rewrites": 0,
+    "input_tokens": 5655,
+    "output_tokens": 1237,
+    "seconds": 31.6
+  },
+  "status": "draft",
+  "created_at": "2026-12-19T18:23:36.277156+00:00",
+  "reviewed_by": null
+}

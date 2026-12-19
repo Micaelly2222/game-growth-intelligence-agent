@@ -1,0 +1,223 @@
+{
+  "app_id": 4988360,
+  "name": "Guardian Above the Domes",
+  "store_url": "https://store.steampowered.com/app/4988360/",
+  "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4988360/d93f38a2aa70df9945bf377e7390231e6870c3bf/header.jpg?t=1797535435",
+  "studio": {
+    "developers": [
+      "Greyhaven Craft"
+    ],
+    "publishers": [
+      "Greyhaven Craft"
+    ],
+    "website": null
+  },
+  "facts": {
+    "release": "Jan 8, 2027",
+    "has_demo": true,
+    "genres": [
+      "Indie"
+    ],
+    "followers": 99,
+    "score": 96.2,
+    "score_parts": [
+      {
+        "name": "timing",
+        "points": 30.0,
+        "maximum": 30,
+        "reason": "releases in 20 days, inside the client's window"
+      },
+      {
+        "name": "playable",
+        "points": 20.0,
+        "maximum": 20,
+        "reason": "has a demo to record and for players to try"
+      },
+      {
+        "name": "fit",
+        "points": 12.0,
+        "maximum": 15,
+        "reason": "like the reference games (Simulation, Physics)"
+      },
+      {
+        "name": "traction",
+        "points": 20.0,
+        "maximum": 20,
+        "reason": "99 followers, the studio size the client looks for"
+      },
+      {
+        "name": "footage",
+        "points": 14.2,
+        "maximum": 15,
+        "reason": "2 trailer(s) and 7 screenshots"
+      }
+    ]
+  },
+  "report": {
+    "draft": {
+      "audience": [
+        "Strategy players",
+        "Simulation fans",
+        "Puzzle fans"
+      ],
+      "strengths": [
+        {
+          "claim": "Players can salvage orbital assets and uncover the planet's history.",
+          "quote": "Between passes, salvage abandoned orbital assets, restore the station, and uncover a history buried beneath the dust.",
+          "source_id": "store-4988360#1"
+        },
+        {
+          "claim": "Guardian Above the Domes features realistic orbital mechanics with real Keplerian physics.",
+          "quote": "The world is built on plausible parameters, while orbital motion and projectile trajectories are governed by real Keplerian mechanics.",
+          "source_id": "store-4988360#1"
+        },
+        {
+          "claim": "The game includes a cat-shaped AI companion.",
+          "quote": "Together with a cat-shaped AI, defend humanity's last domed cities through orbital bombardment.",
+          "source_id": "store-4988360#0"
+        }
+      ],
+      "audience_complaints": [
+        {
+          "claim": "Players dislike the repetitive and overly grinding mission system.",
+          "quote": "The missions are brutally repetitive and require an unreasonable amount of grinding.",
+          "source_id": "similar-4988360-241273843#2"
+        },
+        {
+          "claim": "Players find the progression system to be unbalanced and tedious.",
+          "quote": "Having to collect 250,000 Magnesium and another 150,000 Chromium just to unlock a medium Ore Detector is excessive.",
+          "source_id": "similar-4988360-241273843#2"
+        },
+        {
+          "claim": "Players are frustrated by the lack of clear guidance and information about game mechanics.",
+          "quote": "There were no notes or indicators defining parameters for grids or what causes a grid to de-spawn.",
+          "source_id": "similar-4988360-242027879#0"
+        }
+      ],
+      "video_ideas": [
+        {
+          "hook": "You and a cat-shaped AI have to defend the last domed cities.",
+          "shots": [
+            "The last domed cities seen from orbit",
+            "The cat-shaped AI",
+            "The bombardment begins"
+          ],
+          "platform": "TikTok",
+          "quote": "Together with a cat-shaped AI, defend humanity's last domed cities through orbital bombardment.",
+          "source_id": "store-4988360#0"
+        },
+        {
+          "hook": "Fire from orbit and follow the shot all the way down.",
+          "shots": [
+            "The target chosen on the tactical map",
+            "The 3D camera following the projectile",
+            "The impact"
+          ],
+          "platform": "YouTube Shorts",
+          "quote": "Added a small 3D camera window so you can watch your projectiles fly and hit their targets while staying on the tactical map.",
+          "source_id": "news-1851729137124792#0"
+        },
+        {
+          "hook": "You only have a few moments over the target. Then the orbit takes you away.",
+          "shots": [
+            "The station approaching the area",
+            "Strikes launched against the clock",
+            "The window closes"
+          ],
+          "platform": "TikTok",
+          "quote": "Combat unfolds in real time during brief orbital pass windows.",
+          "source_id": "store-4988360#0"
+        }
+      ]
+    },
+    "rejected": [
+      {
+        "section": "strengths",
+        "text": "Guardian Above the Domes features realistic orbital mechanics with real Keplerian physics.",
+        "reason": "quote does not appear in the source"
+      },
+      {
+        "section": "strengths",
+        "text": "The game includes a cat-shaped AI companion named Mu.",
+        "reason": "quote does not support the statement: The quote mentions a cat-shaped AI companion, which aligns with the statement about the game including a cat-shaped AI companion named Mu. However, the quote does not explicitly name the AI companion 'Mu,' which is a specific detail in the statement. Since the statement adds a concrete detail (the name 'Mu') that the quote lacks, the support is not complete."
+      }
+    ]
+  },
+  "sources": {
+    "store-4988360#1": {
+      "kind": "store",
+      "title": "Guardian Above the Domes store page",
+      "url": "https://store.steampowered.com/app/4988360/"
+    },
+    "store-4988360#0": {
+      "kind": "store",
+      "title": "Guardian Above the Domes store page",
+      "url": "https://store.steampowered.com/app/4988360/"
+    },
+    "news-1851729137124792#0": {
+      "kind": "news",
+      "title": "Demo Update 0.4.0",
+      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137124792"
+    },
+    "similar-4988360-241273843#2": {
+      "kind": "similar_review",
+      "title": "Negative review of the similar game Space Engineers 2",
+      "url": "https://steamcommunity.com/app/1133870/reviews/"
+    },
+    "similar-4988360-242027879#0": {
+      "kind": "similar_review",
+      "title": "Negative review of the similar game Space Engineers",
+      "url": "https://steamcommunity.com/app/244850/reviews/"
+    }
+  },
+  "trace": {
+    "model": "qwen3:8b",
+    "steps": [
+      {
+        "tool": "search_sources",
+        "query": "player abilities and gameplay mechanics",
+        "about": "this_game",
+        "origin": "agent",
+        "results": [
+          "news-1851729137124792#1",
+          "store-4988360#1",
+          "store-4988360#0",
+          "news-1851729137124792#0"
+        ]
+      },
+      {
+        "tool": "search_sources",
+        "query": "unique features and visual style",
+        "about": "this_game",
+        "origin": "agent",
+        "results": [
+          "store-4988360#2",
+          "news-1845383656379858#0",
+          "news-1851729137124792#1",
+          "news-1847920302229328#0"
+        ]
+      },
+      {
+        "tool": "search_sources",
+        "query": "common complaints and issues",
+        "about": "similar_games",
+        "origin": "agent",
+        "results": [
+          "similar-4988360-241273843#2",
+          "similar-4988360-241273843#1",
+          "similar-4988360-241273843#0",
+          "similar-4988360-242027879#0"
+        ]
+      }
+    ],
+    "searches": 3,
+    "fallback_searches": 0,
+    "rewrites": 1,
+    "input_tokens": 9998,
+    "output_tokens": 2217,
+    "seconds": 56.4
+  },
+  "status": "draft",
+  "created_at": "2026-12-19T18:27:14.801374+00:00",
+  "reviewed_by": null
+}

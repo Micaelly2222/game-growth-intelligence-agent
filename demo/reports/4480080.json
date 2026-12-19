@@ -1,0 +1,206 @@
+{
+  "app_id": 4480080,
+  "name": "Scream Operator: Haunted House Manager",
+  "store_url": "https://store.steampowered.com/app/4480080/",
+  "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4480080/d5b104a7428b253b7797bc25c1e92e1bc2dcaebb/header.jpg?t=1797497688",
+  "studio": {
+    "developers": [
+      "Japhet Interactive"
+    ],
+    "publishers": [
+      "Gamersky Games",
+      "Level Up Gaming Publishing"
+    ],
+    "website": null
+  },
+  "facts": {
+    "release": "Jan 26, 2027",
+    "has_demo": true,
+    "genres": [
+      "Casual",
+      "Indie",
+      "Simulation",
+      "Strategy"
+    ],
+    "followers": 772,
+    "score": 94.0,
+    "score_parts": [
+      {
+        "name": "timing",
+        "points": 30.0,
+        "maximum": 30,
+        "reason": "releases in 38 days, inside the client's window"
+      },
+      {
+        "name": "playable",
+        "points": 20.0,
+        "maximum": 20,
+        "reason": "has a demo to record and for players to try"
+      },
+      {
+        "name": "fit",
+        "points": 9.0,
+        "maximum": 15,
+        "reason": "like the reference games (Simulation)"
+      },
+      {
+        "name": "traction",
+        "points": 20.0,
+        "maximum": 20,
+        "reason": "772 followers, the studio size the client looks for"
+      },
+      {
+        "name": "footage",
+        "points": 15.0,
+        "maximum": 15,
+        "reason": "2 trailer(s) and 13 screenshots"
+      }
+    ]
+  },
+  "report": {
+    "draft": {
+      "audience": [
+        "Casual players",
+        "Simulation fans",
+        "Strategy players"
+      ],
+      "strengths": [
+        {
+          "claim": "The developer researched how real haunted houses operate.",
+          "quote": "I have done A LOT of research on real-life haunted house operating procedures and aesthetics.",
+          "source_id": "news-1848557880478682#0"
+        },
+        {
+          "claim": "Players manage queues, power, and carts in real-time.",
+          "quote": "Load guests, trigger scares, route carts, and keep the power alive as the queue surges.",
+          "source_id": "store-4480080#0"
+        }
+      ],
+      "audience_complaints": [
+        {
+          "claim": "Players found the gameplay loop repetitive and unengaging over time.",
+          "quote": "The core gameplay loop begins to feel very repetitive a couple hours in.",
+          "source_id": "similar-4480080-242720807#0"
+        },
+        {
+          "claim": "Players were uninterested in the story and found it poorly written.",
+          "quote": "The ending was so poorly written I completed the game feeling like my time was wasted.",
+          "source_id": "similar-4480080-242720807#0"
+        },
+        {
+          "claim": "Players expected more depth from the main task.",
+          "quote": "for what's supposed to be a repair game, there's no 'diagnostics' required in any way, and you can't quote repair prices to customers at all based on the actual required work",
+          "source_id": "similar-4480080-240606139#0"
+        }
+      ],
+      "video_ideas": [
+        {
+          "hook": "You are the person behind every scream at the haunted house.",
+          "shots": [
+            "The dark control room",
+            "The cart entering the room",
+            "The button that triggers the scare"
+          ],
+          "platform": "TikTok",
+          "quote": "One booth. One haunted ride. Every scream in your hands.",
+          "source_id": "store-4480080#0"
+        },
+        {
+          "hook": "Miss the timing and the whole ride jams.",
+          "shots": [
+            "The queue growing",
+            "Carts, doors and power at the same time",
+            "Everything jams"
+          ],
+          "platform": "YouTube Shorts",
+          "quote": "Miss the timing and the whole operation starts to jam.",
+          "source_id": "store-4480080#0"
+        },
+        {
+          "hook": "Let's build the scariest room in the park.",
+          "shots": [
+            "The empty room",
+            "Props, lights and animatronics being placed",
+            "The first guests going through"
+          ],
+          "platform": "TikTok",
+          "quote": "Place props, lighting, and animatronics to raise the ride's Scare potential",
+          "source_id": "store-4480080#0"
+        }
+      ]
+    },
+    "rejected": []
+  },
+  "sources": {
+    "news-1848557880478682#0": {
+      "kind": "news",
+      "title": "Behind the Control Room: Real-life inspiration",
+      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1848557880478682"
+    },
+    "store-4480080#0": {
+      "kind": "store",
+      "title": "Scream Operator: Haunted House Manager store page",
+      "url": "https://store.steampowered.com/app/4480080/"
+    },
+    "similar-4480080-242720807#0": {
+      "kind": "similar_review",
+      "title": "Negative review of the similar game ReStory: Chill Electronics Repairs",
+      "url": "https://steamcommunity.com/app/3812600/reviews/"
+    },
+    "similar-4480080-240606139#0": {
+      "kind": "similar_review",
+      "title": "Negative review of the similar game ReStory: Chill Electronics Repairs",
+      "url": "https://steamcommunity.com/app/3812600/reviews/"
+    }
+  },
+  "trace": {
+    "model": "qwen3:8b",
+    "steps": [
+      {
+        "tool": "search_sources",
+        "query": "manage a haunted house",
+        "about": "this_game",
+        "origin": "agent",
+        "results": [
+          "news-1848557880478682#0",
+          "store-4480080#2",
+          "store-4480080#0",
+          "store-4480080#1"
+        ]
+      },
+      {
+        "tool": "search_sources",
+        "query": "survive supernatural threats",
+        "about": "this_game",
+        "origin": "agent",
+        "results": [
+          "store-4480080#1",
+          "store-4480080#0",
+          "news-1851095567591029#0",
+          "news-1851095567591029#1"
+        ]
+      },
+      {
+        "tool": "search_sources",
+        "query": "management sim with failure consequences",
+        "about": "similar_games",
+        "origin": "agent",
+        "results": [
+          "similar-4480080-242720807#0",
+          "similar-4480080-242329243#0",
+          "similar-4480080-240606139#0",
+          "similar-4480080-242720807#1"
+        ]
+      }
+    ],
+    "searches": 3,
+    "fallback_searches": 0,
+    "rewrites": 0,
+    "input_tokens": 8993,
+    "output_tokens": 1392,
+    "seconds": 37.0
+  },
+  "status": "draft",
+  "created_at": "2026-12-19T18:36:22.222139+00:00",
+  "reviewed_by": null
+}

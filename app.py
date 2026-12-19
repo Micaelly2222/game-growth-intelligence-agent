@@ -55,10 +55,14 @@ def show_list(reports: list[dict], site: dict) -> None:
     first, second, third = st.columns([2, 2, 1.3], vertical_alignment="bottom")
     genre = first.selectbox(t("Genre"), ["All", *genres], format_func=t)
     order = second.selectbox(
-        t("Order"), ["Highest score", "Releasing first", "Most followers"], format_func=t
+        t("Order"),
+        ["Highest score", "Lowest score", "Releasing first", "Most followers"],
+        format_func=t,
     )
     shown = [r for r in reports if genre == "All" or genre in r["facts"]["genres"]]
-    if order == "Releasing first":
+    if order == "Lowest score":
+        shown.sort(key=lambda r: r["facts"]["score"])
+    elif order == "Releasing first":
         shown.sort(key=lambda r: ui.sort_day(r["facts"]["release"] or ""))
     elif order == "Most followers":
         shown.sort(key=lambda r: -(r["facts"]["followers"] or 0))
@@ -158,8 +162,11 @@ def show_report(report: dict) -> None:
 
 
 def show_trace(report: dict) -> None:
+    note = site_texts.get("trace_note", {}).get(lang)
     if report["status"] == "approved":
         st.write(f"{t('Approved by')} {plain(report['reviewed_by'])}.")
+    elif note:
+        st.write(note)
     else:
         st.write(t("Draft: no person has reviewed this report yet."))
     data = report["trace"]
@@ -260,4 +267,3 @@ elif chosen:
     show_report(chosen)
 else:
     show_list(all_reports, site_texts)
-st.caption(t("Made with public Steam data. Not affiliated with Valve."))

@@ -45,6 +45,19 @@ def test_card_button_opens_the_game():
     assert "gg-title" in page_text(app)
 
 
+def test_lowest_score_comes_first_when_chosen():
+    app = open_app(lang="en")
+    app.selectbox[1].set_value("Lowest score").run()
+    assert not app.exception
+    scores = {
+        f"open-{p.stem}": json.loads(p.read_text(encoding="utf-8"))["facts"]["score"]
+        for p in (ROOT / "demo" / "reports").glob("*.json")
+    }
+    shown = [scores[b.key] for b in app.button if b.key in scores]
+    assert len(shown) == len(scores)
+    assert shown == sorted(shown)
+
+
 def test_unknown_game_in_the_link_falls_back_to_the_list():
     app = open_app(game="999")
     assert not app.exception

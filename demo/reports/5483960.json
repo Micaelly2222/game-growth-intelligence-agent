@@ -1,0 +1,241 @@
+{
+  "app_id": 5483960,
+  "name": "One Tank Trip",
+  "store_url": "https://store.steampowered.com/app/5483960/",
+  "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5483960/755334a1e632cf773a7e6e546f257df7f461288b/header.jpg?t=1796216185",
+  "studio": {
+    "developers": [
+      "Full Tank Games"
+    ],
+    "publishers": [
+      "Full Tank Games"
+    ],
+    "website": "https://www.fulltankgames.com"
+  },
+  "facts": {
+    "release": "Jan 6, 2027",
+    "has_demo": true,
+    "genres": [
+      "Action",
+      "Adventure",
+      "Indie",
+      "Simulation"
+    ],
+    "followers": 1472,
+    "score": 95.5,
+    "score_parts": [
+      {
+        "name": "timing",
+        "points": 30.0,
+        "maximum": 30,
+        "reason": "releases in 18 days, inside the client's window"
+      },
+      {
+        "name": "playable",
+        "points": 20.0,
+        "maximum": 20,
+        "reason": "has a demo to record and for players to try"
+      },
+      {
+        "name": "fit",
+        "points": 15.0,
+        "maximum": 15,
+        "reason": "like the reference games (Adventure, Multiplayer, Funny)"
+      },
+      {
+        "name": "traction",
+        "points": 20.0,
+        "maximum": 20,
+        "reason": "1472 followers, the studio size the client looks for"
+      },
+      {
+        "name": "footage",
+        "points": 10.5,
+        "maximum": 15,
+        "reason": "1 trailer(s) and 17 screenshots"
+      }
+    ]
+  },
+  "report": {
+    "draft": {
+      "audience": [
+        "Co-op players",
+        "Simulation fans",
+        "Action players"
+      ],
+      "strengths": [
+        {
+          "claim": "One Tank Trip lets players carry shells and use the tank's cannon in co-op.",
+          "quote": "YOU'VE GOT A CANNON, TOO Grab your weapons, cover your friends, and use the tank's cannon when you need it.",
+          "source_id": "store-5483960#1"
+        },
+        {
+          "claim": "One Tank Trip includes physics-based tank driving and interactions.",
+          "quote": "Physics-based tank driving and interactions.",
+          "source_id": "store-5483960#1"
+        }
+      ],
+      "audience_complaints": [
+        {
+          "claim": "Players are frustrated by frequent and unexplained game crashes that are not resolved by standard troubleshooting steps.",
+          "quote": "The documentation addressing this is also rather insulting, boiling down to 'update your drivers because this is never the game's fault.'",
+          "source_id": "similar-5483960-244107850#2"
+        },
+        {
+          "claim": "Players are concerned about the game's failure to deliver on its core promise of a seamless social and exploratory experience.",
+          "quote": "We waited such a long time for this, expecting a game where we could simply stroll around, chat, and solve some light puzzles. Instead, what we got is something incredibly clunky that fails to achieve its own goals.",
+          "source_id": "similar-5483960-243566969#0"
+        }
+      ],
+      "video_ideas": [
+        {
+          "hook": "The driver can barely see. Who is giving the directions?",
+          "shots": [
+            "The driver's narrow view",
+            "A friend giving directions from outside",
+            "The tank going the wrong way"
+          ],
+          "platform": "TikTok",
+          "quote": "You could leave it all to the driver. But they can barely see where they're going.",
+          "source_id": "store-5483960#0"
+        },
+        {
+          "hook": "Three forgotten soldiers, one tank and a long way home.",
+          "shots": [
+            "The three friends and the tank",
+            "The winch pulling the tank out of the mud",
+            "The cannon shot"
+          ],
+          "platform": "YouTube Shorts",
+          "quote": "Team up as three soldiers forgotten in the evacuation on their journey home by tank!",
+          "source_id": "store-5483960#0"
+        },
+        {
+          "hook": "This game lets you punch your friends. No reason required.",
+          "shots": [
+            "A calm stop to enjoy the view",
+            "A punch out of nowhere",
+            "The friend's reaction on voice chat"
+          ],
+          "platform": "TikTok",
+          "quote": "Punch your friends. No reason required",
+          "source_id": "store-5483960#2"
+        }
+      ]
+    },
+    "rejected": [
+      {
+        "section": "strengths",
+        "text": "One Tank Trip lets players paint the tank and play a harmonica during the trip.",
+        "reason": "source was not retrieved in this run"
+      },
+      {
+        "section": "video_ideas",
+        "text": "See how players can paint the tank and play a harmonica during the trip.",
+        "reason": "source was not retrieved in this run"
+      },
+      {
+        "section": "video_ideas",
+        "text": "Watch a co-op puzzle where players work together to solve a challenge.",
+        "reason": "quote does not support the statement: The quote mentions 'co-op puzzles' which aligns with the statement's focus on a co-op puzzle. However, the statement emphasizes the collaborative aspect of solving a challenge, while the quote lists various activities (co-op puzzles, winch rescues, tank repairs) without clearly supporting the main point of working together to solve a challenge. The quote does not explicitly support the statement's main idea."
+      },
+      {
+        "section": "video_ideas",
+        "text": "Watch players sneak past enemies and avoid fights in a stealthy co-op moment.",
+        "reason": "quote does not appear in the source"
+      },
+      {
+        "section": "strengths",
+        "text": "One Tank Trip lets players customize the tank with face paint and camouflage.",
+        "reason": "quote does not support the statement: The quote mentions face paint and camouflage, which aligns with the statement about customizing the tank with those options. However, the quote does not explicitly mention tank customization or the game 'One Tank Trip,' so the connection is implied but not directly stated. The statement adds a specific context (game name and customization) that the quote lacks."
+      },
+      {
+        "section": "audience_complaints",
+        "text": "Players dislike poor voice chat quality and lack of reliable communication in multiplayer settings.",
+        "reason": "quote does not appear in the source"
+      },
+      {
+        "section": "audience_complaints",
+        "text": "Players dislike poor voice chat quality and lack of reliable communication in multiplayer settings.",
+        "reason": "quote does not appear in the source"
+      }
+    ]
+  },
+  "sources": {
+    "store-5483960#1": {
+      "kind": "store",
+      "title": "One Tank Trip store page",
+      "url": "https://store.steampowered.com/app/5483960/"
+    },
+    "store-5483960#2": {
+      "kind": "store",
+      "title": "One Tank Trip store page",
+      "url": "https://store.steampowered.com/app/5483960/"
+    },
+    "similar-5483960-244107850#2": {
+      "kind": "similar_review",
+      "title": "Negative review of the similar game BeamNG.drive",
+      "url": "https://steamcommunity.com/app/284160/reviews/"
+    },
+    "similar-5483960-243566969#0": {
+      "kind": "similar_review",
+      "title": "Negative review of the similar game Big Walk",
+      "url": "https://steamcommunity.com/app/1478500/reviews/"
+    },
+    "store-5483960#0": {
+      "kind": "store",
+      "title": "One Tank Trip store page",
+      "url": "https://store.steampowered.com/app/5483960/"
+    }
+  },
+  "trace": {
+    "model": "qwen3:8b",
+    "steps": [
+      {
+        "tool": "search_sources",
+        "query": "gameplay",
+        "about": "this_game",
+        "origin": "agent",
+        "results": [
+          "news-1849827110438925#2",
+          "news-1847286114039328#1",
+          "news-1851095567568375#0",
+          "news-1847286114044889#1"
+        ]
+      },
+      {
+        "tool": "search_sources",
+        "query": "unique features",
+        "about": "this_game",
+        "origin": "agent",
+        "results": [
+          "news-1847920302235858#1",
+          "news-1847920302235858#0",
+          "store-5483960#1",
+          "store-5483960#2"
+        ]
+      },
+      {
+        "tool": "search_sources",
+        "query": "common complaints",
+        "about": "similar_games",
+        "origin": "agent",
+        "results": [
+          "similar-5483960-243525795#0",
+          "similar-5483960-244107850#2",
+          "similar-5483960-243566969#1",
+          "similar-5483960-243566969#0"
+        ]
+      }
+    ],
+    "searches": 3,
+    "fallback_searches": 0,
+    "rewrites": 2,
+    "input_tokens": 11142,
+    "output_tokens": 2560,
+    "seconds": 65.7
+  },
+  "status": "draft",
+  "created_at": "2026-12-19T18:32:45.046262+00:00",
+  "reviewed_by": null
+}

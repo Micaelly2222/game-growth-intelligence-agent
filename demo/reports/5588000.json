@@ -1,0 +1,215 @@
+{
+  "app_id": 5588000,
+  "name": "AFK Throne",
+  "store_url": "https://store.steampowered.com/app/5588000/",
+  "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5588000/8d3b81fa72871a534a317a4d29895e54f85cebcc/header.jpg?t=1797614876",
+  "studio": {
+    "developers": [
+      "Ascending Games"
+    ],
+    "publishers": [
+      "Ascending Games"
+    ],
+    "website": "https://ascendinggames.com/"
+  },
+  "facts": {
+    "release": "Dec 31, 2026",
+    "has_demo": true,
+    "genres": [
+      "Casual",
+      "Indie",
+      "RPG",
+      "Free To Play"
+    ],
+    "followers": 264,
+    "score": 100.0,
+    "score_parts": [
+      {
+        "name": "timing",
+        "points": 30.0,
+        "maximum": 30,
+        "reason": "releases in 12 days, inside the client's window"
+      },
+      {
+        "name": "playable",
+        "points": 20.0,
+        "maximum": 20,
+        "reason": "has a demo to record and for players to try"
+      },
+      {
+        "name": "fit",
+        "points": 15.0,
+        "maximum": 15,
+        "reason": "like the reference games (Idler, Desktop Companion, Casual)"
+      },
+      {
+        "name": "traction",
+        "points": 20.0,
+        "maximum": 20,
+        "reason": "264 followers, the studio size the client looks for"
+      },
+      {
+        "name": "footage",
+        "points": 15.0,
+        "maximum": 15,
+        "reason": "2 trailer(s) and 8 screenshots"
+      }
+    ]
+  },
+  "report": {
+    "draft": {
+      "audience": [
+        "Casual players",
+        "RPG fans",
+        "Puzzle fans"
+      ],
+      "strengths": [
+        {
+          "claim": "AFK Throne lets players earn rewards by idling, with no stamina bars.",
+          "quote": "Charge three Hatchery nests effortlessly just by idling—no stamina bars.",
+          "source_id": "store-5588000#3"
+        },
+        {
+          "claim": "AFK Throne features a deep gear system with eight quality tiers and eight gear slots.",
+          "quote": "Hunt eight quality tiers from Crude to Mythic across eight gear slots",
+          "source_id": "store-5588000#2"
+        },
+        {
+          "claim": "AFK Throne allows players to customize heroes with a 3-branch Combat Talent tree.",
+          "quote": "Customize every hero with a 3-branch Combat Talent tree with free respecs",
+          "source_id": "store-5588000#3"
+        }
+      ],
+      "audience_complaints": [
+        {
+          "claim": "Players complain about performance issues when hatching eggs.",
+          "quote": "Freezes and stutters when hatching an egg.",
+          "source_id": "similar-5588000-241351603#0"
+        },
+        {
+          "claim": "Players find the inventory management system unreliable and frustrating.",
+          "quote": "Auto sell breaks frequently so I have to restart the game for it to work properly again.",
+          "source_id": "similar-5588000-243755592#0"
+        },
+        {
+          "claim": "Players are frustrated by the game's lack of clarity in progression and rewards.",
+          "quote": "The final achievement of 50k eggs makes 0 sense when compared to 100+ hours to get just 20k.",
+          "source_id": "similar-5588000-241351603#1"
+        }
+      ],
+      "video_ideas": [
+        {
+          "hook": "I did nothing and my nests still filled up.",
+          "shots": [
+            "The game running while you do something else",
+            "The three nests charging while you are idle",
+            "What came out of the nests"
+          ],
+          "platform": "TikTok",
+          "quote": "Charge three Hatchery nests effortlessly just by idling—no stamina bars.",
+          "source_id": "store-5588000#3"
+        },
+        {
+          "hook": "From Crude to Mythic: watch this gear evolve.",
+          "shots": [
+            "The hero with the weakest gear",
+            "Each quality tier in a quick cut",
+            "The hero in full Mythic gear"
+          ],
+          "platform": "YouTube Shorts",
+          "quote": "Hunt eight quality tiers from Crude to Mythic across eight gear slots",
+          "source_id": "store-5588000#2"
+        },
+        {
+          "hook": "Built your hero wrong? Here you can redo it for free.",
+          "shots": [
+            "The talent tree with three branches",
+            "The free respec",
+            "The new build in action"
+          ],
+          "platform": "TikTok",
+          "quote": "Customize every hero with a 3-branch Combat Talent tree with free respecs",
+          "source_id": "store-5588000#3"
+        }
+      ]
+    },
+    "rejected": []
+  },
+  "sources": {
+    "store-5588000#3": {
+      "kind": "store",
+      "title": "AFK Throne store page",
+      "url": "https://store.steampowered.com/app/5588000/"
+    },
+    "store-5588000#2": {
+      "kind": "store",
+      "title": "AFK Throne store page",
+      "url": "https://store.steampowered.com/app/5588000/"
+    },
+    "similar-5588000-241351603#0": {
+      "kind": "similar_review",
+      "title": "Negative review of the similar game Aleef: Desktop Pet Collector",
+      "url": "https://steamcommunity.com/app/4780870/reviews/"
+    },
+    "similar-5588000-241351603#1": {
+      "kind": "similar_review",
+      "title": "Negative review of the similar game Aleef: Desktop Pet Collector",
+      "url": "https://steamcommunity.com/app/4780870/reviews/"
+    },
+    "similar-5588000-243755592#0": {
+      "kind": "similar_review",
+      "title": "Negative review of the similar game Aleef: Desktop Pet Collector",
+      "url": "https://steamcommunity.com/app/4780870/reviews/"
+    }
+  },
+  "trace": {
+    "model": "qwen3:8b",
+    "steps": [
+      {
+        "tool": "search_sources",
+        "query": "player actions and gameplay",
+        "about": "this_game",
+        "origin": "agent",
+        "results": [
+          "store-5588000#4",
+          "store-5588000#3",
+          "news-1851729137119119#0",
+          "news-1852363463738379#0"
+        ]
+      },
+      {
+        "tool": "search_sources",
+        "query": "unique features and surprises",
+        "about": "this_game",
+        "origin": "agent",
+        "results": [
+          "store-5588000#4",
+          "store-5588000#3",
+          "store-5588000#2",
+          "news-1852363463738379#0"
+        ]
+      },
+      {
+        "tool": "search_sources",
+        "query": "common complaints",
+        "about": "similar_games",
+        "origin": "agent",
+        "results": [
+          "similar-5588000-241351603#0",
+          "similar-5588000-241351603#1",
+          "similar-5588000-241562203#0",
+          "similar-5588000-243755592#0"
+        ]
+      }
+    ],
+    "searches": 3,
+    "fallback_searches": 0,
+    "rewrites": 0,
+    "input_tokens": 6943,
+    "output_tokens": 1332,
+    "seconds": 36.8
+  },
+  "status": "draft",
+  "created_at": "2026-12-19T18:24:13.114109+00:00",
+  "reviewed_by": null
+}

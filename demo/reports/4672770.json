@@ -1,0 +1,194 @@
+{
+  "app_id": 4672770,
+  "name": "Little Writer Desktop Companion",
+  "store_url": "https://store.steampowered.com/app/4672770/",
+  "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4672770/9b46ff0cd518577ad11a74d6500ef00636e107cd/header.jpg?t=1797654028",
+  "studio": {
+    "developers": [
+      "JSLegendDev"
+    ],
+    "publishers": [
+      "JSLegendDev"
+    ],
+    "website": null
+  },
+  "facts": {
+    "release": "Jan 6, 2027",
+    "has_demo": true,
+    "genres": [
+      "Casual",
+      "Indie",
+      "Simulation"
+    ],
+    "followers": 2867,
+    "score": 95.5,
+    "score_parts": [
+      {
+        "name": "timing",
+        "points": 30.0,
+        "maximum": 30,
+        "reason": "releases in 18 days, inside the client's window"
+      },
+      {
+        "name": "playable",
+        "points": 20.0,
+        "maximum": 20,
+        "reason": "has a demo to record and for players to try"
+      },
+      {
+        "name": "fit",
+        "points": 15.0,
+        "maximum": 15,
+        "reason": "like the reference games (Desktop Companion, Idler, Simulation)"
+      },
+      {
+        "name": "traction",
+        "points": 20.0,
+        "maximum": 20,
+        "reason": "2867 followers, the studio size the client looks for"
+      },
+      {
+        "name": "footage",
+        "points": 10.5,
+        "maximum": 15,
+        "reason": "1 trailer(s) and 10 screenshots"
+      }
+    ]
+  },
+  "report": {
+    "draft": {
+      "audience": [
+        "Casual players",
+        "Simulation fans"
+      ],
+      "strengths": [
+        {
+          "claim": "Little Writer Desktop Companion is an idle productivity game.",
+          "quote": "In this idle productivity game, help them become a renowned author while you get things done",
+          "source_id": "store-4672770#0"
+        },
+        {
+          "claim": "Little Writer Desktop Companion lets players type to help the companion write.",
+          "quote": "Type, and they'll write too. Every keystroke moves their work forward",
+          "source_id": "store-4672770#0"
+        },
+        {
+          "claim": "Little Writer Desktop Companion has a privacy-focused approach to data collection.",
+          "quote": "Privacy Policy : What you type is not recorded and does not leave your device",
+          "source_id": "store-4672770#0"
+        }
+      ],
+      "audience_complaints": [],
+      "video_ideas": [
+        {
+          "hook": "Every key I press at work writes this little author's book.",
+          "shots": [
+            "Someone typing at work",
+            "The little companion writing at the same time",
+            "The work moving forward"
+          ],
+          "platform": "TikTok",
+          "quote": "Every keystroke moves their work forward",
+          "source_id": "store-4672770#0"
+        },
+        {
+          "hook": "From unknown to renowned, while you do your own work.",
+          "shots": [
+            "The beginner author",
+            "Work finished along the day",
+            "The renowned author"
+          ],
+          "platform": "YouTube Shorts",
+          "quote": "help them become a renowned author while you get things done",
+          "source_id": "store-4672770#0"
+        },
+        {
+          "hook": "My desktop pet has a job, and it earns money.",
+          "shots": [
+            "The companion finishing a piece of writing",
+            "The money coming in",
+            "The next project"
+          ],
+          "platform": "TikTok",
+          "quote": "help them finish their work to earn money",
+          "source_id": "store-4672770#1"
+        }
+      ]
+    },
+    "rejected": [
+      {
+        "section": "strengths",
+        "text": "Little Writer Desktop Companion has a demo players can try.",
+        "reason": "source was not retrieved in this run"
+      },
+      {
+        "section": "strengths",
+        "text": "Little Writer Desktop Companion is similar to Desktop Companion and Idler.",
+        "reason": "source was not retrieved in this run"
+      },
+      {
+        "section": "strengths",
+        "text": "Little Writer Desktop Companion has 2867 followers.",
+        "reason": "source was not retrieved in this run"
+      }
+    ]
+  },
+  "sources": {
+    "store-4672770#1": {
+      "kind": "store",
+      "title": "Little Writer Desktop Companion store page",
+      "url": "https://store.steampowered.com/app/4672770/"
+    },
+    "store-4672770#0": {
+      "kind": "store",
+      "title": "Little Writer Desktop Companion store page",
+      "url": "https://store.steampowered.com/app/4672770/"
+    }
+  },
+  "trace": {
+    "model": "qwen3:8b",
+    "steps": [
+      {
+        "tool": "search_sources",
+        "query": "features",
+        "about": "this_game",
+        "origin": "agent",
+        "results": [
+          "store-4672770#1",
+          "store-4672770#0",
+          "news-1847286114045352#0"
+        ]
+      },
+      {
+        "tool": "search_sources",
+        "query": "playstyle",
+        "about": "this_game",
+        "origin": "agent",
+        "results": [
+          "store-4672770#1",
+          "store-4672770#0",
+          "news-1847286114045352#0"
+        ]
+      },
+      {
+        "tool": "search_sources",
+        "query": "common complaints",
+        "about": "similar_games",
+        "origin": "agent",
+        "results": []
+      },
+      {
+        "tool": "game_facts"
+      }
+    ],
+    "searches": 3,
+    "fallback_searches": 0,
+    "rewrites": 1,
+    "input_tokens": 7064,
+    "output_tokens": 1577,
+    "seconds": 40.1
+  },
+  "status": "draft",
+  "created_at": "2026-12-19T18:29:54.414619+00:00",
+  "reviewed_by": null
+}

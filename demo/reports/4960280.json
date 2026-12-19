@@ -1,0 +1,207 @@
+{
+  "app_id": 4960280,
+  "name": "JOCKEY RISING: BLOODLINE",
+  "store_url": "https://store.steampowered.com/app/4960280/",
+  "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4960280/17277ad9e616775f92a5ad87b02ae79d6ec49d46/header.jpg?t=1797521180",
+  "studio": {
+    "developers": [
+      "Den Spade"
+    ],
+    "publishers": [
+      "Den Spade"
+    ],
+    "website": null
+  },
+  "facts": {
+    "release": "Jan 20, 2027",
+    "has_demo": true,
+    "genres": [
+      "Indie",
+      "Racing",
+      "Simulation",
+      "Sports",
+      "Strategy"
+    ],
+    "followers": 47,
+    "score": 92.5,
+    "score_parts": [
+      {
+        "name": "timing",
+        "points": 30.0,
+        "maximum": 30,
+        "reason": "releases in 32 days, inside the client's window"
+      },
+      {
+        "name": "playable",
+        "points": 20.0,
+        "maximum": 20,
+        "reason": "has a demo to record and for players to try"
+      },
+      {
+        "name": "fit",
+        "points": 12.0,
+        "maximum": 15,
+        "reason": "like the reference games (Simulation, Card Game)"
+      },
+      {
+        "name": "traction",
+        "points": 20.0,
+        "maximum": 20,
+        "reason": "47 followers, the studio size the client looks for"
+      },
+      {
+        "name": "footage",
+        "points": 10.5,
+        "maximum": 15,
+        "reason": "1 trailer(s) and 12 screenshots"
+      }
+    ]
+  },
+  "report": {
+    "draft": {
+      "audience": [
+        "RPG fans",
+        "Simulation fans"
+      ],
+      "strengths": [
+        {
+          "claim": "JOCKEY RISING: BLOODLINE lets players develop their jockey through racing and daily life.",
+          "quote": "Develop Your Own Jockey Your jockey grows through racing and everyday life.",
+          "source_id": "store-4960280#2"
+        },
+        {
+          "claim": "The game features a deep card-building system with tactical decisions.",
+          "quote": "Jockey-focused racing combining deck building with tactical decisions",
+          "source_id": "store-4960280#7"
+        }
+      ],
+      "audience_complaints": [],
+      "video_ideas": [
+        {
+          "hook": "You retire, and your child inherits the whole stable.",
+          "shots": [
+            "The 18-year-old rookie",
+            "The wins along the career",
+            "The child taking over the stable"
+          ],
+          "platform": "TikTok",
+          "quote": "then retire and pass the stable and its legacy to your child.",
+          "source_id": "store-4960280#0"
+        },
+        {
+          "hook": "Horse racing decided by cards. Play now or wait?",
+          "shots": [
+            "The gates open",
+            "The cards in hand and the stamina dropping",
+            "The final sprint"
+          ],
+          "platform": "YouTube Shorts",
+          "quote": "Play your cards at the right moment and decide when to wait",
+          "source_id": "store-4960280#1"
+        },
+        {
+          "hook": "A new foal is born. Is it the next champion?",
+          "shots": [
+            "The choice of the parents",
+            "The foal is born and gets a name",
+            "The inherited abilities revealed"
+          ],
+          "platform": "TikTok",
+          "quote": "Then a new foal is born. Which abilities will it inherit?",
+          "source_id": "store-4960280#3"
+        }
+      ]
+    },
+    "rejected": [
+      {
+        "section": "strengths",
+        "text": "Players can breed horses based on bloodlines and compatibility.",
+        "reason": "quote does not support the statement: The quote talks about breeding horses after their racing careers, which is related to breeding but does not specifically mention bloodlines or compatibility. The statement includes specific elements (bloodlines and compatibility) that are not addressed in the quote. The quote is about continuing a horse's story through breeding, but it does not directly support the specific claim about breeding based on bloodlines and compatibility."
+      },
+      {
+        "section": "video_ideas",
+        "text": "Watch your jockey celebrate a win with family, with silks and hairstyle matching your choices.",
+        "reason": "quote does not support the statement: The quote mentions a first win being celebrated with family (father and brother), which aligns with the statement's idea of celebrating with family. However, the statement mentions 'jockey,' 'silks,' and 'hairstyle'—specific details not present in the quote. The quote lacks these specific elements and focuses on a different aspect (first win as an illustration)."
+      },
+      {
+        "section": "strengths",
+        "text": "Players can breed horses based on bloodlines and compatibility.",
+        "reason": "quote does not support the statement: The quote mentions breeding a horse at your own stable, which aligns with the statement about breeding horses. However, the quote does not explicitly mention bloodlines or compatibility, which are key elements of the statement. The quote is more promotional and focuses on the outcome (riding toward the top of the racing world) rather than the process of breeding based on bloodlines and compatibility."
+      }
+    ]
+  },
+  "sources": {
+    "store-4960280#2": {
+      "kind": "store",
+      "title": "JOCKEY RISING: BLOODLINE store page",
+      "url": "https://store.steampowered.com/app/4960280/"
+    },
+    "store-4960280#7": {
+      "kind": "store",
+      "title": "JOCKEY RISING: BLOODLINE store page",
+      "url": "https://store.steampowered.com/app/4960280/"
+    },
+    "store-4960280#0": {
+      "kind": "store",
+      "title": "JOCKEY RISING: BLOODLINE store page",
+      "url": "https://store.steampowered.com/app/4960280/"
+    },
+    "store-4960280#1": {
+      "kind": "store",
+      "title": "JOCKEY RISING: BLOODLINE store page",
+      "url": "https://store.steampowered.com/app/4960280/"
+    },
+    "store-4960280#3": {
+      "kind": "store",
+      "title": "JOCKEY RISING: BLOODLINE store page",
+      "url": "https://store.steampowered.com/app/4960280/"
+    }
+  },
+  "trace": {
+    "model": "qwen3:8b",
+    "steps": [
+      {
+        "tool": "search_sources",
+        "query": "player actions and gameplay",
+        "about": "this_game",
+        "origin": "agent",
+        "results": [
+          "news-1851729137133442#4",
+          "news-1852363463729341#0",
+          "news-1851729137133442#2",
+          "store-4960280#2"
+        ]
+      },
+      {
+        "tool": "search_sources",
+        "query": "unique features and surprises",
+        "about": "this_game",
+        "origin": "agent",
+        "results": [
+          "store-4960280#7",
+          "store-4960280#3",
+          "news-1849192144187907#2",
+          "news-1851095567581631#5"
+        ]
+      },
+      {
+        "tool": "search_sources",
+        "query": "common complaints",
+        "about": "similar_games",
+        "origin": "agent",
+        "results": [
+          "similar-4960280-242740746#0"
+        ]
+      }
+    ],
+    "searches": 3,
+    "fallback_searches": 0,
+    "rewrites": 1,
+    "input_tokens": 10377,
+    "output_tokens": 2233,
+    "seconds": 59.4
+  },
+  "status": "draft",
+  "created_at": "2026-12-19T18:42:02.582783+00:00",
+  "reviewed_by": null
+}

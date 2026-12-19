@@ -1,0 +1,207 @@
+{
+  "app_id": 5034430,
+  "name": "Arcostate",
+  "store_url": "https://store.steampowered.com/app/5034430/",
+  "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5034430/f0f7628e3f8ee87896daf4976738bdf41c6632a4/header.jpg?t=1797210886",
+  "studio": {
+    "developers": [
+      "Rubychoco"
+    ],
+    "publishers": [
+      "Rubychoco"
+    ],
+    "website": "https://rubychoco.itch.io/arcostate"
+  },
+  "facts": {
+    "release": "Jan 7, 2027",
+    "has_demo": true,
+    "genres": [
+      "Adventure",
+      "Indie",
+      "RPG",
+      "Simulation",
+      "Early Access"
+    ],
+    "followers": 577,
+    "score": 95.5,
+    "score_parts": [
+      {
+        "name": "timing",
+        "points": 30.0,
+        "maximum": 30,
+        "reason": "releases in 19 days, inside the client's window"
+      },
+      {
+        "name": "playable",
+        "points": 20.0,
+        "maximum": 20,
+        "reason": "has a demo to record and for players to try"
+      },
+      {
+        "name": "fit",
+        "points": 15.0,
+        "maximum": 15,
+        "reason": "like the reference games (Roguelike, Simulation, Character Customization)"
+      },
+      {
+        "name": "traction",
+        "points": 20.0,
+        "maximum": 20,
+        "reason": "577 followers, the studio size the client looks for"
+      },
+      {
+        "name": "footage",
+        "points": 10.5,
+        "maximum": 15,
+        "reason": "1 trailer(s) and 9 screenshots"
+      }
+    ]
+  },
+  "report": {
+    "draft": {
+      "audience": [
+        "Roguelike fans",
+        "Simulation fans",
+        "RPG fans"
+      ],
+      "strengths": [
+        {
+          "claim": "Arcostate features a dynamic player sprite that changes with equipment and appearance.",
+          "quote": "Stats affect character description. - Player sprite that dynamically changes with equipment and appearance.",
+          "source_id": "store-5034430#5"
+        },
+        {
+          "claim": "Arcostate allows players to crouch and sneak past NPCs.",
+          "quote": "Stealth: sneak and crouch to slip past sightlines driven by each NPC's perception.",
+          "source_id": "store-5034430#5"
+        }
+      ],
+      "audience_complaints": [
+        {
+          "claim": "Players find the game overly difficult and not suitable for most players.",
+          "quote": "It's comically too hard. For anyone other then full time unemployed people. Thanks.",
+          "source_id": "similar-5034430-243082705#0"
+        },
+        {
+          "claim": "Players are frustrated by the game's lack of clear guidance and confusing systems.",
+          "quote": "The issue is how goddamn vague everything is. A summon wizard spell that spawns a random wizard unit, and lets me turn enemy wizards into allies? Great. What counts as a wizard? Absolutely no idea.",
+          "source_id": "similar-5034430-243529416#0"
+        }
+      ],
+      "video_ideas": [
+        {
+          "hook": "These caves go down forever. How deep would you go?",
+          "shots": [
+            "The cave entrance",
+            "Deeper levels with new hazards",
+            "The enemy that ends the run"
+          ],
+          "platform": "TikTok",
+          "quote": "Caves that descend forever, with new hazards and stronger enemies the deeper you go.",
+          "source_id": "store-5034430#2"
+        },
+        {
+          "hook": "Your character changes on screen with everything you equip.",
+          "shots": [
+            "The character with nothing",
+            "Each piece of gear changing the sprite",
+            "The final look"
+          ],
+          "platform": "YouTube Shorts",
+          "quote": "Stats affect character description. - Player sprite that dynamically changes with equipment and appearance.",
+          "source_id": "store-5034430#5"
+        },
+        {
+          "hook": "Can you get past him without being seen?",
+          "shots": [
+            "The guard's line of sight",
+            "The character crouching",
+            "Out by the other side, or caught"
+          ],
+          "platform": "TikTok",
+          "quote": "Stealth: sneak and crouch to slip past sightlines driven by each NPC's perception.",
+          "source_id": "store-5034430#5"
+        }
+      ]
+    },
+    "rejected": [
+      {
+        "section": "audience_complaints",
+        "text": "Players are frustrated by inconsistent and misleading game mechanics.",
+        "reason": "quote does not appear in the source"
+      }
+    ]
+  },
+  "sources": {
+    "store-5034430#5": {
+      "kind": "store",
+      "title": "Arcostate store page",
+      "url": "https://store.steampowered.com/app/5034430/"
+    },
+    "similar-5034430-243082705#0": {
+      "kind": "similar_review",
+      "title": "Negative review of the similar game Rift Wizard 3",
+      "url": "https://steamcommunity.com/app/4366330/reviews/"
+    },
+    "similar-5034430-243529416#0": {
+      "kind": "similar_review",
+      "title": "Negative review of the similar game Rift Wizard 3",
+      "url": "https://steamcommunity.com/app/4366330/reviews/"
+    },
+    "store-5034430#2": {
+      "kind": "store",
+      "title": "Arcostate store page",
+      "url": "https://store.steampowered.com/app/5034430/"
+    }
+  },
+  "trace": {
+    "model": "qwen3:8b",
+    "steps": [
+      {
+        "tool": "search_sources",
+        "query": "player abilities",
+        "about": "this_game",
+        "origin": "agent",
+        "results": [
+          "store-5034430#5",
+          "store-5034430#7",
+          "news-1846018067941999#1",
+          "news-1850460852984194#2"
+        ]
+      },
+      {
+        "tool": "search_sources",
+        "query": "gameplay mechanics",
+        "about": "this_game",
+        "origin": "agent",
+        "results": [
+          "store-5034430#2",
+          "news-1845383656394260#3",
+          "news-1845383656394260#2",
+          "news-1849458702687587#0"
+        ]
+      },
+      {
+        "tool": "search_sources",
+        "query": "common complaints",
+        "about": "similar_games",
+        "origin": "agent",
+        "results": [
+          "similar-5034430-243082705#0",
+          "similar-5034430-242959119#0",
+          "similar-5034430-243529416#0",
+          "similar-5034430-243529416#1"
+        ]
+      }
+    ],
+    "searches": 3,
+    "fallback_searches": 0,
+    "rewrites": 1,
+    "input_tokens": 8695,
+    "output_tokens": 1682,
+    "seconds": 45.6
+  },
+  "status": "draft",
+  "created_at": "2026-12-19T18:30:40.012251+00:00",
+  "reviewed_by": null
+}

@@ -1,0 +1,234 @@
+{
+  "app_id": 3253930,
+  "name": "Rhythm Hotel",
+  "store_url": "https://store.steampowered.com/app/3253930/",
+  "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3253930/1df4c972a5143706818549404dc6f3af93b212be/header.jpg?t=1797323699",
+  "studio": {
+    "developers": [
+      "SyncArc-Studio"
+    ],
+    "publishers": [
+      "Infini Fun"
+    ],
+    "website": null
+  },
+  "facts": {
+    "release": "Jan 21, 2027",
+    "has_demo": true,
+    "genres": [
+      "Casual",
+      "Indie"
+    ],
+    "followers": 3008,
+    "score": 94.0,
+    "score_parts": [
+      {
+        "name": "timing",
+        "points": 30.0,
+        "maximum": 30,
+        "reason": "releases in 33 days, inside the client's window"
+      },
+      {
+        "name": "playable",
+        "points": 20.0,
+        "maximum": 20,
+        "reason": "has a demo to record and for players to try"
+      },
+      {
+        "name": "fit",
+        "points": 9.0,
+        "maximum": 15,
+        "reason": "like the reference games (Casual)"
+      },
+      {
+        "name": "traction",
+        "points": 20.0,
+        "maximum": 20,
+        "reason": "3008 followers, the studio size the client looks for"
+      },
+      {
+        "name": "footage",
+        "points": 15.0,
+        "maximum": 15,
+        "reason": "3 trailer(s) and 8 screenshots"
+      }
+    ]
+  },
+  "report": {
+    "draft": {
+      "audience": [
+        "Casual players",
+        "Retro fans",
+        "RPG fans"
+      ],
+      "strengths": [
+        {
+          "claim": "Rhythm Hotel features unique characters with their own stories.",
+          "quote": "every room has its own story",
+          "source_id": "store-3253930#1"
+        },
+        {
+          "claim": "Rhythm Hotel offers a variety of musical styles and rhythms.",
+          "quote": "Swing, funk, rap, electronic... Every track has its own personality",
+          "source_id": "store-3253930#2"
+        }
+      ],
+      "audience_complaints": [
+        {
+          "claim": "Players found the combat system frustrating due to poor attack telegraphing and lack of clear indicators.",
+          "quote": "Bosses telegraphs attacks early, but has no area indicator. Normal mobs doesn't really telegraph attacks at the correct time, so you're just face tanking and praying.",
+          "source_id": "similar-3253930-243410168#0"
+        },
+        {
+          "claim": "Players felt the gameplay lacked strategic depth and relied too much on luck and card draws.",
+          "quote": "The strategy is squandered on very little prep, each ratatan can only combine 2 classes of cobun and weapons are all about number go up in grinding/crafting, the midrun strategy is way too dependent on card draw, accumulate the same suit, maybe pivot base attack/skill.",
+          "source_id": "similar-3253930-244042345#0"
+        },
+        {
+          "claim": "Players grew tired of the repetitive gameplay and hand cramping after short play sessions.",
+          "quote": "fun for like an hour until your hand cramps and you realize the gimmick has worn out its welcome",
+          "source_id": "similar-3253930-240681419#0"
+        }
+      ],
+      "video_ideas": [
+        {
+          "hook": "You have to do CPR on a parrot. To the beat.",
+          "shots": [
+            "The parrot that needs help",
+            "The taps following the music",
+            "What happens when you miss"
+          ],
+          "platform": "TikTok",
+          "quote": "You'll also perform CPR on a parrot",
+          "source_id": "store-3253930#0"
+        },
+        {
+          "hook": "Socrates kicks donkeys in this game. I am not joking.",
+          "shots": [
+            "Socrates appears",
+            "The kick on the beat",
+            "Beethoven against a room full of scholars"
+          ],
+          "platform": "YouTube Shorts",
+          "quote": "Socrates loves kicking donkeys, while Beethoven takes on a roomful of scholars in a war of words.",
+          "source_id": "store-3253930#1"
+        },
+        {
+          "hook": "One button. And missing it is the funniest part.",
+          "shots": [
+            "A perfect sequence",
+            "The missed beat",
+            "The guest's reaction"
+          ],
+          "platform": "TikTok",
+          "quote": "Some guests' reactions could be even more entertaining than you'd expect",
+          "source_id": "store-3253930#2"
+        }
+      ]
+    },
+    "rejected": [
+      {
+        "section": "strengths",
+        "text": "Rhythm Hotel has a demo to let players try before buying.",
+        "reason": "source was not retrieved in this run"
+      },
+      {
+        "section": "video_ideas",
+        "text": "Watch Socrates kick a donkey while the beat drops!",
+        "reason": "quote does not support the statement: The quote mentions Socrates loving to kick donkeys, which aligns with the idea of watching Socrates kick a donkey. However, the statement adds a specific action ('while the beat drops') that is not present in the quote. The quote lacks the context of a beat or music, so it does not fully support the statement."
+      },
+      {
+        "section": "video_ideas",
+        "text": "Tap along to a new track with a unique rhythm!",
+        "reason": "quote does not support the statement: The quote talks about tracks having their own personality, which is related to the statement's mention of a unique rhythm. Both focus on the distinctiveness of the track. However, the statement adds a concrete action ('tap along') and a specific feature ('unique rhythm') that the quote does not mention. The quote is more general and does not directly support the specific claim in the statement."
+      },
+      {
+        "section": "video_ideas",
+        "text": "Watch Socrates interact with a room full of scholars!",
+        "reason": "quote does not support the statement: The quote mentions Beethoven engaging in a verbal confrontation with scholars, while the statement refers to Socrates interacting with scholars. The subjects (Beethoven vs. Socrates) are different, so the quote does not support the statement."
+      }
+    ]
+  },
+  "sources": {
+    "store-3253930#2": {
+      "kind": "store",
+      "title": "Rhythm Hotel store page",
+      "url": "https://store.steampowered.com/app/3253930/"
+    },
+    "store-3253930#1": {
+      "kind": "store",
+      "title": "Rhythm Hotel store page",
+      "url": "https://store.steampowered.com/app/3253930/"
+    },
+    "similar-3253930-243410168#0": {
+      "kind": "similar_review",
+      "title": "Negative review of the similar game Ratatan",
+      "url": "https://steamcommunity.com/app/2949320/reviews/"
+    },
+    "similar-3253930-244042345#0": {
+      "kind": "similar_review",
+      "title": "Negative review of the similar game Ratatan",
+      "url": "https://steamcommunity.com/app/2949320/reviews/"
+    },
+    "similar-3253930-240681419#0": {
+      "kind": "similar_review",
+      "title": "Negative review of the similar game Trombone Champ",
+      "url": "https://steamcommunity.com/app/1059990/reviews/"
+    },
+    "store-3253930#0": {
+      "kind": "store",
+      "title": "Rhythm Hotel store page",
+      "url": "https://store.steampowered.com/app/3253930/"
+    }
+  },
+  "trace": {
+    "model": "qwen3:8b",
+    "steps": [
+      {
+        "tool": "search_sources",
+        "query": "gameplay",
+        "about": "this_game",
+        "origin": "agent",
+        "results": [
+          "news-1846651706689096#1",
+          "news-1848664643340019#0",
+          "news-1842212951295939#2",
+          "news-1842212951295939#1"
+        ]
+      },
+      {
+        "tool": "search_sources",
+        "query": "visuals",
+        "about": "this_game",
+        "origin": "agent",
+        "results": [
+          "news-1842212951295939#2",
+          "store-3253930#2",
+          "store-3253930#1",
+          "news-1842212951295939#1"
+        ]
+      },
+      {
+        "tool": "search_sources",
+        "query": "common complaints",
+        "about": "similar_games",
+        "origin": "agent",
+        "results": [
+          "similar-3253930-241900393#2",
+          "similar-3253930-243410168#0",
+          "similar-3253930-244042345#0",
+          "similar-3253930-240681419#0"
+        ]
+      }
+    ],
+    "searches": 3,
+    "fallback_searches": 0,
+    "rewrites": 1,
+    "input_tokens": 9416,
+    "output_tokens": 1948,
+    "seconds": 52.4
+  },
+  "status": "draft",
+  "created_at": "2026-12-19T18:34:45.427594+00:00",
+  "reviewed_by": null
+}

@@ -1,0 +1,238 @@
+{
+  "app_id": 4567670,
+  "name": "Chick'n Slide",
+  "store_url": "https://store.steampowered.com/app/4567670/",
+  "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4567670/3cc0b8e48b3e712a64a8d5d60e1a96f24f52109b/header.jpg?t=1797327137",
+  "studio": {
+    "developers": [
+      "Patia Games"
+    ],
+    "publishers": [
+      "Rogue Duck Interactive",
+      "Gamersky Games"
+    ],
+    "website": "https://rogueduck.net"
+  },
+  "facts": {
+    "release": "Jan 30, 2027",
+    "has_demo": true,
+    "genres": [
+      "Casual",
+      "Indie"
+    ],
+    "followers": 65,
+    "score": 95.5,
+    "score_parts": [
+      {
+        "name": "timing",
+        "points": 30.0,
+        "maximum": 30,
+        "reason": "releases in 42 days, inside the client's window"
+      },
+      {
+        "name": "playable",
+        "points": 20.0,
+        "maximum": 20,
+        "reason": "has a demo to record and for players to try"
+      },
+      {
+        "name": "fit",
+        "points": 15.0,
+        "maximum": 15,
+        "reason": "like the reference games (Casual, Idler, Simulation)"
+      },
+      {
+        "name": "traction",
+        "points": 20.0,
+        "maximum": 20,
+        "reason": "65 followers, the studio size the client looks for"
+      },
+      {
+        "name": "footage",
+        "points": 10.5,
+        "maximum": 15,
+        "reason": "1 trailer(s) and 11 screenshots"
+      }
+    ]
+  },
+  "report": {
+    "draft": {
+      "audience": [
+        "Casual players",
+        "Simulation fans",
+        "RPG fans"
+      ],
+      "strengths": [
+        {
+          "claim": "Chick'n Slide has a demo to let players try before buying.",
+          "quote": "The Demo Is Here After months of development, Chick'n Slide is ready for you to play.",
+          "source_id": "news-1840310314354750#0"
+        },
+        {
+          "claim": "Chick'n Slide lets players raise chicks and collect eggs on a farm.",
+          "quote": "Welcome to the Farm! Hey everyone! Today we want to show you the biggest addition to Chick'n Slide Raise chicks, collect eggs",
+          "source_id": "news-1851729137115851#0"
+        },
+        {
+          "claim": "Chick'n Slide lets players upgrade their magnet to pull chicks and collect feathers.",
+          "quote": "Use the magnet to pull the chicks onto the slide and collect their feathers to use for upgrades.",
+          "source_id": "store-4567670#0"
+        }
+      ],
+      "audience_complaints": [
+        {
+          "claim": "Players felt the game's progression was unfair, with upgrades tied to run numbers rather than actual progress.",
+          "quote": "upgrade thresholds are tied to the run number and not the actual player progress, so a few bungled runs can lock you out of progress entirely",
+          "source_id": "similar-4567670-243419121#0"
+        },
+        {
+          "claim": "Players disliked the lack of reward and the poor pacing of runs, making the experience feel unfulfilling.",
+          "quote": "Starting a run over feels pretty poor too, since it doesn't really progress faster. You improve your damage and break the piggies on the board then just chase down every newly spawning one which isn't very rewarding",
+          "source_id": "similar-4567670-243286738#0"
+        }
+      ],
+      "video_ideas": [
+        {
+          "hook": "The most satisfying job in the world: sending chicks down a slide.",
+          "shots": [
+            "The magnet pulls the chicks",
+            "The chicks go down the slide",
+            "The feathers pile up"
+          ],
+          "platform": "TikTok",
+          "quote": "Use the magnet to pull the chicks onto the slide and collect their feathers to use for upgrades.",
+          "source_id": "store-4567670#0"
+        },
+        {
+          "hook": "It starts with a few chicks. It ends in chaos.",
+          "shots": [
+            "The first small run",
+            "The magnet upgrades",
+            "The screen full of chicks"
+          ],
+          "platform": "YouTube Shorts",
+          "quote": "upgrade your magnet to create ever-growing, chaotic runs.",
+          "source_id": "store-4567670#0"
+        },
+        {
+          "hook": "Tell me why I now own a chicken farm.",
+          "shots": [
+            "The empty farm",
+            "Chicks laying eggs on the field",
+            "The button that collects every egg"
+          ],
+          "platform": "TikTok",
+          "quote": "Your chicks lay eggs on the field. Move your cursor over the piles to collect them",
+          "source_id": "news-1851729137115851#0"
+        }
+      ]
+    },
+    "rejected": [
+      {
+        "section": "video_ideas",
+        "text": "See how your farm grows as you collect eggs and upgrade the coop.",
+        "reason": "quote does not support the statement: The quote mentions collecting eggs and raising chicks, which aligns with the statement about growing a farm by collecting eggs. However, the quote does not explicitly mention upgrading the coop, which is a key part of the statement. The statement also implies a process of growth over time, which is not clearly reflected in the quote."
+      },
+      {
+        "section": "video_ideas",
+        "text": "See how your farm grows as you collect eggs and unlock new buildings.",
+        "reason": "quote does not support the statement: The quote mentions collecting eggs and raising chicks, which aligns with the statement about growing a farm by collecting eggs. However, the quote does not explicitly mention unlocking new buildings, which is a key part of the statement. The statement also uses 'see how your farm grows,' which is not directly reflected in the quote."
+      },
+      {
+        "section": "audience_complaints",
+        "text": "Players found the gameplay frustrating and inconsistent, with luck-based progression that felt meaningless.",
+        "reason": "quote does not appear in the source"
+      },
+      {
+        "section": "audience_complaints",
+        "text": "Players disliked the overpriced and repetitive nature of the game, with boring upgrades and lack of long-term engagement.",
+        "reason": "quote does not appear in the source"
+      },
+      {
+        "section": "audience_complaints",
+        "text": "Players found the gameplay frustrating and inconsistent, with luck-based progression that felt meaningless.",
+        "reason": "quote does not appear in the source"
+      }
+    ]
+  },
+  "sources": {
+    "news-1840310314354750#0": {
+      "kind": "news",
+      "title": "Chick'n Slide Demo is out now!",
+      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1840310314354750"
+    },
+    "store-4567670#0": {
+      "kind": "store",
+      "title": "Chick'n Slide store page",
+      "url": "https://store.steampowered.com/app/4567670/"
+    },
+    "news-1851729137115851#0": {
+      "kind": "news",
+      "title": "The Farm!",
+      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137115851"
+    },
+    "similar-4567670-243419121#0": {
+      "kind": "similar_review",
+      "title": "Negative review of the similar game Unharvest",
+      "url": "https://steamcommunity.com/app/5138990/reviews/"
+    },
+    "similar-4567670-243286738#0": {
+      "kind": "similar_review",
+      "title": "Negative review of the similar game Bills Must Be Paid",
+      "url": "https://steamcommunity.com/app/4421010/reviews/"
+    }
+  },
+  "trace": {
+    "model": "qwen3:8b",
+    "steps": [
+      {
+        "tool": "search_sources",
+        "query": "gameplay",
+        "about": "this_game",
+        "origin": "agent",
+        "results": [
+          "news-1840310314354750#1",
+          "news-1840310314354750#0",
+          "store-4567670#0",
+          "news-1851729137115851#0"
+        ]
+      },
+      {
+        "tool": "search_sources",
+        "query": "visuals",
+        "about": "this_game",
+        "origin": "agent",
+        "results": [
+          "store-4567670#0",
+          "news-1840310314354750#0",
+          "news-1840310314354750#1",
+          "news-1851729137115851#0"
+        ]
+      },
+      {
+        "tool": "search_sources",
+        "query": "common complaints",
+        "about": "similar_games",
+        "origin": "agent",
+        "results": [
+          "similar-4567670-243961075#0",
+          "similar-4567670-243419121#0",
+          "similar-4567670-243367964#0",
+          "similar-4567670-243286738#0"
+        ]
+      },
+      {
+        "tool": "game_facts"
+      }
+    ],
+    "searches": 3,
+    "fallback_searches": 0,
+    "rewrites": 2,
+    "input_tokens": 13153,
+    "output_tokens": 2666,
+    "seconds": 67.3
+  },
+  "status": "draft",
+  "created_at": "2026-12-19T18:29:14.306367+00:00",
+  "reviewed_by": null
+}

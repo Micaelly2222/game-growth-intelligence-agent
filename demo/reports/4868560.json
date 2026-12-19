@@ -1,0 +1,233 @@
+{
+  "app_id": 4868560,
+  "name": "ATC: Tower & Ground",
+  "store_url": "https://store.steampowered.com/app/4868560/",
+  "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4868560/83a2057549e34867eab098d4d9e81c227d9fa747/header.jpg?t=1796235944",
+  "studio": {
+    "developers": [
+      "iixx"
+    ],
+    "publishers": [
+      "iixx"
+    ],
+    "website": null
+  },
+  "facts": {
+    "release": "Jan 20, 2027",
+    "has_demo": true,
+    "genres": [
+      "Indie",
+      "Simulation",
+      "Strategy",
+      "Early Access"
+    ],
+    "followers": 99,
+    "score": 92.5,
+    "score_parts": [
+      {
+        "name": "timing",
+        "points": 30.0,
+        "maximum": 30,
+        "reason": "releases in 32 days, inside the client's window"
+      },
+      {
+        "name": "playable",
+        "points": 20.0,
+        "maximum": 20,
+        "reason": "has a demo to record and for players to try"
+      },
+      {
+        "name": "fit",
+        "points": 9.0,
+        "maximum": 15,
+        "reason": "like the reference games (Simulation)"
+      },
+      {
+        "name": "traction",
+        "points": 20.0,
+        "maximum": 20,
+        "reason": "99 followers, the studio size the client looks for"
+      },
+      {
+        "name": "footage",
+        "points": 13.5,
+        "maximum": 15,
+        "reason": "2 trailer(s) and 6 screenshots"
+      }
+    ]
+  },
+  "report": {
+    "draft": {
+      "audience": [
+        "Puzzle fans",
+        "Simulation fans",
+        "Strategy players"
+      ],
+      "strengths": [
+        {
+          "claim": "You can talk to the aircraft with your own voice.",
+          "quote": "Voice control is already in as a beta: hold SPACE and talk to the aircraft.",
+          "source_id": "store-4868560#6"
+        },
+        {
+          "claim": "The game brings Barcelona, Ibiza and Menorca in the full version.",
+          "quote": "the full game brings Barcelona, Ibiza and Menorca",
+          "source_id": "news-1848664643340838#4"
+        }
+      ],
+      "audience_complaints": [
+        {
+          "claim": "Players find the taxiing behavior in the game to be broken and frustrating.",
+          "quote": "Kind of fun, but taxying behaviour is too broken.",
+          "source_id": "similar-4868560-243965591#0"
+        },
+        {
+          "claim": "Players are frustrated by the lack of control over aircraft routing during taxiing.",
+          "quote": "I'm sick of receiving violations because an inbound aircraft decides to exit the runway onto a congested outbound taxiway",
+          "source_id": "similar-4868560-243965591#0"
+        }
+      ],
+      "video_ideas": [
+        {
+          "hook": "A storm, three planes waiting and an engine just failed. You are the controller.",
+          "shots": [
+            "The storm on the weather radar",
+            "The engine failure call",
+            "The first instruction"
+          ],
+          "platform": "TikTok",
+          "quote": "three arrivals are waiting for vectors and a departure reports an engine failure on the takeoff roll.",
+          "source_id": "store-4868560#0"
+        },
+        {
+          "hook": "Hold SPACE and talk to the plane. It answers.",
+          "shots": [
+            "The player speaking the instruction",
+            "The pilot's readback",
+            "The plane turning on the radar"
+          ],
+          "platform": "YouTube Shorts",
+          "quote": "Voice control is already in as a beta: hold SPACE and talk to the aircraft.",
+          "source_id": "store-4868560#5"
+        },
+        {
+          "hook": "Ask for something the plane cannot do, and the pilot will tell you.",
+          "shots": [
+            "Two very different aircraft on the radar",
+            "The same instruction to both",
+            "The pilot answers: unable"
+          ],
+          "platform": "TikTok",
+          "quote": "Ask for something the aircraft cannot do and the pilot will tell you: unable.",
+          "source_id": "store-4868560#2"
+        }
+      ]
+    },
+    "rejected": [
+      {
+        "section": "strengths",
+        "text": "The game has a demo to record and for players to try.",
+        "reason": "source was not retrieved in this run"
+      },
+      {
+        "section": "video_ideas",
+        "text": "Watch a controller use voice commands to guide an aircraft through a stormy approach.",
+        "reason": "quote does not support the statement: The quote mentions voice control being available as a beta feature, which supports the idea of using voice commands to guide an aircraft. However, it does not specifically mention guiding an aircraft through a stormy approach, which is the main focus of the statement. The statement implies a specific scenario (stormy approach) that is not addressed in the quote."
+      },
+      {
+        "section": "video_ideas",
+        "text": "See how the game handles single runway operations without runway switching errors.",
+        "reason": "quote does not support the statement: The quote discusses a specific issue with runway switching errors after an emergency, which is related to the statement about handling single runway operations. However, the statement adds a concrete fact (handling single runway operations without errors) that the quote does not directly support. The quote focuses on a specific error scenario and its fix, rather than confirming the general capability of the game to handle single runway operations without errors."
+      },
+      {
+        "section": "strengths",
+        "text": "The game has a demo to record and for players to try.",
+        "reason": "source was not retrieved in this run"
+      },
+      {
+        "section": "video_ideas",
+        "text": "Watch a controller use voice commands to manage an emergency landing.",
+        "reason": "quote does not support the statement: The quote mentions voice control being available as a beta feature, which aligns with the idea of using voice commands to manage an emergency landing. However, it does not explicitly mention an emergency landing or a controller using voice commands in that specific context. The statement is more specific than the quote."
+      }
+    ]
+  },
+  "sources": {
+    "store-4868560#6": {
+      "kind": "store",
+      "title": "ATC: Tower & Ground store page",
+      "url": "https://store.steampowered.com/app/4868560/"
+    },
+    "news-1848664643340838#4": {
+      "kind": "news",
+      "title": "1,000+ wishlists! 🎉 And demo 1.0.6 is here",
+      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1848664643340838"
+    },
+    "similar-4868560-243965591#0": {
+      "kind": "similar_review",
+      "title": "Negative review of the similar game Line Up and Wait",
+      "url": "https://steamcommunity.com/app/5598620/reviews/"
+    },
+    "store-4868560#0": {
+      "kind": "store",
+      "title": "ATC: Tower & Ground store page",
+      "url": "https://store.steampowered.com/app/4868560/"
+    },
+    "store-4868560#5": {
+      "kind": "store",
+      "title": "ATC: Tower & Ground store page",
+      "url": "https://store.steampowered.com/app/4868560/"
+    },
+    "store-4868560#2": {
+      "kind": "store",
+      "title": "ATC: Tower & Ground store page",
+      "url": "https://store.steampowered.com/app/4868560/"
+    }
+  },
+  "trace": {
+    "model": "qwen3:8b",
+    "steps": [
+      {
+        "tool": "search_sources",
+        "query": "player controls",
+        "about": "this_game",
+        "origin": "agent",
+        "results": [
+          "news-1850460853005315#0",
+          "news-1849458702688627#5",
+          "news-1849458702688627#0",
+          "news-1851729137113732#0"
+        ]
+      },
+      {
+        "tool": "search_sources",
+        "query": "gameplay features",
+        "about": "this_game",
+        "origin": "agent",
+        "results": [
+          "store-4868560#6",
+          "store-4868560#5",
+          "news-1848664643340838#4",
+          "news-1851729137113732#0"
+        ]
+      },
+      {
+        "tool": "search_sources",
+        "query": "common complaints",
+        "about": "similar_games",
+        "origin": "agent",
+        "results": [
+          "similar-4868560-243965591#0"
+        ]
+      }
+    ],
+    "searches": 3,
+    "fallback_searches": 0,
+    "rewrites": 1,
+    "input_tokens": 9441,
+    "output_tokens": 2133,
+    "seconds": 55.6
+  },
+  "status": "draft",
+  "created_at": "2026-12-19T18:39:09.924779+00:00",
+  "reviewed_by": null
+}

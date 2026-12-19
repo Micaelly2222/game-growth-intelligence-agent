@@ -1,0 +1,223 @@
+{
+  "app_id": 4276900,
+  "name": "Silent Mainland",
+  "store_url": "https://store.steampowered.com/app/4276900/",
+  "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4276900/1269bc0b59d1c7d27cc332c1f79b9e7e755abc42/header.jpg?t=1796972491",
+  "studio": {
+    "developers": [
+      "Winwill Studio"
+    ],
+    "publishers": [
+      "Winwill Studio"
+    ],
+    "website": null
+  },
+  "facts": {
+    "release": "Jan 18, 2027",
+    "has_demo": true,
+    "genres": [
+      "Indie",
+      "Strategy"
+    ],
+    "followers": 88,
+    "score": 100.0,
+    "score_parts": [
+      {
+        "name": "timing",
+        "points": 30.0,
+        "maximum": 30,
+        "reason": "releases in 30 days, inside the client's window"
+      },
+      {
+        "name": "playable",
+        "points": 20.0,
+        "maximum": 20,
+        "reason": "has a demo to record and for players to try"
+      },
+      {
+        "name": "fit",
+        "points": 15.0,
+        "maximum": 15,
+        "reason": "like the reference games (Roguelike Deckbuilder, Roguelike, Card Battler)"
+      },
+      {
+        "name": "traction",
+        "points": 20.0,
+        "maximum": 20,
+        "reason": "88 followers, the studio size the client looks for"
+      },
+      {
+        "name": "footage",
+        "points": 15.0,
+        "maximum": 15,
+        "reason": "2 trailer(s) and 10 screenshots"
+      }
+    ]
+  },
+  "report": {
+    "draft": {
+      "audience": [
+        "Roguelike fans",
+        "Strategy players"
+      ],
+      "strengths": [
+        {
+          "claim": "Silent Mainland offers a unique spatial-driven strategy system where movement on the 5x12 grid is the core engine for triggering card synergies.",
+          "quote": "Movement on the 5x12 grid is more than just positioning; it is the core engine for triggering card synergies.",
+          "source_id": "store-4276900#1"
+        },
+        {
+          "claim": "The game features a dynamic day-night cycle that changes battlefield rules with each turn.",
+          "quote": "The battlefield cycles between Day and Night as turns unfold, and each time of day comes with its own distinct battlefield rules.",
+          "source_id": "store-4276900#1"
+        },
+        {
+          "claim": "Players can evolve cards through three distinct paths: Augmentation, Generalization, and Empowerment.",
+          "quote": "In-game card upgrades offer diverse paths: Augmentation, Generalization, and Empowerment.",
+          "source_id": "store-4276900#3"
+        }
+      ],
+      "audience_complaints": [
+        {
+          "claim": "Players felt that bosses were unfairly lucky.",
+          "quote": "Each \"boss\" character always seems to perfectly land their cards at 20 or 21. Got to be too frustrating and I ended up refunding.",
+          "source_id": "similar-4276900-243518729#0"
+        },
+        {
+          "claim": "Players felt the game lacked a proper tutorial, making it difficult to understand the mechanics.",
+          "quote": "It's a lot more complex than Balatro and takes time to figure out. Wish they had a better tutorial.",
+          "source_id": "similar-4276900-241438743#0"
+        },
+        {
+          "claim": "Players reported cards that keep shaking on screen.",
+          "quote": "Cards shake with a tremor, only stops when pause the game for 5 seconds, After play a card they start shaking again.",
+          "source_id": "similar-4276900-243670858#0"
+        }
+      ],
+      "video_ideas": [
+        {
+          "hook": "The sun goes down and the rules of the fight change.",
+          "shots": [
+            "The battlefield by day",
+            "The turn when night falls",
+            "The same position, now under different rules"
+          ],
+          "platform": "TikTok",
+          "quote": "The battlefield cycles between Day and Night as turns unfold, and each time of day comes with its own distinct battlefield rules.",
+          "source_id": "store-4276900#1"
+        },
+        {
+          "hook": "In this card game, where you stand matters as much as the card you play.",
+          "shots": [
+            "The full 5x12 grid with the hero on it",
+            "One step triggers the card effects",
+            "The combo hits the enemies"
+          ],
+          "platform": "YouTube Shorts",
+          "quote": "Movement on the 5x12 grid is more than just positioning; it is the core engine for triggering card synergies.",
+          "source_id": "store-4276900#1"
+        },
+        {
+          "hook": "Endless monsters. One grid. How long would you last?",
+          "shots": [
+            "Monsters pouring onto the battlefield",
+            "The hero pulls the enemies back",
+            "The counterattack"
+          ],
+          "platform": "TikTok",
+          "quote": "Faced with endless waves of monsters pouring onto the battlefield, use the depth of the grid to pull enemies back and set up defenses.",
+          "source_id": "store-4276900#2"
+        }
+      ]
+    },
+    "rejected": [
+      {
+        "section": "audience_complaints",
+        "text": "Players were frustrated by the difficulty in unlocking key features and obtaining rewards.",
+        "reason": "source was not retrieved in this run"
+      }
+    ]
+  },
+  "sources": {
+    "store-4276900#1": {
+      "kind": "store",
+      "title": "Silent Mainland store page",
+      "url": "https://store.steampowered.com/app/4276900/"
+    },
+    "store-4276900#3": {
+      "kind": "store",
+      "title": "Silent Mainland store page",
+      "url": "https://store.steampowered.com/app/4276900/"
+    },
+    "similar-4276900-243670858#0": {
+      "kind": "similar_review",
+      "title": "Negative review of the similar game As We Descend",
+      "url": "https://steamcommunity.com/app/1769830/reviews/"
+    },
+    "similar-4276900-243518729#0": {
+      "kind": "similar_review",
+      "title": "Negative review of the similar game Black Jacket",
+      "url": "https://steamcommunity.com/app/3100370/reviews/"
+    },
+    "similar-4276900-241438743#0": {
+      "kind": "similar_review",
+      "title": "Negative review of the similar game Black Jacket",
+      "url": "https://steamcommunity.com/app/3100370/reviews/"
+    },
+    "store-4276900#2": {
+      "kind": "store",
+      "title": "Silent Mainland store page",
+      "url": "https://store.steampowered.com/app/4276900/"
+    }
+  },
+  "trace": {
+    "model": "qwen3:8b",
+    "steps": [
+      {
+        "tool": "search_sources",
+        "query": "player actions and gameplay",
+        "about": "this_game",
+        "origin": "agent",
+        "results": [
+          "store-4276900#1",
+          "news-1841579228677194#0",
+          "store-4276900#4",
+          "news-1846651706693300#0"
+        ]
+      },
+      {
+        "tool": "search_sources",
+        "query": "unique features and surprises",
+        "about": "this_game",
+        "origin": "agent",
+        "results": [
+          "store-4276900#3",
+          "news-1841579228677194#0",
+          "news-1849827110431167#0",
+          "news-1845383656376936#0"
+        ]
+      },
+      {
+        "tool": "search_sources",
+        "query": "common complaints",
+        "about": "similar_games",
+        "origin": "agent",
+        "results": [
+          "similar-4276900-243670858#0",
+          "similar-4276900-244036841#0",
+          "similar-4276900-243518729#0",
+          "similar-4276900-241438743#0"
+        ]
+      }
+    ],
+    "searches": 3,
+    "fallback_searches": 0,
+    "rewrites": 1,
+    "input_tokens": 7915,
+    "output_tokens": 1899,
+    "seconds": 47.6
+  },
+  "status": "draft",
+  "created_at": "2026-12-19T18:23:04.720666+00:00",
+  "reviewed_by": null
+}

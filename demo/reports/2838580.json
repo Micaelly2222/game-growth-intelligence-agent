@@ -1,0 +1,219 @@
+{
+  "app_id": 2838580,
+  "name": "Soccer Squad",
+  "store_url": "https://store.steampowered.com/app/2838580/",
+  "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2838580/9bddec0a4ececb114fd6993e09717c648d8846b3/header.jpg?t=1797600973",
+  "studio": {
+    "developers": [
+      "Amarcode Studios"
+    ],
+    "publishers": [
+      "Amarcode Studios"
+    ],
+    "website": "https://amarcode.studio/"
+  },
+  "facts": {
+    "release": "Jan 14, 2027",
+    "has_demo": true,
+    "genres": [
+      "Action",
+      "Simulation",
+      "Sports",
+      "Strategy"
+    ],
+    "followers": 39,
+    "score": 97.0,
+    "score_parts": [
+      {
+        "name": "timing",
+        "points": 30.0,
+        "maximum": 30,
+        "reason": "releases in 26 days, inside the client's window"
+      },
+      {
+        "name": "playable",
+        "points": 20.0,
+        "maximum": 20,
+        "reason": "has a demo to record and for players to try"
+      },
+      {
+        "name": "fit",
+        "points": 12.0,
+        "maximum": 15,
+        "reason": "like the reference games (Retro, Simulation)"
+      },
+      {
+        "name": "traction",
+        "points": 20.0,
+        "maximum": 20,
+        "reason": "39 followers, the studio size the client looks for"
+      },
+      {
+        "name": "footage",
+        "points": 15.0,
+        "maximum": 15,
+        "reason": "5 trailer(s) and 10 screenshots"
+      }
+    ]
+  },
+  "report": {
+    "draft": {
+      "audience": [
+        "Simulation fans",
+        "Strategy players",
+        "Action players"
+      ],
+      "strengths": [
+        {
+          "claim": "Soccer Squad features real football mechanics with one-button controls that let players trap, shoot, and pass with precision.",
+          "quote": "The ball is never glued to your foot. Every touch is a real touch, and every shot goes where you aim it, within your player's skill.",
+          "source_id": "store-2838580#1"
+        },
+        {
+          "claim": "Soccer Squad includes a Practice Pitch mode for focused training drills with real-time feedback.",
+          "quote": "The Coach has a new button, Practice Pitch. Take your player-manager onto an empty pitch with your own keepers and work on one drill at a time.",
+          "source_id": "news-1849827110439235#1"
+        },
+        {
+          "claim": "Soccer Squad allows players to play with friends in a five-a-side match using a second controller or keyboard.",
+          "quote": "Grab a second pad and play five-a-side with a friend. Win a free kick and score it with one button.",
+          "source_id": "store-2838580#0"
+        }
+      ],
+      "audience_complaints": [
+        {
+          "claim": "Players missed having central players.",
+          "quote": "There are left-sided players, there are right-sided players, but there aren't central players. This doesn't make any sense to me.",
+          "source_id": "similar-2838580-241595481#0"
+        },
+        {
+          "claim": "Players were frustrated by frequent and unexplained game crashes that led to unexpected losses.",
+          "quote": "This game is good but the amount of times its crashed for no reason is joke. Automatic 0-3 loss.",
+          "source_id": "similar-2838580-243683304#0"
+        }
+      ],
+      "video_ideas": [
+        {
+          "hook": "In this football game, the ball is never glued to your foot.",
+          "shots": [
+            "A first touch that runs away",
+            "A pass aimed by the player",
+            "The shot into the net"
+          ],
+          "platform": "YouTube Shorts",
+          "quote": "The ball is never glued to your foot. Every touch is a real touch, and every shot goes where you aim it, within your player's skill.",
+          "source_id": "store-2838580#1"
+        },
+        {
+          "hook": "Five-a-side with a friend on the second pad, like the old days.",
+          "shots": [
+            "Two pads, one screen",
+            "A free kick is won",
+            "The free kick scored with one button"
+          ],
+          "platform": "TikTok",
+          "quote": "Grab a second pad and play five-a-side with a friend. Win a free kick and score it with one button.",
+          "source_id": "store-2838580#0"
+        },
+        {
+          "hook": "You are the manager AND the player. Go train.",
+          "shots": [
+            "The empty practice pitch",
+            "The same drill, missed and repeated",
+            "The move working at last"
+          ],
+          "platform": "TikTok",
+          "quote": "The Coach has a new button, Practice Pitch. Take your player-manager onto an empty pitch with your own keepers and work on one drill at a time.",
+          "source_id": "news-1849827110439235#1"
+        }
+      ]
+    },
+    "rejected": [
+      {
+        "section": "strengths",
+        "text": "Players can manage a club, including finances, transfers, and player development across four divisions.",
+        "reason": "quote does not support the statement: The quote talks about selecting a squad, setting tactics, and buying/selling players, which relates to managing a club. However, it does not mention managing finances, transfers (beyond buying/selling), or player development. It also doesn't mention the four divisions. The statement includes specific elements (finances, transfers, player development, four divisions) that are not covered in the quote."
+      },
+      {
+        "section": "video_ideas",
+        "text": "Join a friend in a friendly match with your club, using the Play a Friend feature.",
+        "reason": "quote does not support the statement: The quote mentions playing with a friend using a second pad and winning a free kick, which aligns with the idea of a friendly match. However, it adds specific game mechanics (five-a-side, free kick, one button) that are not mentioned in the statement. The statement is more general about joining a friend in a match via a feature, while the quote describes gameplay details."
+      }
+    ]
+  },
+  "sources": {
+    "store-2838580#1": {
+      "kind": "store",
+      "title": "Soccer Squad store page",
+      "url": "https://store.steampowered.com/app/2838580/"
+    },
+    "store-2838580#0": {
+      "kind": "store",
+      "title": "Soccer Squad store page",
+      "url": "https://store.steampowered.com/app/2838580/"
+    },
+    "news-1849827110439235#1": {
+      "kind": "news",
+      "title": "Confederation cups, the practice pitch and Play a Friend",
+      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1849827110439235"
+    },
+    "similar-2838580-241595481#0": {
+      "kind": "similar_review",
+      "title": "Negative review of the similar game NUTMEG! A Nostalgic Deckbuilding Football Manager",
+      "url": "https://steamcommunity.com/app/3590560/reviews/"
+    },
+    "similar-2838580-243683304#0": {
+      "kind": "similar_review",
+      "title": "Negative review of the similar game PIX Football Manager",
+      "url": "https://steamcommunity.com/app/4195140/reviews/"
+    }
+  },
+  "trace": {
+    "model": "qwen3:8b",
+    "steps": [
+      {
+        "tool": "search_sources",
+        "query": "player management and team strategy",
+        "about": "this_game",
+        "origin": "agent",
+        "results": [
+          "store-2838580#2",
+          "store-2838580#1",
+          "store-2838580#0",
+          "news-1849827110439235#1"
+        ]
+      },
+      {
+        "tool": "search_sources",
+        "query": "simulated soccer matches and real-time tactics",
+        "about": "this_game",
+        "origin": "agent",
+        "results": [
+          "store-2838580#1",
+          "store-2838580#0",
+          "store-2838580#2",
+          "news-1849827110441118#0"
+        ]
+      },
+      {
+        "tool": "search_sources",
+        "query": "player management and team strategy",
+        "about": "similar_games",
+        "origin": "agent",
+        "results": [
+          "similar-2838580-241595481#0",
+          "similar-2838580-243683304#0"
+        ]
+      }
+    ],
+    "searches": 3,
+    "fallback_searches": 0,
+    "rewrites": 1,
+    "input_tokens": 11411,
+    "output_tokens": 2400,
+    "seconds": 63.2
+  },
+  "status": "draft",
+  "created_at": "2026-12-19T18:26:18.434462+00:00",
+  "reviewed_by": null
+}

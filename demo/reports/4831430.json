@@ -1,0 +1,230 @@
+{
+  "app_id": 4831430,
+  "name": "I Want to Play the Villain!",
+  "store_url": "https://store.steampowered.com/app/4831430/",
+  "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4831430/c444de2d69ebf6cf28bae7dd253387072c50d6dd/header.jpg?t=1796922784",
+  "studio": {
+    "developers": [
+      "Triomatica Games"
+    ],
+    "publishers": [
+      "Triomatica Games"
+    ],
+    "website": "https://triomatica.games"
+  },
+  "facts": {
+    "release": "Jan 28, 2027",
+    "has_demo": true,
+    "genres": [
+      "Adventure",
+      "Casual",
+      "Indie"
+    ],
+    "followers": 123,
+    "score": 92.5,
+    "score_parts": [
+      {
+        "name": "timing",
+        "points": 30.0,
+        "maximum": 30,
+        "reason": "releases in 40 days, inside the client's window"
+      },
+      {
+        "name": "playable",
+        "points": 20.0,
+        "maximum": 20,
+        "reason": "has a demo to record and for players to try"
+      },
+      {
+        "name": "fit",
+        "points": 12.0,
+        "maximum": 15,
+        "reason": "like the reference games (Casual, Adventure)"
+      },
+      {
+        "name": "traction",
+        "points": 20.0,
+        "maximum": 20,
+        "reason": "123 followers, the studio size the client looks for"
+      },
+      {
+        "name": "footage",
+        "points": 10.5,
+        "maximum": 15,
+        "reason": "1 trailer(s) and 10 screenshots"
+      }
+    ]
+  },
+  "report": {
+    "draft": {
+      "audience": [
+        "Casual players",
+        "Puzzle fans",
+        "Story lovers"
+      ],
+      "strengths": [
+        {
+          "claim": "The game features modular stories that let players change the narrative and outcomes.",
+          "quote": "Change modular stories to create different performances and outcomes.",
+          "source_id": "store-4831430#1"
+        },
+        {
+          "claim": "Players can rearrange the cast and assign roles based on actors' personalities.",
+          "quote": "Give every actor their perfect role. Every actor has their own wishes, ambitions, fears, and favorite roles.",
+          "source_id": "store-4831430#0"
+        },
+        {
+          "claim": "The game includes a demo for players to try before purchasing.",
+          "quote": "Try our new Demo and leave a review! Your feedback is very important!",
+          "source_id": "news-1840944183786826#0"
+        }
+      ],
+      "audience_complaints": [
+        {
+          "claim": "Players are frustrated by game-breaking bugs that prevent progression.",
+          "quote": "There is just a game breaking bug where I can't even 'enter' the first puzzle.",
+          "source_id": "similar-4831430-244121368#0"
+        },
+        {
+          "claim": "Players are dissatisfied with underdeveloped or unsatisfying storylines.",
+          "quote": "Its pretty clear that after the third body its the curse that kills you and makes everyone forget about you Even after figuring out the plot very early, I continued to play to see if I would get some sort of answer or proper explanation. You are left without one.",
+          "source_id": "similar-4831430-243240154#0"
+        },
+        {
+          "claim": "Players find the gameplay repetitive and lacking in engagement.",
+          "quote": "The investigation requires very little insight, 99% of time you just recursively read pages after pages of information.",
+          "source_id": "similar-4831430-242800757#0"
+        }
+      ],
+      "video_ideas": [
+        {
+          "hook": "The actor is scared of the role. The show starts anyway.",
+          "shots": [
+            "The actor in the wrong role",
+            "The scene going wrong",
+            "The cast swapped"
+          ],
+          "platform": "TikTok",
+          "quote": "Give every actor their perfect role. Every actor has their own wishes, ambitions, fears, and favorite roles.",
+          "source_id": "store-4831430#0"
+        },
+        {
+          "hook": "Change one detail and the whole play ends differently.",
+          "shots": [
+            "The original scene",
+            "The single change",
+            "The new ending"
+          ],
+          "platform": "YouTube Shorts",
+          "quote": "A single change can transform the entire performance.",
+          "source_id": "store-4831430#1"
+        },
+        {
+          "hook": "Can you give everyone the right role?",
+          "shots": [
+            "The actors and what each one wants",
+            "A wrong attempt",
+            "Pause for the viewer to answer"
+          ],
+          "platform": "TikTok",
+          "quote": "Learn each actor’s personality, preferences, ambitions, and fears to solve increasingly challenging puzzles.",
+          "source_id": "store-4831430#2"
+        }
+      ]
+    },
+    "rejected": [
+      {
+        "section": "video_ideas",
+        "text": "Experience the demo's logic puzzles as you match actors to their roles.",
+        "reason": "quote does not support the statement: The quote promotes trying the demo and leaving feedback, but it does not mention or support the specific idea of experiencing logic puzzles or matching actors to roles. It focuses on encouraging feedback rather than describing the content of the demo."
+      }
+    ]
+  },
+  "sources": {
+    "store-4831430#1": {
+      "kind": "store",
+      "title": "I Want to Play the Villain! store page",
+      "url": "https://store.steampowered.com/app/4831430/"
+    },
+    "store-4831430#0": {
+      "kind": "store",
+      "title": "I Want to Play the Villain! store page",
+      "url": "https://store.steampowered.com/app/4831430/"
+    },
+    "news-1840944183786826#0": {
+      "kind": "news",
+      "title": "I Want to Play the Villain! Demo is out now!",
+      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1840944183786826"
+    },
+    "store-4831430#2": {
+      "kind": "store",
+      "title": "I Want to Play the Villain! store page",
+      "url": "https://store.steampowered.com/app/4831430/"
+    },
+    "similar-4831430-244121368#0": {
+      "kind": "similar_review",
+      "title": "Negative review of the similar game The Artisan of Glimmith",
+      "url": "https://steamcommunity.com/app/4160210/reviews/"
+    },
+    "similar-4831430-243240154#0": {
+      "kind": "similar_review",
+      "title": "Negative review of the similar game The Incident at Galley House",
+      "url": "https://steamcommunity.com/app/3641000/reviews/"
+    },
+    "similar-4831430-242800757#0": {
+      "kind": "similar_review",
+      "title": "Negative review of the similar game The Roottrees are Dead",
+      "url": "https://steamcommunity.com/app/2754380/reviews/"
+    }
+  },
+  "trace": {
+    "model": "qwen3:8b",
+    "steps": [
+      {
+        "tool": "search_sources",
+        "query": "player choices and story progression",
+        "about": "this_game",
+        "origin": "agent",
+        "results": [
+          "store-4831430#1",
+          "store-4831430#0",
+          "news-1840944183786826#0",
+          "store-4831430#2"
+        ]
+      },
+      {
+        "tool": "search_sources",
+        "query": "unique gameplay mechanics",
+        "about": "this_game",
+        "origin": "agent",
+        "results": [
+          "store-4831430#1",
+          "store-4831430#2",
+          "store-4831430#0",
+          "news-1840944183786826#0"
+        ]
+      },
+      {
+        "tool": "search_sources",
+        "query": "common complaints about puzzle games",
+        "about": "similar_games",
+        "origin": "agent",
+        "results": [
+          "similar-4831430-244121368#0",
+          "similar-4831430-243240154#0",
+          "similar-4831430-242800757#0",
+          "similar-4831430-243810169#0"
+        ]
+      }
+    ],
+    "searches": 3,
+    "fallback_searches": 0,
+    "rewrites": 1,
+    "input_tokens": 10527,
+    "output_tokens": 2247,
+    "seconds": 58.8
+  },
+  "status": "draft",
+  "created_at": "2026-12-19T18:41:03.203176+00:00",
+  "reviewed_by": null
+}

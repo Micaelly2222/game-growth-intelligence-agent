@@ -1,0 +1,233 @@
+{
+  "app_id": 4998010,
+  "name": "Party Tycoon: Nightlife Empire",
+  "store_url": "https://store.steampowered.com/app/4998010/",
+  "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4998010/9ed4656cf5956497f21194627803916c31f7137a/header.jpg?t=1797468460",
+  "studio": {
+    "developers": [
+      "Ennix Games"
+    ],
+    "publishers": [
+      "Ennix Games"
+    ],
+    "website": null
+  },
+  "facts": {
+    "release": "Jan 19, 2027",
+    "has_demo": true,
+    "genres": [
+      "Simulation"
+    ],
+    "followers": 47,
+    "score": 94.0,
+    "score_parts": [
+      {
+        "name": "timing",
+        "points": 30.0,
+        "maximum": 30,
+        "reason": "releases in 31 days, inside the client's window"
+      },
+      {
+        "name": "playable",
+        "points": 20.0,
+        "maximum": 20,
+        "reason": "has a demo to record and for players to try"
+      },
+      {
+        "name": "fit",
+        "points": 9.0,
+        "maximum": 15,
+        "reason": "like the reference games (Simulation)"
+      },
+      {
+        "name": "traction",
+        "points": 20.0,
+        "maximum": 20,
+        "reason": "47 followers, the studio size the client looks for"
+      },
+      {
+        "name": "footage",
+        "points": 15.0,
+        "maximum": 15,
+        "reason": "3 trailer(s) and 12 screenshots"
+      }
+    ]
+  },
+  "report": {
+    "draft": {
+      "audience": [
+        "Simulation fans",
+        "Strategy players",
+        "Casual players"
+      ],
+      "strengths": [
+        {
+          "claim": "Party Tycoon: Nightlife Empire features 8 venues with unique atmospheres.",
+          "quote": "Features 8 venues, from a damp basement to a moon dome",
+          "source_id": "store-4998010#2"
+        },
+        {
+          "claim": "Party Tycoon: Nightlife Empire includes 180+ events with diverse goals.",
+          "quote": "180+ events, three goals each from 100+ goal types",
+          "source_id": "store-4998010#2"
+        }
+      ],
+      "audience_complaints": [
+        {
+          "claim": "Players are frustrated by the lack of intuitive automation and constant interruptions during gameplay.",
+          "quote": "You have to constantly send them to do the repairs which constantly interrupts what you are doing.",
+          "source_id": "similar-4998010-242977810#1"
+        },
+        {
+          "claim": "Players find the gameplay repetitive and shallow with little progression beyond income.",
+          "quote": "Again, very shallow gameplay with zero story that gets boring very quickly.",
+          "source_id": "similar-4998010-242977810#1"
+        },
+        {
+          "claim": "Players are annoyed by tedious and inefficient management systems, such as selling equipment individually.",
+          "quote": "You can't sell entire racks. You have to sell every piece of the rack individually... which is tedious and takes forever when you have like 20+ racks.",
+          "source_id": "similar-4998010-243614012#0"
+        }
+      ],
+      "video_ideas": [
+        {
+          "hook": "From a damp basement to a party on the moon.",
+          "shots": [
+            "The first party in the basement",
+            "Bigger venues in quick cuts",
+            "The dome on the moon"
+          ],
+          "platform": "YouTube Shorts",
+          "quote": "You start in a damp basement and work your way up to a dome on the moon.",
+          "source_id": "store-4998010#0"
+        },
+        {
+          "hook": "Your rival has an event tonight. Go ruin it.",
+          "shots": [
+            "Sneaking into Club Utopia",
+            "The sabotage",
+            "The rival's night falling apart"
+          ],
+          "platform": "TikTok",
+          "quote": "Sneak into Rex Sterling's Club Utopia and wreck his night from the inside.",
+          "source_id": "store-4998010#1"
+        },
+        {
+          "hook": "Police raid, blown fuse and a full dance floor. Survive the night.",
+          "shots": [
+            "The packed party",
+            "The lights go out",
+            "The police arrive"
+          ],
+          "platform": "TikTok",
+          "quote": "Survive the night - Police raids, blown fuses, surprise headliners.",
+          "source_id": "store-4998010#1"
+        }
+      ]
+    },
+    "rejected": [
+      {
+        "section": "strengths",
+        "text": "Party Tycoon: Nightlife Empire has a demo that lets players try the game before buying.",
+        "reason": "quote does not appear in the source"
+      },
+      {
+        "section": "video_ideas",
+        "text": "Watch a VIP guest dance to the beat of a moon dome party.",
+        "reason": "quote does not support the statement: The quote describes the production processes and infrastructure of a Moon Dome, focusing on sustainability and logistics. It does not mention anything about a VIP guest, dancing, or a party. Therefore, the quote does not support the statement."
+      },
+      {
+        "section": "video_ideas",
+        "text": "See how you can keep the dance floor full all night long.",
+        "reason": "quote does not support the statement: The quote mentions keeping the dance floor full, which directly supports the statement. However, the quote also adds a new element (keeping toilets from getting filthy) that is not mentioned in the statement. Since the statement does not include this additional detail, the quote introduces information not present in the statement."
+      },
+      {
+        "section": "strengths",
+        "text": "Party Tycoon: Nightlife Empire has a demo that lets players try the game before buying.",
+        "reason": "quote does not appear in the source"
+      },
+      {
+        "section": "video_ideas",
+        "text": "See how you can keep the dance floor full all night long.",
+        "reason": "quote does not support the statement: The quote mentions keeping the dance floor full, which directly supports the statement. However, the quote also adds a new element (keeping toilets from getting filthy) that is not mentioned in the statement. Since the statement does not include this additional detail, the quote introduces information not present in the statement."
+      }
+    ]
+  },
+  "sources": {
+    "store-4998010#2": {
+      "kind": "store",
+      "title": "Party Tycoon: Nightlife Empire store page",
+      "url": "https://store.steampowered.com/app/4998010/"
+    },
+    "similar-4998010-242977810#1": {
+      "kind": "similar_review",
+      "title": "Negative review of the similar game Data Center",
+      "url": "https://steamcommunity.com/app/4170200/reviews/"
+    },
+    "similar-4998010-243614012#0": {
+      "kind": "similar_review",
+      "title": "Negative review of the similar game DataCenter Tycoon",
+      "url": "https://steamcommunity.com/app/5458740/reviews/"
+    },
+    "store-4998010#0": {
+      "kind": "store",
+      "title": "Party Tycoon: Nightlife Empire store page",
+      "url": "https://store.steampowered.com/app/4998010/"
+    },
+    "store-4998010#1": {
+      "kind": "store",
+      "title": "Party Tycoon: Nightlife Empire store page",
+      "url": "https://store.steampowered.com/app/4998010/"
+    }
+  },
+  "trace": {
+    "model": "qwen3:8b",
+    "steps": [
+      {
+        "tool": "search_sources",
+        "query": "gameplay",
+        "about": "this_game",
+        "origin": "agent",
+        "results": [
+          "news-1851729137110838#3",
+          "store-4998010#2",
+          "news-1846018067942595#1",
+          "news-1840310314351532#1"
+        ]
+      },
+      {
+        "tool": "search_sources",
+        "query": "features",
+        "about": "this_game",
+        "origin": "agent",
+        "results": [
+          "store-4998010#2",
+          "news-1851729137110838#2",
+          "news-1851729137110838#3",
+          "news-1851729137110838#0"
+        ]
+      },
+      {
+        "tool": "search_sources",
+        "query": "common complaints",
+        "about": "similar_games",
+        "origin": "agent",
+        "results": [
+          "similar-4998010-243905927#2",
+          "similar-4998010-242977810#1",
+          "similar-4998010-243614012#0",
+          "similar-4998010-243597165#1"
+        ]
+      }
+    ],
+    "searches": 3,
+    "fallback_searches": 0,
+    "rewrites": 1,
+    "input_tokens": 9218,
+    "output_tokens": 2169,
+    "seconds": 54.5
+  },
+  "status": "draft",
+  "created_at": "2026-12-19T18:40:04.406427+00:00",
+  "reviewed_by": null
+}

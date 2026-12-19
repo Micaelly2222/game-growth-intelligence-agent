@@ -1,0 +1,213 @@
+{
+  "app_id": 3685680,
+  "name": "Night At The Mall",
+  "store_url": "https://store.steampowered.com/app/3685680/",
+  "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3685680/a6eae74ad0e12241566cad840ed2ef251e5fd622/header.jpg?t=1797659883",
+  "studio": {
+    "developers": [
+      "Easewwin"
+    ],
+    "publishers": [
+      "Easewwin"
+    ],
+    "website": "https://easewwin.com/"
+  },
+  "facts": {
+    "release": "Jan 4, 2027",
+    "has_demo": true,
+    "genres": [
+      "Indie"
+    ],
+    "followers": 250,
+    "score": 91.0,
+    "score_parts": [
+      {
+        "name": "timing",
+        "points": 30.0,
+        "maximum": 30,
+        "reason": "releases in 16 days, inside the client's window"
+      },
+      {
+        "name": "playable",
+        "points": 20.0,
+        "maximum": 20,
+        "reason": "has a demo to record and for players to try"
+      },
+      {
+        "name": "fit",
+        "points": 6.0,
+        "maximum": 15,
+        "reason": "different style from the reference games"
+      },
+      {
+        "name": "traction",
+        "points": 20.0,
+        "maximum": 20,
+        "reason": "250 followers, the studio size the client looks for"
+      },
+      {
+        "name": "footage",
+        "points": 15.0,
+        "maximum": 15,
+        "reason": "4 trailer(s) and 10 screenshots"
+      }
+    ]
+  },
+  "report": {
+    "draft": {
+      "audience": [
+        "Horror fans",
+        "Simulation fans",
+        "Puzzle fans"
+      ],
+      "strengths": [
+        {
+          "claim": "Night At The Mall features tactile job simulation with heavy, realistic interactions.",
+          "quote": "Feel the resistance of old valves, the satisfying clack of breaker switches, and the dread of being alone in the dark.",
+          "source_id": "store-3685680#3"
+        },
+        {
+          "claim": "Night At The Mall includes environmental puzzles that require specific tools to solve.",
+          "quote": "You'll need to locate specific tools—like a wrench to unbolt rusted shutters—and manage complex electrical systems.",
+          "source_id": "store-3685680#3"
+        },
+        {
+          "claim": "Night At The Mall offers a psychological horror experience with unpredictable threats.",
+          "quote": "The quiet halls become hostile. Navigate total blackouts guided only by the sound of emergency alarms, outrun sudden pursuits in the dark, and survive terrifying anomalies as the environment shifts around you.",
+          "source_id": "store-3685680#2"
+        }
+      ],
+      "audience_complaints": [
+        {
+          "claim": "Players found the game's content repetitive and poorly optimized.",
+          "quote": "Poorly optimized, lackluster story (as far as I saw), and most crucially - the dev did not properly disclose their heavy reliance on AI-generated assets / content.",
+          "source_id": "similar-3685680-242486309#0"
+        },
+        {
+          "claim": "Players felt the game's narrative became too linear and convenient.",
+          "quote": "finding login details or clues was too linear and convenient",
+          "source_id": "similar-3685680-243003857#1"
+        },
+        {
+          "claim": "Players were frustrated by unfulfilled content and unfinished features.",
+          "quote": "it's abdunantly clear that many aspects were planned but never finished or even touched",
+          "source_id": "similar-3685680-243003857#1"
+        }
+      ],
+      "video_ideas": [
+        {
+          "hook": "Night shift at the mall. Then the lights go out.",
+          "shots": [
+            "The empty corridor",
+            "The blackout",
+            "Only the sound of the alarm"
+          ],
+          "platform": "TikTok",
+          "quote": "The quiet halls become hostile. Navigate total blackouts guided only by the sound of emergency alarms, outrun sudden pursuits in the dark, and survive terrifying anomalies as the environment shifts around you.",
+          "source_id": "store-3685680#2"
+        },
+        {
+          "hook": "You are alone in the mall. Check the cameras before you go.",
+          "shots": [
+            "The guard watching the security cameras",
+            "The dark corridor on the monitor",
+            "The guard leaves the room"
+          ],
+          "platform": "YouTube Shorts",
+          "quote": "You can't be everywhere at once. Utilize a functioning Security Camera System to scout ahead.",
+          "source_id": "store-3685680#3"
+        },
+        {
+          "hook": "The most satisfying and most terrifying job at the same time.",
+          "shots": [
+            "The old valve turning",
+            "The clack of the breaker switches",
+            "Silence, and the dark behind you"
+          ],
+          "platform": "TikTok",
+          "quote": "Feel the resistance of old valves, the satisfying clack of breaker switches, and the dread of being alone in the dark.",
+          "source_id": "store-3685680#3"
+        }
+      ]
+    },
+    "rejected": [
+      {
+        "section": "video_ideas",
+        "text": "Uncover hidden evidence as you piece together the mall's dark history.",
+        "reason": "quote does not appear in the source"
+      }
+    ]
+  },
+  "sources": {
+    "store-3685680#3": {
+      "kind": "store",
+      "title": "Night At The Mall store page",
+      "url": "https://store.steampowered.com/app/3685680/"
+    },
+    "store-3685680#2": {
+      "kind": "store",
+      "title": "Night At The Mall store page",
+      "url": "https://store.steampowered.com/app/3685680/"
+    },
+    "similar-3685680-243003857#1": {
+      "kind": "similar_review",
+      "title": "Negative review of the similar game Secrets Of Suburbia",
+      "url": "https://steamcommunity.com/app/3111050/reviews/"
+    },
+    "similar-3685680-242486309#0": {
+      "kind": "similar_review",
+      "title": "Negative review of the similar game Secrets Of Suburbia",
+      "url": "https://steamcommunity.com/app/3111050/reviews/"
+    }
+  },
+  "trace": {
+    "model": "qwen3:8b",
+    "steps": [
+      {
+        "tool": "search_sources",
+        "query": "player actions",
+        "about": "this_game",
+        "origin": "agent",
+        "results": [
+          "news-1821922921824079#0",
+          "store-3685680#3",
+          "store-3685680#0",
+          "store-3685680#2"
+        ]
+      },
+      {
+        "tool": "search_sources",
+        "query": "fun elements",
+        "about": "this_game",
+        "origin": "agent",
+        "results": [
+          "news-1821288646583508#0",
+          "store-3685680#3",
+          "news-1821922921824079#0",
+          "store-3685680#1"
+        ]
+      },
+      {
+        "tool": "search_sources",
+        "query": "common complaints",
+        "about": "similar_games",
+        "origin": "agent",
+        "results": [
+          "similar-3685680-243003857#1",
+          "similar-3685680-243003857#0",
+          "similar-3685680-243003857#2",
+          "similar-3685680-242486309#0"
+        ]
+      }
+    ],
+    "searches": 3,
+    "fallback_searches": 0,
+    "rewrites": 1,
+    "input_tokens": 9172,
+    "output_tokens": 2514,
+    "seconds": 61.5
+  },
+  "status": "draft",
+  "created_at": "2026-12-19T18:43:04.053609+00:00",
+  "reviewed_by": null
+}

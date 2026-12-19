@@ -15,6 +15,7 @@ LABELS = {
     "All": "Todos",
     "Order": "Ordem",
     "Highest score": "Maior nota",
+    "Lowest score": "Menor nota",
     "Releasing first": "Lança primeiro",
     "Most followers": "Mais seguidores",
     "Download list": "Baixar lista",
@@ -39,9 +40,6 @@ LABELS = {
     "Each game has a score that explains itself and three video ideas, "
     "with the source of every claim.": (
         "Cada jogo tem uma nota explicada e ideias de vídeo prontas, com a fonte de cada afirmação."
-    ),
-    "Made with public Steam data. Not affiliated with Valve.": (
-        "Feito com dados públicos da Steam. Sem ligação com a Valve."
     ),
     "Steam page": "Página na Steam",
     "open source": "abrir fonte",
