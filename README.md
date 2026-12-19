@@ -12,7 +12,7 @@
 
 **Full HD video (1 min):** [download the MP4](https://github.com/Micaelly2222/game-growth-intelligence-agent/raw/main/docs/demo.mp4)
 
-The online dashboard is private, by invitation. To open it on your computer, see [Run it](#run-it).
+The online dashboard is private, by invitation.
 
 ### What it is for
 
@@ -79,27 +79,6 @@ Measured with the free local model, on 20 test games, at zero API cost:
 
 ![Quality page of the dashboard](docs/quality.jpg)
 
-### Run it
-
-You need **Python 3.11 or newer**. The dashboard opens with the 20 saved games, without AI or a key:
-
-```sh
-pip install -r requirements.txt
-streamlit run app.py
-```
-
-To search for new games, install [Ollama](https://ollama.com) and run:
-
-```sh
-pip install -e ".[app,dev]"
-ollama pull qwen3:8b
-game-growth collect --limit 60
-game-growth sources --top 20
-game-growth analyze --top 5
-```
-
-The score can follow the taste of one client: edit [`profiles/example.json`](profiles/example.json) and add `--profile profiles/example.json` right after `game-growth`.
-
 ---
 
 <a id="portugues"></a>
@@ -114,7 +93,7 @@ The score can follow the taste of one client: edit [`profiles/example.json`](pro
 
 **Vídeo em Full HD (1 min):** [baixar o MP4](https://github.com/Micaelly2222/game-growth-intelligence-agent/raw/main/docs/demo-pt.mp4)
 
-O painel online é fechado, só por convite. Para abrir no seu computador, veja [Como rodar](#como-rodar).
+O painel online é fechado, só por convite.
 
 ### Para que serve
 
@@ -180,24 +159,3 @@ Medidos com o modelo local gratuito, em 20 jogos de teste, sem custo de API:
 | Testes automáticos | **152 aprovados** |
 
 ![Página de qualidade do painel](docs/quality-pt.jpg)
-
-### Como rodar
-
-Precisa do **Python 3.11 ou mais novo**. O painel abre com os 20 jogos salvos, sem IA e sem chave:
-
-```sh
-pip install -r requirements.txt
-streamlit run app.py
-```
-
-Para buscar jogos novos, instale o [Ollama](https://ollama.com) e rode:
-
-```sh
-pip install -e ".[app,dev]"
-ollama pull qwen3:8b
-game-growth collect --limit 60
-game-growth sources --top 20
-game-growth analyze --top 5
-```
-
-A nota pode seguir o gosto de um cliente: edite o [`profiles/example.json`](profiles/example.json) e coloque `--profile profiles/example.json` logo depois de `game-growth`.
