@@ -62,11 +62,6 @@ def parse_rows(payload: dict) -> list[SearchRow]:
     return rows
 
 
-def parse_search(payload: dict) -> list[int]:
-    """IDs dos jogos na ordem da busca. Pacotes trazem vários IDs juntos e ficam de fora."""
-    return list(dict.fromkeys(row.app_id for row in parse_rows(payload)))
-
-
 def parse_game(app_id: int, payload: dict | None) -> Game | None:
     """None quando a Steam não devolve o jogo (removido, bloqueado na região) ou não é jogo."""
     entry = (payload or {}).get(str(app_id)) or {}
@@ -89,6 +84,7 @@ def parse_game(app_id: int, payload: dict | None) -> Game | None:
         publishers=tuple(data.get("publishers") or []),
         descriptor_ids=tuple((data.get("content_descriptors") or {}).get("ids") or []),
         website=data.get("website"),
+        image=data.get("header_image"),
     )
 
 

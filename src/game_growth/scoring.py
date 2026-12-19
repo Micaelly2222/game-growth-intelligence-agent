@@ -7,8 +7,12 @@ Eles ficam todos aqui para poderem ser comparados com a opinião de quem trabalh
 from datetime import date, timedelta
 
 from game_growth.models import Component, Game, ReleaseDate, Score
+from game_growth.profile import Profile
 
 WEIGHTS = {"timing": 30, "playable": 20, "genre": 20, "traction": 15, "footage": 15}
+
+# Com perfil de cliente, a semelhança com as referências dele entra no lugar do gênero.
+PROFILE_WEIGHTS = {"timing": 30, "playable": 20, "fit": 15, "traction": 20, "footage": 15}
 
 # Gêneros em que a graça do jogo costuma aparecer em poucos segundos de vídeo.
 VISUAL_GENRES = {"Action", "Racing", "Sports", "Simulation", "Casual"}
@@ -17,21 +21,32 @@ VISUAL_GENRES = {"Action", "Racing", "Sports", "Simulation", "Casual"}
 ADULT_DESCRIPTORS = {3, 4}
 
 
-def score_game(game: Game, today: date) -> Score:
+def score_game(game: Game, today: date, profile: Profile | None = None) -> Score:
     if ADULT_DESCRIPTORS & set(game.descriptor_ids):
         return Score(0, excluded_reason="adult content")
     if not game.coming_soon:
         return Score(0, excluded_reason="already released")
 
-    parts = {
-        "timing": _timing(game.release, today),
-        "playable": _playable(game),
-        "genre": _genre(game),
-        "traction": _traction(game.followers),
-        "footage": _footage(game),
-    }
+    if profile:
+        weights = PROFILE_WEIGHTS
+        parts = {
+            "timing": _client_timing(game.release, today, profile),
+            "playable": _playable(game),
+            "fit": _fit(game, profile),
+            "traction": _client_traction(game.followers, profile),
+            "footage": _footage(game),
+        }
+    else:
+        weights = WEIGHTS
+        parts = {
+            "timing": _timing(game.release, today),
+            "playable": _playable(game),
+            "genre": _genre(game),
+            "traction": _traction(game.followers),
+            "footage": _footage(game),
+        }
     components = tuple(
-        Component(name, round(WEIGHTS[name] * share, 1), WEIGHTS[name], reason)
+        Component(name, round(weights[name] * share, 1), weights[name], reason)
         for name, (share, reason) in parts.items()
     )
     return Score(round(sum(c.points for c in components), 1), components)
@@ -56,6 +71,38 @@ def _timing(release: ReleaseDate, today: date) -> tuple[float, str]:
     if days <= 180:
         return 0.7, f"releases in {days} days, early start possible"
     return 0.4, f"releases in {days} days, still far away"
+
+
+def _client_timing(release: ReleaseDate, today: date, profile: Profile) -> tuple[float, str]:
+    if release.precision != "day":
+        return 0.2, "no exact release date"
+    days = (release.earliest - today).days
+    if days < 0:
+        return 0.2, "announced date has passed"
+    if profile.first_day <= days <= profile.last_day:
+        return 1.0, f"releases in {days} days, inside the client's window"
+    if days < profile.first_day:
+        return 0.4, f"releases in {days} days, little time for a campaign"
+    return 0.4, f"releases in {days} days, after the client's window"
+
+
+def _fit(game: Game, profile: Profile) -> tuple[float, str]:
+    """Referência soma pontos, mas nenhum estilo de jogo é descartado por não parecer com ela."""
+    common = [tag for tag in game.tags if tag in profile.reference_tags]
+    if not common:
+        return 0.4, "different style from the reference games"
+    share = {1: 0.6, 2: 0.8}.get(len(common), 1.0)
+    return share, f"like the reference games ({', '.join(common[:3])})"
+
+
+def _client_traction(followers: int | None, profile: Profile) -> tuple[float, str]:
+    if followers is None:
+        return 0.3, "follower count unavailable"
+    if followers < profile.min_followers:
+        return 0.4, f"{followers} followers, interest not proven yet"
+    if followers <= profile.max_followers:
+        return 1.0, f"{followers} followers, the studio size the client looks for"
+    return 0.3, f"{followers} followers, bigger than the client looks for"
 
 
 def _period_end(release: ReleaseDate) -> date:

@@ -12,6 +12,7 @@ from pydantic import ValidationError
 from game_growth.documents import Chunk
 from game_growth.llm import LLM, Conversation, LLMError, Reply, ToolCall, parse_json
 from game_growth.models import Game
+from game_growth.profile import Profile
 from game_growth.report import (
     SECTIONS,
     Complaints,
@@ -163,6 +164,12 @@ class AgentResult:
             "app_id": self.game.app_id,
             "name": self.game.name,
             "store_url": self.game.store_url,
+            "image": self.game.image,
+            "studio": {
+                "developers": list(self.game.developers),
+                "publishers": list(self.game.publishers),
+                "website": self.game.website,
+            },
             "facts": self.facts,
             "report": self.report.model_dump(),
             "sources": {
@@ -181,11 +188,13 @@ class GrowthAgent:
         index: SearchIndex,
         today: date,
         clock: Callable[[], float] = time.perf_counter,
+        profile: Profile | None = None,
     ):
         self._llm = llm
         self._index = index
         self._today = today
         self._clock = clock
+        self._profile = profile
 
     def run(self, game: Game) -> AgentResult:
         started = self._clock()
@@ -195,7 +204,10 @@ class GrowthAgent:
             raise LLMError(f"nenhuma fonte encontrada para {game.name}")
         report = self._write(game, evidence, trace)
         trace.seconds = round(self._clock() - started, 1)
-        return AgentResult(game, report, evidence, trace, game_facts(game, self._today))
+        return AgentResult(game, report, evidence, trace, self._facts(game))
+
+    def _facts(self, game: Game) -> dict:
+        return game_facts(game, self._today, self._profile)
 
     def _research(self, game: Game, trace: Trace) -> dict[str, Chunk]:
         evidence: dict[str, Chunk] = {}
@@ -224,7 +236,7 @@ class GrowthAgent:
     ) -> str:
         if call.name == "game_facts":
             trace.steps.append({"tool": "game_facts"})
-            return json.dumps(game_facts(game, self._today), ensure_ascii=False)
+            return json.dumps(self._facts(game), ensure_ascii=False)
         query, about = call.arguments.get("query"), call.arguments.get("about")
         valid = isinstance(query, str) and query.strip() and about in KINDS
         if call.name == "search_sources" and valid:
@@ -272,7 +284,7 @@ class GrowthAgent:
         if not own:
             raise LLMError(f"nenhuma fonte sobre o próprio jogo {game.name}")
 
-        facts = json.dumps(game_facts(game, self._today), ensure_ascii=False)
+        facts = json.dumps(self._facts(game), ensure_ascii=False)
         header = f"Game: {game.name}\nFacts: {facts}"
         strategy, rejected = self._write_part(Strategy, STRATEGY_PROMPT, header, own, trace)
         complaints = Complaints(audience_complaints=[])
@@ -370,8 +382,8 @@ def as_source(chunk: Chunk) -> str:
     return f'<source id="{chunk.chunk_id}" kind="{chunk.kind}" title="{title}">{text}</source>'
 
 
-def game_facts(game: Game, today: date) -> dict:
-    score = score_game(game, today)
+def game_facts(game: Game, today: date, profile: Profile | None = None) -> dict:
+    score = score_game(game, today, profile)
     return {
         "release": game.release.raw,
         "has_demo": game.has_demo,

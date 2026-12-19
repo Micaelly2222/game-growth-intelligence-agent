@@ -27,6 +27,8 @@ class Game:
     descriptor_ids: tuple[int, ...] = ()
     website: str | None = None
     followers: int | None = None
+    tags: tuple[str, ...] = ()
+    image: str | None = None
 
     @property
     def store_url(self) -> str:

@@ -8,16 +8,47 @@ from game_growth.i18n import Translator
 ROOT = Path(__file__).parent.parent
 
 
-@pytest.mark.parametrize("lang", ["en", "pt"])
-@pytest.mark.parametrize("page", ["Reports", "Quality"])
-def test_pages_open_without_error(page, lang):
+def open_app(**params):
     pytest.importorskip("streamlit")
     from streamlit.testing.v1 import AppTest
 
-    app = AppTest.from_file(str(ROOT / "app.py"), default_timeout=30).run()
-    app.sidebar.radio[0].set_value(lang).run()
-    app.sidebar.radio[1].set_value(page).run()
+    app = AppTest.from_file(str(ROOT / "app.py"), default_timeout=30)
+    for name, value in params.items():
+        app.query_params[name] = value
+    return app.run()
+
+
+def page_text(app) -> str:
+    return " ".join(m.value for m in app.markdown)
+
+
+@pytest.mark.parametrize("lang", ["en", "pt"])
+def test_list_and_quality_open_without_error(lang):
+    app = open_app(lang=lang)
     assert not app.exception
+    app.radio(key="page").set_value("Quality").run()
+    assert not app.exception
+
+
+@pytest.mark.parametrize("path", sorted((ROOT / "demo" / "reports").glob("*.json")))
+def test_every_game_page_opens(path):
+    app = open_app(game=path.stem, lang="pt")
+    assert not app.exception
+    assert "gg-title" in page_text(app)
+
+
+def test_card_button_opens_the_game():
+    app = open_app()
+    button = next(b for b in app.button if b.key.startswith("open-"))
+    button.click().run()
+    assert not app.exception
+    assert "gg-title" in page_text(app)
+
+
+def test_unknown_game_in_the_link_falls_back_to_the_list():
+    app = open_app(game="999")
+    assert not app.exception
+    assert "gg-hero" in page_text(app)
 
 
 def test_every_text_of_the_demo_has_a_translation():

@@ -24,6 +24,8 @@ CREATE TABLE IF NOT EXISTS games (
     descriptor_ids TEXT NOT NULL,
     website TEXT,
     followers INTEGER,
+    tags TEXT NOT NULL DEFAULT '[]',
+    image TEXT,
     collected_at TEXT NOT NULL
 );
 CREATE TABLE IF NOT EXISTS daily_snapshots (
@@ -62,6 +64,14 @@ class Storage:
         self._db.row_factory = sqlite3.Row
         self._db.execute("PRAGMA foreign_keys = ON")
         self._db.executescript(SCHEMA)
+        self._add_new_columns()
+
+    def _add_new_columns(self) -> None:
+        """Bancos criados antes dos perfis de cliente não têm estas colunas."""
+        existing = {row["name"] for row in self._db.execute("PRAGMA table_info(games)")}
+        for name, kind in (("tags", "TEXT NOT NULL DEFAULT '[]'"), ("image", "TEXT")):
+            if name not in existing:
+                self._db.execute(f"ALTER TABLE games ADD COLUMN {name} {kind}")
 
     def close(self) -> None:
         self._db.close()
@@ -83,6 +93,8 @@ class Storage:
             "descriptor_ids": to_json(game.descriptor_ids),
             "website": game.website,
             "followers": game.followers,
+            "tags": to_json(game.tags),
+            "image": game.image,
             "collected_at": now.isoformat(),
         }
         columns = ", ".join(row)
@@ -150,7 +162,7 @@ class Storage:
         data = dict(row)
         data.pop("collected_at")
         release = parse_release_date(data.pop("release_raw"))
-        for name in ("genres", "developers", "publishers", "descriptor_ids"):
+        for name in ("genres", "developers", "publishers", "descriptor_ids", "tags"):
             data[name] = tuple(json.loads(data[name]))
         game = Game(release=release, **data)
         return replace(game, coming_soon=bool(game.coming_soon), has_demo=bool(game.has_demo))

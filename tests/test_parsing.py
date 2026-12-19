@@ -2,7 +2,7 @@ from datetime import date
 
 import pytest
 
-from game_growth.parsing import parse_followers, parse_game, parse_release_date, parse_search
+from game_growth.parsing import parse_followers, parse_game, parse_release_date, parse_rows
 
 
 @pytest.mark.parametrize(
@@ -23,15 +23,14 @@ def test_release_date(raw, precision, earliest):
     assert (release.precision, release.earliest) == (precision, earliest)
 
 
-def test_search_skips_bundles_and_repeated_games():
+def test_search_skips_bundles():
     html = """
     <a class="search_result_row" data-ds-appid="11"></a>
     <a class="search_result_row" data-ds-appid="22,33"></a>
     <a class="search_result_row" data-ds-bundleid="9"></a>
-    <a class="search_result_row" data-ds-appid="11"></a>
     <a class="search_result_row" data-ds-appid="44"></a>
     """
-    assert parse_search({"results_html": html}) == [11, 44]
+    assert [r.app_id for r in parse_rows({"results_html": html})] == [11, 44]
 
 
 def test_game_with_missing_optional_fields():

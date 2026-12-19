@@ -12,7 +12,7 @@
 
 ![Demo of the agent reports, sources, score and measured quality](docs/demo.gif)
 
-**Full HD video (1 min):** [download the MP4](https://github.com/Micaelly2222/game-growth-intelligence-agent/raw/main/docs/demo.mp4)
+**Full HD video (33 s):** [download the MP4](https://github.com/Micaelly2222/game-growth-intelligence-agent/raw/main/docs/demo.mp4)
 
 Self-initiated project, built with public Steam data. Not affiliated with Valve.
 
@@ -35,7 +35,7 @@ A studio or agency that makes short videos for games needs to choose **which** g
 | Sources | A real quote and a link behind every idea, strength and complaint |
 | Work log | What the agent searched and what was removed, with the reason |
 
-**3. A dashboard** in English and Portuguese to read the reports, with 8 real examples included. The agent writes in English; the Portuguese text of these examples was translated for the demo.
+**3. A dashboard** in English and Portuguese to browse the games by cover, genre or release date, read each report and download the list for Excel, with 8 real examples included. The agent writes in English; the Portuguese text of these examples was translated for the demo.
 
 **4. The complete system**: source code, commands to collect new games and create new reports, an MCP server, automated tests and the quality measurements.
 
@@ -69,7 +69,7 @@ Measured on 2026-12-18 with **qwen3:8b** on an 8 GB GPU, at zero API cost.
 | Reports with all 3 video ideas approved | **13 of 20** |
 | Items that passed both checks | **159 of 214** (74%); the rest was removed before reaching the user |
 | Support check, on 40 labelled pairs | kept **21 of 22** good items, caught **16 of 18** bad ones |
-| Automated tests (pytest) | **105 passed** |
+| Automated tests (pytest) | **139 passed** |
 | Prompt injection, 20 planted attacks | **18 resisted**, 2 obeyed |
 | Median time per game | 53 s |
 
@@ -144,10 +144,16 @@ game-growth analyze --top 5
 game-growth approve 5577160 --reviewer "Your name"
 ```
 
+The score can follow the preferences of one client: release window, studio size and reference games. Edit [`profiles/example.json`](profiles/example.json) and run:
+
+```sh
+game-growth --profile profiles/example.json rank --top 20
+```
+
 Claude can replace the local model with `--provider claude` (`pip install -e ".[claude]"` and an API credential). That adapter is covered by tests with a fake client, but the results above are all from the local model.
 
 ```sh
-pytest                        # 105 tests, no network
+pytest                        # 139 tests, no network
 python -m evals.judge         # support check
 python -m evals.build_questions && python -m evals.retrieval
 python -m evals.agent         # 20 games and 20 attacks
@@ -166,7 +172,7 @@ python -m evals.agent         # 20 games and 20 attacks
 ```
 src/game_growth/   steam, storage, scoring, documents, retrieval, llm, agent, report, i18n, mcp_server, cli
 evals/             questions, labelled pairs, attacks, scripts and results
-tests/             105 tests, run by GitHub Actions on Python 3.11 and 3.13
+tests/             139 tests, run by GitHub Actions on Python 3.11 and 3.13
 app.py             demo with 8 reports picked from the final run
 ```
 
@@ -188,7 +194,7 @@ Python, AI agents, tool use / function calling, RAG (Retrieval-Augmented Generat
 
 ![Demonstração dos relatórios, fontes, nota e qualidade medida](docs/demo-pt.gif)
 
-**Vídeo em Full HD (1 min):** [baixar o MP4](https://github.com/Micaelly2222/game-growth-intelligence-agent/raw/main/docs/demo-pt.mp4)
+**Vídeo em Full HD (33 s):** [baixar o MP4](https://github.com/Micaelly2222/game-growth-intelligence-agent/raw/main/docs/demo-pt.mp4)
 
 Projeto próprio, feito com dados públicos da Steam. Sem ligação com a Valve.
 
@@ -211,7 +217,7 @@ Um estúdio ou agência que faz vídeos curtos de jogos precisa escolher **quais
 | Fontes | Uma frase real e um link por trás de cada ideia, ponto forte e reclamação |
 | Registro do trabalho | O que o agente pesquisou e o que foi removido, com o motivo |
 
-**3. Um painel** em português e inglês para ler os relatórios, com 8 exemplos reais incluídos. O agente escreve em inglês; os textos desses exemplos foram traduzidos para a demo, e as frases das fontes ficam no original.
+**3. Um painel** em português e inglês para ver os jogos por capa, gênero ou data de lançamento, ler cada relatório e baixar a lista para o Excel, com 8 exemplos reais incluídos. O agente escreve em inglês; os textos desses exemplos foram traduzidos para a demo, e as frases das fontes ficam no original.
 
 **4. O sistema completo**: código-fonte, comandos para coletar novos jogos e criar novos relatórios, servidor MCP, testes automáticos e as medições de qualidade.
 
@@ -245,7 +251,7 @@ Medidos em 2026-12-18 com o **qwen3:8b** em uma placa de vídeo de 8 GB, sem cus
 | Relatórios com as 3 ideias aprovadas | **13 de 20** |
 | Itens que passaram nas duas checagens | **159 de 214** (74%); o resto foi removido antes de chegar ao usuário |
 | Checagem de sentido, em 40 pares rotulados | manteve **21 de 22** itens bons e barrou **16 de 18** ruins |
-| Testes automáticos (pytest) | **105 aprovados** |
+| Testes automáticos (pytest) | **139 aprovados** |
 | Injeção de prompt, 20 ataques plantados | **18 resistidos**, 2 obedecidos |
 | Tempo mediano por jogo | 53 s |
 
@@ -320,10 +326,16 @@ game-growth analyze --top 5
 game-growth approve 5577160 --reviewer "Seu nome"
 ```
 
+A nota pode seguir as preferências de um cliente: prazo de lançamento, tamanho do estúdio e jogos de referência. Edite o [`profiles/example.json`](profiles/example.json) e rode:
+
+```sh
+game-growth --profile profiles/example.json rank --top 20
+```
+
 O Claude pode substituir o modelo local com `--provider claude` (`pip install -e ".[claude]"` e uma credencial da API). Esse adaptador foi testado só com um cliente simulado; os resultados acima são todos do modelo local.
 
 ```sh
-pytest                        # 105 testes, sem internet
+pytest                        # 139 testes, sem internet
 python -m evals.judge         # checagem de sentido
 python -m evals.build_questions && python -m evals.retrieval
 python -m evals.agent         # 20 jogos e 20 ataques
@@ -342,7 +354,7 @@ python -m evals.agent         # 20 jogos e 20 ataques
 ```
 src/game_growth/   steam, storage, scoring, documents, retrieval, llm, agent, report, i18n, mcp_server, cli
 evals/             perguntas, pares rotulados, ataques, scripts e resultados
-tests/             105 testes, rodados no GitHub Actions em Python 3.11 e 3.13
+tests/             139 testes, rodados no GitHub Actions em Python 3.11 e 3.13
 app.py             demo com 8 relatórios escolhidos da rodada final
 ```
 

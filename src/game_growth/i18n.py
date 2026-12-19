@@ -7,15 +7,41 @@ from pathlib import Path
 
 LABELS = {
     "Page": "Página",
-    "Reports": "Relatórios",
     "Quality": "Qualidade",
     "Game": "Jogo",
-    "Finds upcoming Steam games worth promoting and drafts video ideas with sources.": (
-        "Encontra jogos que vão sair na Steam e valem divulgação e sugere ideias de vídeo "
-        "com fontes."
+    "Games": "Jogos",
+    "Top pick": "Destaque",
+    "All games": "Todos os jogos",
+    "All": "Todos",
+    "Order": "Ordem",
+    "Highest score": "Maior nota",
+    "Releasing first": "Lança primeiro",
+    "Most followers": "Mais seguidores",
+    "Download list": "Baixar lista",
+    "See video ideas": "Ver ideias de vídeo",
+    "Idea": "Ideia",
+    "Studio": "Estúdio",
+    "Studio website": "Site do estúdio",
+    "Who it is for": "Para quem é",
+    "Has demo": "Tem demo",
+    "In": "Em",
+    "days": "dias",
+    "Tomorrow": "Amanhã",
+    "Releases today": "Lança hoje",
+    "Already released": "Já lançou",
+    "No exact date": "Sem data exata",
+    "followers": "seguidores",
+    "video ideas": "ideias de vídeo",
+    "with a demo to record": "com demo para gravar",
+    "Steam games worth a video, before launch": (
+        "Jogos da Steam que valem um vídeo, antes do lançamento"
     ),
-    "Self-initiated project with public Steam data. Not affiliated with Valve.": (
-        "Projeto próprio com dados públicos da Steam. Sem ligação com a Valve."
+    "Each game has a score that explains itself and three video ideas, "
+    "with the source of every claim.": (
+        "Cada jogo tem uma nota explicada e ideias de vídeo prontas, com a fonte de cada afirmação."
+    ),
+    "Made with public Steam data. Not affiliated with Valve.": (
+        "Feito com dados públicos da Steam. Sem ligação com a Valve."
     ),
     "Steam page": "Página na Steam",
     "open source": "abrir fonte",
@@ -45,6 +71,7 @@ LABELS = {
     "Genre": "Gênero",
     "Traction": "Interesse",
     "Footage": "Material",
+    "Fit": "Parecido com as referências",
     "Model": "Modelo",
     "input and": "tokens de entrada e",
     "output tokens": "de saída",
@@ -101,6 +128,25 @@ PATTERNS = [
     (r"releases in (\d+) days, good campaign window", r"sai em \1 dias, bom prazo para campanha"),
     (r"releases in (\d+) days, early start possible", r"sai em \1 dias, dá para começar cedo"),
     (r"releases in (\d+) days, still far away", r"sai em \1 dias, ainda está longe"),
+    (
+        r"releases in (\d+) days, inside the client's window",
+        r"sai em \1 dias, dentro do prazo pedido",
+    ),
+    (
+        r"releases in (\d+) days, after the client's window",
+        r"sai em \1 dias, depois do prazo pedido",
+    ),
+    (r"no exact release date", "sem data exata de lançamento"),
+    (r"different style from the reference games", "estilo diferente dos jogos de referência"),
+    (r"like the reference games \((.*)\)", r"lembra os jogos de referência (\1)"),
+    (
+        r"(\d+) followers, the studio size the client looks for",
+        r"\1 seguidores, tamanho de estúdio ideal",
+    ),
+    (
+        r"(\d+) followers, bigger than the client looks for",
+        r"\1 seguidores, estúdio maior que o ideal",
+    ),
     (r"no release date", "sem data de lançamento"),
     (r"announced date has passed", "a data anunciada já passou"),
     (r"date still vague \((.*)\)", r"data ainda vaga (\1)"),
@@ -129,13 +175,18 @@ PATTERNS = [
     (r"(.*) store page", r"Página da loja de \1"),
 ]
 GENRES = {"Action": "Ação", "Casual": "Casual", "Simulation": "Simulação"}
+GENRES |= {"Adventure": "Aventura", "Strategy": "Estratégia", "Indie": "Indie", "RPG": "RPG"}
+GENRES |= {"Early Access": "Acesso antecipado", "Massively Multiplayer": "Multijogador massivo"}
+GENRES |= {"Free To Play": "Grátis para jogar"}
 GENRES |= {"Racing": "Corrida", "Sports": "Esportes"}
 
 
 class Translator:
     def __init__(self, lang: str, texts: Path):
         self.pt = lang == "pt"
-        self._texts = LABELS | (json.loads(texts.read_text(encoding="utf-8")) if self.pt else {})
+        self._texts = (
+            LABELS | GENRES | (json.loads(texts.read_text(encoding="utf-8")) if self.pt else {})
+        )
 
     def __call__(self, text: str) -> str:
         """Texto sem tradução continua em inglês, em vez de quebrar a página."""

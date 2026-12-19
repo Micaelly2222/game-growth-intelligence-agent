@@ -1,0 +1,9 @@
+{
+  "release_in_days": [12, 45],
+  "followers": [20, 5000],
+  "reference_games": {
+    "A cozy desktop game": ["Desktop Companion", "Casual", "Simulation", "Idler"],
+    "A card roguelike": ["Roguelike Deckbuilder", "Card Game", "Dungeon Crawler"],
+    "A funny co-op game": ["Adventure", "Physics", "Funny", "Multiplayer"]
+  }
+}

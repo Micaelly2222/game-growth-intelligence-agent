@@ -2,6 +2,16 @@
   "app_id": 1637460,
   "name": "TankRat",
   "store_url": "https://store.steampowered.com/app/1637460/",
+  "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1637460/2c6d522ef6026113b561b60000c813d7e2df6a93/header.jpg?t=1796950354",
+  "studio": {
+    "developers": [
+      "Alpha Channel Inc."
+    ],
+    "publishers": [
+      "Kepler Interactive"
+    ],
+    "website": "https://www.tankrat.com/"
+  },
   "facts": {
     "release": "Jan 15, 2027",
     "has_demo": true,

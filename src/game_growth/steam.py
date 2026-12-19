@@ -1,12 +1,13 @@
 import logging
 import time
 from collections.abc import Callable
+from dataclasses import replace
 
 import httpx
 
 from game_growth.documents import Document, news_documents, similar_review_documents, store_document
 from game_growth.models import Game
-from game_growth.parsing import SearchRow, parse_followers, parse_game, parse_rows, parse_search
+from game_growth.parsing import SearchRow, parse_followers, parse_game, parse_rows
 
 log = logging.getLogger(__name__)
 
@@ -46,6 +47,8 @@ class SteamClient:
         self._clock = clock
         self._last_call: float | None = None
         self._paused_hosts: set[str] = set()
+        self._tag_ids: dict[int, tuple[int, ...]] = {}
+        self._tag_names: dict[int, str] | None = None
 
     def coming_soon_ids(self, limit: int) -> list[int]:
         ids: list[int] = []
@@ -65,10 +68,13 @@ class SteamClient:
                 },
             )
             payload = self._json(response)
-            page = parse_search(payload)
+            page = parse_rows(payload)
             if not page:
                 break
-            ids.extend(i for i in page if i not in ids)
+            for row in page:
+                self._tag_ids[row.app_id] = row.tag_ids
+                if row.app_id not in ids:
+                    ids.append(row.app_id)
             start += PAGE_SIZE
             if start >= payload.get("total_count", 0):
                 break
@@ -78,7 +84,22 @@ class SteamClient:
         response = self._get(
             f"{STORE}/api/appdetails", {"appids": app_id, "cc": "us", "l": "english"}
         )
-        return parse_game(app_id, self._json(response))
+        game = parse_game(app_id, self._json(response))
+        return replace(game, tags=self._tags(app_id)) if game else None
+
+    def _tags(self, app_id: int) -> tuple[str, ...]:
+        """Etiquetas da loja. Só a busca informa quais são, e elas vêm como números."""
+        tag_ids = self._tag_ids.get(app_id)
+        if not tag_ids:
+            return ()
+        if self._tag_names is None:
+            try:
+                rows = self._get(f"{STORE}/tagdata/populartags/english", {}).json()
+                self._tag_names = {row["tagid"]: row["name"] for row in rows}
+            except (SteamError, ValueError, KeyError, TypeError) as exc:
+                log.warning("sem nomes de etiquetas: %s", exc)
+                self._tag_names = {}
+        return tuple(self._tag_names[i] for i in tag_ids if i in self._tag_names)
 
     def followers(self, app_id: int) -> int | None:
         response = self._get(f"{COMMUNITY}/games/{app_id}/memberslistxml/", {"xml": 1})

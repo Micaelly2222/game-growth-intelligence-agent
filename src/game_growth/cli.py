@@ -7,14 +7,17 @@ from game_growth.collect import collect, collect_documents
 from game_growth.documents import split
 from game_growth.llm import LLMError, build_llm
 from game_growth.models import Game, Score
+from game_growth.profile import Profile
 from game_growth.reports import ReportStore
 from game_growth.scoring import score_game
 from game_growth.steam import SteamClient, SteamError
 from game_growth.storage import Storage
 
 
-def ranking(games: list[Game], today: date) -> list[tuple[Game, Score]]:
-    scored = [(g, score_game(g, today)) for g in games]
+def ranking(
+    games: list[Game], today: date, profile: Profile | None = None
+) -> list[tuple[Game, Score]]:
+    scored = [(g, score_game(g, today, profile)) for g in games]
     valid = [item for item in scored if item[1].excluded_reason is None]
     return sorted(valid, key=lambda item: (-item[1].total, item[0].app_id))
 
@@ -37,6 +40,7 @@ def _parser() -> argparse.ArgumentParser:
     parser = argparse.ArgumentParser(prog="game-growth")
     parser.add_argument("--db", default="data/games.db")
     parser.add_argument("--reports", default="demo/reports")
+    parser.add_argument("--profile", type=Profile.load, help="JSON file with client preferences")
     commands = parser.add_subparsers(dest="command", required=True)
 
     command = commands.add_parser("collect", help="collect upcoming Steam games")
@@ -83,7 +87,7 @@ def _collect(args, storage: Storage) -> int:
 
 
 def _rank(args, storage: Storage) -> int:
-    top = ranking(storage.games(), date.today())[: args.top]
+    top = ranking(storage.games(), date.today(), args.profile)[: args.top]
     for position, (game, score) in enumerate(top, start=1):
         print(f"\n{position}. {game.name}: {score.total:g}/100  {game.store_url}")
         for part in score.components:
@@ -92,7 +96,7 @@ def _rank(args, storage: Storage) -> int:
 
 
 def _sources(args, storage: Storage) -> int:
-    games = [g for g, _ in ranking(storage.games(), date.today())[: args.top]]
+    games = [g for g, _ in ranking(storage.games(), date.today(), args.profile)[: args.top]]
     saved, failed = collect_documents(SteamClient(), storage, games)
     print(f"{saved} texts from {len(games) - failed} games, {failed} failed")
     return 1 if failed else 0
@@ -102,11 +106,20 @@ def _analyze(args, storage: Storage) -> int:
     from game_growth.agent import GrowthAgent
 
     with_sources = {d.app_id for d in storage.documents()}
-    games = [g for g, _ in ranking(storage.games(), date.today()) if g.app_id in with_sources]
+    games = [
+        g
+        for g, _ in ranking(storage.games(), date.today(), args.profile)
+        if g.app_id in with_sources
+    ]
     if not games:
         print("No sources yet. Run `game-growth sources` first.", file=sys.stderr)
         return 1
-    agent = GrowthAgent(build_llm(args.provider, args.model), build_index(storage), date.today())
+    agent = GrowthAgent(
+        build_llm(args.provider, args.model),
+        build_index(storage),
+        date.today(),
+        profile=args.profile,
+    )
     store = ReportStore(args.reports)
     failed = 0
     for game in games[: args.top]:

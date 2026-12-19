@@ -129,3 +129,23 @@ def test_documents_use_reviews_of_similar_released_games(make_game):
     assert [d.doc_id for d in documents] == ["store-10", "similar-10-1"]
     assert "similar game Similar" in documents[1].title
     assert searches == [None, "5,6,7,8"]
+
+
+def test_search_gives_the_tags_and_ignores_repeated_games():
+    row = (
+        '<a class="search_result_row" data-ds-appid="7" data-ds-tagids="[1, 2, 99]">'
+        '<span class="title">Jogo</span></a>'
+    )
+
+    def handler(request):
+        if "search" in request.url.path:
+            return httpx.Response(200, json={"results_html": row * 2, "total_count": 2})
+        if "tagdata" in request.url.path:
+            names = [{"tagid": 1, "name": "Funny"}, {"tagid": 2, "name": "Retro"}]
+            return httpx.Response(200, json=names)
+        data = {"type": "game", "name": "Jogo"}
+        return httpx.Response(200, json={"7": {"success": True, "data": data}})
+
+    client = client_for(handler)
+    assert client.coming_soon_ids(5) == [7]
+    assert client.game(7).tags == ("Funny", "Retro")
