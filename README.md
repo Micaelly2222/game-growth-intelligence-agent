@@ -8,6 +8,8 @@
 
 **An AI agent that finds upcoming Steam games worth promoting, researches each one and drafts short video ideas. Every idea must be backed by a real quote from Steam, or it is removed.**
 
+**Live demo:** https://game-growth-agent.streamlit.app
+
 ![Demo of the agent reports, sources, score and measured quality](docs/demo.gif)
 
 **Full HD video (1 min):** [download the MP4](https://github.com/Micaelly2222/game-growth-intelligence-agent/raw/main/docs/demo.mp4)
@@ -181,6 +183,8 @@ Python, AI agents, tool use / function calling, RAG (Retrieval-Augmented Generat
 ## Game Growth Intelligence Agent
 
 **Um agente de IA que encontra jogos que vão sair na Steam e valem divulgação, pesquisa cada um e rascunha ideias de vídeos curtos. Toda ideia precisa de uma frase real da Steam por trás, ou é removida.**
+
+**Demo online:** https://game-growth-agent.streamlit.app/?lang=pt
 
 ![Demonstração dos relatórios, fontes, nota e qualidade medida](docs/demo-pt.gif)
 

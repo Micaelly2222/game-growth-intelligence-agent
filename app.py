@@ -38,7 +38,7 @@ def show_report(report: dict) -> None:
     else:
         st.info(t("Draft: no person has reviewed this report yet."))
 
-    score, release, followers, demo = st.columns(4)
+    score, release, followers, demo = st.columns([5, 7, 4, 3])
     score.metric(t("Promotion score"), t.number(f"{facts['score']:g}/100"))
     release.metric(t("Release"), t.date(facts["release"] or "") or t("Not announced"))
     followers.metric(
