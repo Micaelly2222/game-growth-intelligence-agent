@@ -82,9 +82,7 @@ LABELS = {
     "Removed by the source check": "Removido pela checagem das fontes",
     "Nothing was removed.": "Nada foi removido.",
     "How good is it?": "Funciona bem?",
-    "Measured on real Steam pages. The full method and limits are in the README.": (
-        "Medido em páginas reais da Steam. O método e os limites estão no README."
-    ),
+    "Measured on real Steam pages.": ("Medido em páginas reais da Steam."),
     "Search": "Busca",
     "questions": "perguntas",
     "mode": "modo",

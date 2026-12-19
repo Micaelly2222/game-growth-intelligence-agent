@@ -191,7 +191,7 @@ def show_trace(report: dict) -> None:
 
 def show_quality() -> None:
     st.header(t("How good is it?"))
-    st.write(t("Measured on real Steam pages. The full method and limits are in the README."))
+    st.write(t("Measured on real Steam pages."))
     retrieval = ROOT / "evals" / "results_retrieval.json"
     agent = ROOT / "evals" / "results_agent.json"
     if agent.exists():

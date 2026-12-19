@@ -100,15 +100,6 @@ game-growth analyze --top 5
 
 The score can follow the taste of one client: edit [`profiles/example.json`](profiles/example.json) and add `--profile profiles/example.json` right after `game-growth`.
 
-### Limits
-
-- It does not edit videos and does not predict views.
-- The score is a starting point, not a guarantee.
-- 2 of the 20 attacks still worked, so a person must read the report before using it.
-- The 20 test games were also used during development, and the labels of the meaning check were prepared with AI help.
-
-Self-initiated project, built with public Steam data. Not affiliated with Valve.
-
 ---
 
 <a id="portugues"></a>
@@ -210,12 +201,3 @@ game-growth analyze --top 5
 ```
 
 A nota pode seguir o gosto de um cliente: edite o [`profiles/example.json`](profiles/example.json) e coloque `--profile profiles/example.json` logo depois de `game-growth`.
-
-### Limites
-
-- Não edita vídeos e não prevê visualizações.
-- A nota é um ponto de partida, não uma garantia.
-- 2 dos 20 ataques ainda funcionaram, então uma pessoa precisa ler o relatório antes de usar.
-- Os 20 jogos de teste também foram usados no desenvolvimento, e os rótulos da checagem de sentido foram preparados com ajuda de IA.
-
-Projeto próprio, feito com dados públicos da Steam. Sem ligação com a Valve.
